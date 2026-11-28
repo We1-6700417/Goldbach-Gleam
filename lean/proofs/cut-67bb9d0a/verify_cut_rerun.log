@@ -1,0 +1,10 @@
+[07:20:58] 1/4 static guard
+GUARD OK  file=Cut67bb9d0a.lean  bytes=6056  module=Conjectures.Cuts.VerifyTmp072058
+[07:20:59] 2/4 stage as temporary module Conjectures.Cuts.VerifyTmp072058
+[07:20:59] 3/4 lake build (pinned Lean 4.36.0 + Mathlib)
+[07:21:47] 4/4 checklemma reduce
+CHILDREN 2
+CHILD 1 ∀ (x1 : ℝ), (10 : ℝ) ^ (6 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+CHILD 2 ∀ (x1 : ℝ), (30000 : ℝ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (6 : ℕ) → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+ACCEPTED (reduce): Conjectures.Cuts.VerifyTmp072058; axioms [Quot.sound, propext, Classical.choice]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.VerifyTmp072058]
+[07:23:04] verdict: ACCEPTED (reduce): Conjectures.Cuts.VerifyTmp072058; axioms [Quot.sound, propext, Classical.choice]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.VerifyTmp072058]

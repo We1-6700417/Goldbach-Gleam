@@ -21,9 +21,15 @@
 
 ## 环境
 
-- **Lean**：便携安装在 `tools/elan`，版本 4.36.0（协作仓库锁定的版本）。使用前把
-  `D:\math\Goldbach\tools\elan\bin` 加入 `PATH`，或在 Git Bash 里
-  `export PATH="/d/math/Goldbach/tools/elan/bin:$PATH"`。安装脚本：`scripts/setup/install_lean.sh`。
+- **Lean**：便携安装在 `tools/elan`，版本 4.36.0（协作仓库锁定的版本）。Git Bash 里已通过 `~/.bashrc`
+  自动加入 `PATH`；其它终端先执行 `export PATH="/d/math/Goldbach/tools/elan/bin:$PATH"`。
+  `lake` 只能在带 `lean-toolchain` 文件的目录（例如 `lean/gp/lean`）下使用。安装脚本：
+  `scripts/setup/install_lean.sh`、`scripts/setup/finish_lean.sh`。
+- **核验一个拆题证明**（静态守卫 → 构建 → 核验器 `checklemma`，约 3 分钟；不领取、不提交）：
+
+  ```bash
+  cd /d/math/Goldbach && bash scripts/setup/verify_cut.sh <证明.lean> <父题命题.txt> reduce
+  ```
 - **Python**：项目虚拟环境 `C:\Users\w1857\miniconda3\envs\goldbach\python.exe`。
 - **网络**：GitHub、arXiv 等经本地代理 `http://127.0.0.1:10808`（环境变量 `HTTPS_PROXY`）；
   研究台 `www.goldbach.tech` 直连。
