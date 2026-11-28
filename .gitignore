@@ -17,3 +17,6 @@ logs/*
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# extracted full text of papers (copyright): keep locally only
+papers/text/
