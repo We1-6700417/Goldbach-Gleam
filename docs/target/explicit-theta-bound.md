@@ -1,11 +1,12 @@
-# 待证命题：θ(x) 的显式误差界（30000 ≤ x ≤ 10¹⁰）
+# 状态：θ(x) 的显式误差界（30000 ≤ x ≤ 10¹⁰）
 
 > 研究台任务 `L-goldbach-cut-67bb9d0a3905be08e07a997a`
-> 状态：探索中（本地核验通过后等待仓库所有者验证，再提交到协作仓库）
+> **状态：拆题证明已在本地编译通过并通过静态守卫；等待仓库所有者验证，尚未提交。**
+> 核验记录见 `docs/findings/lean-cut-67bb9d0a.md` 与 `lean/proofs/cut-67bb9d0a/verification.md`。
 
 ## 1. 命题
 
-研究台上冻结的 Lean 命题：
+研究台上冻结的 Lean 命题（`lean/proofs/cut-67bb9d0a/parent_statement.txt`）：
 
 ```lean
 ∀ (x1 : ℝ), (30000 : ℝ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) →
@@ -16,16 +17,18 @@
 `θ(x) = Σ_{p ≤ x} log p`（对不超过 `x` 的素数求和）与 `x` 的距离不超过 `3.9252 · √x`。
 
 它是任务 `L-goldbach-rh-schoenfeld-pi-assembly`（Schoenfeld 1976 的素数计数界）拆出来的子前提，
-属于研究台的「显式筛法解析输入」方向。抓取时无人在途认领，也还没有任何拆题。
+属于研究台的「显式筛法解析输入」方向。选择它的时候无人在途认领，也没有任何拆题。
 
 ## 2. 为什么选它
 
 - **陈述简单**：一行，没有嵌套定义。研究台上大多数任务有一千多字符。
 - **结论优美**：素数定理告诉我们 `θ(x) ~ x`，这个命题给出的是一个完全显式的偏差上界，
   偏差与 `√x` 同阶——这正是黎曼猜想预言的阶（在 RH 下 `|θ(x) − x| ≪ √x log²x`）。
-- **可以为真**：比值 `(x − θ(x)) / √x` 在这个区间上很小（见 `docs/findings` 里的数值记录），
-  文献上这类界由已验证的零点表给出（Büthe 2016 等）。
-- **可以拆成两块真正的输入**，而且归约的证明只用到 Mathlib 里现成的引理（见第 3 节）。
+- **已知为真**：Büthe（arXiv:1511.02032，定理 2）证明了对 1423 ≤ x ≤ 10¹⁹ 有 x − θ(x) ≤ 1.95√x，
+  Platt–Trudgian 与 BKLNW 验证了 θ(x) < x；两者合起来给出 |θ(x) − x| ≤ 1.95√x，比命题的常数小一半以上。
+  数值上，`[30000, 10⁸]` 上 max |θ(x) − x|/√x = 1.833。
+- **常数 3.9252 不是文献常数**：它来自研究台 PR #5033，是拆题者自选的充分常数（见 `lit-explicit-chebyshev-mertens.md`）。
+- **可以拆成两块真正的输入**，归约只用到 Mathlib 里现成的引理。
 
 ## 3. 拆题：把命题归约为两条输入
 
@@ -48,69 +51,50 @@
 ```
 
 同一结论在短区间 `[30000, 10⁶]` 上的情形。这是一个有限范围的命题，可以由直接计算验证
-（筛到 `10⁶` 只有 78498 个素数）。
+（`[30000, 10⁶]` 只有 78498 个素数以下；数值检查无违反）。
 
 ### 归约：T₁ ∧ T₂ ⟹ 目标命题
 
 设 `x ∈ [30000, 10¹⁰]`。
 
 - 若 `x ≤ 10⁶`：直接就是 T₂。
-- 若 `x ∈ [10⁶, 10¹⁰]`：由 T₁，`|ψ(x) − x| ≤ 0.94 √x`。又 `θ(x) ≤ ψ(x) ≤ θ(x) + (ψ(x) − θ(x))`，
-  所以
+- 若 `x ∈ [10⁶, 10¹⁰]`：由 T₁，`|ψ(x) − x| ≤ 0.94 √x`。又 `θ(x) ≤ ψ(x)`，所以
 
   `|θ(x) − x| ≤ |ψ(x) − x| + (ψ(x) − θ(x))`。
 
-  差 `ψ − θ` 是真素数幂（平方、立方……）的贡献。Mathlib 里有现成的分解
-  （`Chebyshev.psi_sub_theta_le_psi_add_psi_add_psi`）：
+  差 `ψ − θ` 是真素数幂（平方、立方……）的贡献。Mathlib 的分解给出
+  `ψ(x) − θ(x) ≤ ψ(√x) + ψ(x^{1/3}) + ψ(x^{1/5})`，而初等 Chebyshev 界是
+  `ψ(t) ≤ log 4 · t + 2√t · log t`（`Chebyshev.psi_le`，t ≥ 1）。
+  在 `x ≥ 10⁶` 上，`x^{1/3} ≤ 0.1√x`，`x^{1/4}`、`x^{1/5} ≤ 0.04√x`，`x^{1/6}`、`x^{1/10} ≤ 0.01√x`，
+  所以
 
-  `ψ(x) − θ(x) ≤ ψ(√x) + ψ(x^{1/3}) + ψ(x^{1/5}) + ψ(x^{1/7})`，
+  `ψ(x) − θ(x) ≤ (1.387·0.14 + 23.1·0.04 + 15.4·0.01 + 9.24·0.01)·√x ≈ 1.365·√x`。
 
-  以及初等 Chebyshev 界 `ψ(t) ≤ log 4 · t`（`Chebyshev.psi_le_const_mul_self`）。于是
+  合计 `|θ(x) − x| ≤ (0.94 + 1.365)·√x < 3.9252·√x`；证明里把中间界放宽到 `2.76·√x`。∎
 
-  `ψ(x) − θ(x) ≤ log 4 · (√x + x^{1/3} + x^{1/5} + x^{1/7})`。
+归约本身不含新的解析内容：它只是「从 ψ 的误差界去掉素数幂修正」这一步标准操作。
+仓库里已有先例——已核验的拆题 `Conjectures.Cuts.Cut6572343416ef8333dfbf78a2`
+用同样的 Mathlib 引理从 ψ 误差推出了 θ 的单侧信息。
 
-  在 `x ≥ 10⁶` 上，右边每一项相对 `√x` 都在减小，在 `x = 10⁶` 处取最大：
+## 4. Lean 证明
 
-  `√x + x^{1/3} + x^{1/5} + x^{1/7} ≤ √x · (1 + 10⁻¹ + 10⁻⁰·⁸ + 10⁻⁶ᐟ⁷) < 1.125 √x`。
+见 `lean/proofs/cut-67bb9d0a/Cut67bb9d0a.lean`。拆题文件只能含一个 `theorem`（核验器
+`checklemma … reduce` 的要求），所有步骤都写在证明内部；只导入 `Mathlib`。
 
-  因此 `ψ(x) − θ(x) ≤ 1.3873 · 1.125 √x < 1.56 √x`，合计
+## 5. 验证方式与状态
 
-  `|θ(x) − x| ≤ (0.94 + 1.56) √x = 2.50 √x ≤ 3.9252 √x`。∎
-
-归约本身不含任何新的解析内容：它只是「从 ψ 的误差界去掉素数幂修正」这一步标准操作。
-这个操作在仓库里已有先例——已核验的拆题 `Conjectures.Cuts.Cut6572343416ef8333dfbf78a2`
-用同样的引理从 ψ 误差推出了 θ 的单侧信息。
-
-## 4. Lean 证明的形式
-
-拆题文件只能含一个 `theorem`（核验器 `checklemma … reduce` 的要求），所有步骤写在证明内部：
-
-```lean
-import Mathlib
-
-theorem Cut.XXX
-    (h1 : ∀ (x1 : ℝ), (10 : ℝ) ^ (6 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) →
-      |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1)
-    (h2 : ∀ (x1 : ℝ), (30000 : ℝ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (6 : ℕ) →
-      |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1) :
-    ∀ (x1 : ℝ), (30000 : ℝ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) →
-      |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1 := by
-  ...
-```
-
-提交到研究台前还必须满足它的静态守卫：文件里（含注释）不能出现双引号、书名号、
-紧贴字母数字的 `%`、`sorry`、非上限类的 `set_option`、`native_decide` 等。
-
-## 5. 验证方式
-
-1. `lake build Conjectures.Cuts.<模块名>` 在锁定的 Lean 4.36.0 + Mathlib 下编译通过；
-2. `lake env .lake/build/bin/checklemma <模块名> <命题文件> reduce`：核验拆题的形状
-   （2–4 条闭命题 → 冻结的父题命题）且证明只依赖标准公理；
-3. 等所有者验证后，再用 `python tools/goldbach.py claim <ID> --kind cut` 领取，
-   把内容放进分配的文件并 `submit`。
+| 步骤 | 状态 |
+|---|---|
+| `lake env lean` 在锁定的 Lean 4.36.0 + Mathlib 下编译 | 通过，零错误零警告 |
+| `#print axioms` | 只有 `propext`、`Classical.choice`、`Quot.sound` |
+| 研究台静态守卫（`tools/goldbach.py` 的 `local_check_proof`） | 通过 |
+| 父题命题与研究台冻结文本逐字节比对 | 一致 |
+| 核验器 `checklemma … reduce` | 结果见 `lean/proofs/cut-67bb9d0a/verification.md` |
+| `claim` / `submit` | **未执行**，等待仓库所有者验证 |
 
 ## 6. 相关文件
 
-- 数值验证脚本：`scripts/compute/theta_psi_profile.py`
-- 探索记录（包括走不通的路）：`docs/findings/`
-- Lean 证明工作稿与核验日志：`lean/proofs/`
+- 证明与核验记录：`lean/proofs/cut-67bb9d0a/`
+- 证明的数学内容、Lean 上的教训：`docs/findings/lean-cut-67bb9d0a.md`
+- 数值验证：`scripts/compute/theta_psi_profile.py`，结果 `docs/findings/theta-num-profile.md`
+- 文献：`docs/findings/lit-explicit-chebyshev-mertens.md`，`papers/references.bib`，`papers/notes/`

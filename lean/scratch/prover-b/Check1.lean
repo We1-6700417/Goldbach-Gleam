@@ -1,0 +1,19 @@
+import Mathlib
+
+#check @Chebyshev.psi_sub_theta_le_psi_add_psi_add_psi
+#check @Chebyshev.psi_sub_theta_ge_psi_add_psi_add_psi
+#check @Chebyshev.psi_le_const_mul_self
+#check @Chebyshev.psi_nonneg
+#check @Real.log_two_lt_d9
+#check @Real.log_two_gt_d9
+#check @Real.log_pow
+#check @Real.sqrt_eq_rpow
+#check @Real.rpow_le_rpow_of_exponent_le
+#check @Real.rpow_add
+#check @Real.rpow_natCast
+#check @Real.le_rpow_inv_iff_of_pos
+#check @Real.log_ten_eq
+#check @Real.sqrt_le_sqrt
+#check @Real.sqrt_sq_eq_abs
+#check @Real.rpow_nonneg
+#check @Real.rpow_pos_of_pos

@@ -1,0 +1,5 @@
+'Cut67bb9d0a' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	8m12.728s
+user	0m0.015s
+sys	0m0.031s

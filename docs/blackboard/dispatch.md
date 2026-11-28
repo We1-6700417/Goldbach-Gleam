@@ -25,3 +25,27 @@
   `2.964e-6/log x` 比 √x 量级的 θ 误差能给出的任何估计小约 4 个数量级，粗糙的 Abel/尾部估计不可能证明它。
 - 已核验的拆题 `Conjectures.Cuts.Cut6572343416ef8333dfbf78a2` 展示了从 `|ψ−x| ≤ 0.94√x` 推出
   `θ(x) ≤ x` 的标准转移（`ψ − θ ≈ √x` 超过了 ψ 误差）。新拆题都应复用这一技巧。
+
+## 2026-11-29 07:15 — 结果
+
+四个子 agent 都在 03:49 因 5 小时使用配额用尽而中断（配额 06:51 重置），没有一个是正常结束的。中断前的产出：
+
+| 代号 | 产出 | 位置 |
+|---|---|---|
+| `prover-b` | **完整的 Lean 证明**，编译通过、公理正确；数值账本与死路记录 | `lean/scratch/prover-b/` |
+| `theta-num` | θ、ψ 偏差的脚本与到 10⁸ 的结果（10⁹ 那次被中断） | `scripts/compute/theta_psi_profile.py`、`docs/findings/theta-num-profile.md` |
+| `lit` | 22 篇原文、14 份带页码的笔记；没有写出综合页 | `papers/`；综合页由主 agent 根据其日志补写 |
+| `mertens` | 无交付；分析由主 agent 自己完成 | `docs/findings/mertens-midrange-analysis.md` |
+
+**主攻路线的决定**：改做 `L-goldbach-cut-67bb9d0a3905be08e07a997a`（θ 的显式误差界）的拆题，
+因为 Mertens 中段命题的小常数来自直接计算（BJV 引理 16），无法用简单前提拆出。
+
+**并行尝试的效果**：主 agent 与 `prover-b` 互不参考地写同一个证明；`prover-b` 先成功，
+主 agent 的版本未完成（`lean/scratch/prover-a/NOTES.md`）。主 agent 随后独立重编译并核对了 `prover-b` 的文件。
+
+### 协作方式的回顾
+
+- 黑板（本目录）起了作用：三个 agent 都读了它，两个独立发现了目标文档里 Mathlib 常数的错误并写在各自的日志里。
+- 子 agent 之间不能直接通信，也没有互相读对方的日志（`prover-b` 的任务要求它不读 `prover-a`）。
+- 最大的问题是配额：四个 agent 同时跑，在 16 分钟内耗尽了配额。下次应当串行或减到一两个。
+- 长时间运行的任务（10⁹ 的数值扫描）要能从中断处续跑；这次没有。

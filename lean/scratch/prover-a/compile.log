@@ -1,0 +1,207 @@
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:35:16: error: don't know how to synthesize implicit argument `a`
+  @mul_le_mul_of_nonneg_left ℝ Real.instMul Real.instZero Real.instPreorder (x ^ ?m.388) 10 (x ^ 6⁻¹)
+    Real.instIsOrderedRing.toPosMulMono hroot10 (Real.rpow_nonneg (LT.lt.le hxpos) ?m.388)
+context:
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+⊢ ℝ
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:35:77: error: don't know how to synthesize placeholder for argument `y`
+context:
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+⊢ ℝ
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:35:11: error: failed to infer `have` declaration type
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:59:74: error: Application type mismatch: The argument
+  LT.lt.le hxpos
+has type
+  0 ≤ x
+but is expected to have type
+  0 < x
+in the application
+  Real.log_le_log (LT.lt.le hxpos)
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:61:45: error: Type mismatch
+  Real.log_le_log ?m.668 (LT.lt.le hpow')
+has type
+  Real.log (10 ^ 10) ≤ Real.log (2 ^ 35)
+but is expected to have type
+  10 * Real.log 10 ≤ Real.log (2 ^ 35)
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:56:49: error: unsolved goals
+case calc.step
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+hdiv3 : x ^ 3⁻¹ ≤ √x / 10
+hdiv6 : x ^ 6⁻¹ ≤ √x / 100
+hmono : ∀ {n : ℕ}, 6 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 6⁻¹
+hmono3 : ∀ {n : ℕ}, 3 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 3⁻¹
+hlog2 : 0 < Real.log 2
+hpow : 10 ^ 10 < 2 ^ 35
+hpow' : 10 ^ 10 < 2 ^ 35
+⊢ 35 * Real.log 2 < 35 * Real.log 2
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:65:52: error(lean.unknownIdentifier): Unknown constant `Nat.lt_floor_add_one_iff.mpr`
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:69:8: error(lean.unknownIdentifier): Unknown constant `Finset.insert`
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:72:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  2 ≤ b ≤ 34
+  0 ≤ a ≤ 34
+where
+ a := ↑⌊Real.log x / Real.log 2⌋₊
+ b := ↑n
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:73:22: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  LocallyFiniteOrder ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:74:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Finset.Icc 2 34
+in the target expression
+  ∑ n ∈ Finset.Icc 2 34, x ^ n⁻¹ ≤ 159 / 100 * √x
+
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+hdiv3 : x ^ 3⁻¹ ≤ √x / 10
+hdiv6 : x ^ 6⁻¹ ≤ √x / 100
+hmono : ∀ {n : ℕ}, 6 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 6⁻¹
+hmono3 : ∀ {n : ℕ}, 3 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 3⁻¹
+hlog2 : 0 < Real.log 2
+hlogx : Real.log x < 35 * Real.log 2
+hfloor : ⌊Real.log x / Real.log 2⌋₊ ≤ 34
+hsplit : Finset.Icc 2 34 = sorry
+⊢ ∑ n ∈ Finset.Icc 2 34, x ^ n⁻¹ ≤ 159 / 100 * √x
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:88:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  LocallyFiniteOrder ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:90:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  1 / ?a
+in the target expression
+  Chebyshev.psi x = Chebyshev.theta x + ∑ n ∈ Finset.Icc 2 34, Chebyshev.theta (x ^ (1 / ↑n))
+
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+hdiv3 : x ^ 3⁻¹ ≤ √x / 10
+hdiv6 : x ^ 6⁻¹ ≤ √x / 100
+hmono : ∀ {n : ℕ}, 6 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 6⁻¹
+hmono3 : ∀ {n : ℕ}, 3 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 3⁻¹
+hlog2 : 0 < Real.log 2
+hlogx : Real.log x < 35 * Real.log 2
+hfloor : ⌊Real.log x / Real.log 2⌋₊ ≤ 34
+hsplit : Finset.Icc 2 34 = sorry
+h : Chebyshev.psi x = Chebyshev.theta x + ∑ n ∈ Finset.Icc 2 34, Chebyshev.theta (x ^ (1 / ↑n))
+⊢ Chebyshev.psi x - Chebyshev.theta x = ∑ n ∈ Finset.Icc 2 34, Chebyshev.theta (x ^ n⁻¹)
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:93:10: error(lean.unknownIdentifier): Unknown identifier `hdecomp`
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:113:77: error: Function expected at
+  abs_sub ?m.1066 ?m.1067
+but this term has type
+  |?m.1066 - ?m.1067| ≤ |?m.1066| + |?m.1067|
+
+Note: Expected a function because this term is being applied to the argument
+  _
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:118:4: error: 'calc' expression has type
+  |Chebyshev.theta x - x| ≤ 3.9252 * √x
+of sort `Prop` but is expected to have type
+  LocallyFiniteOrder ℝ
+of sort `Type`
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:120:25: error: unsolved goals
+h1 : ∀ (x1 : ℝ), 10 ^ 6 ≤ x1 → x1 ≤ 10 ^ 10 → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+h2 : ∀ (x1 : ℝ), 30000 ≤ x1 → x1 ≤ 10 ^ 6 → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+x : ℝ
+hx0 : 30000 ≤ x
+hx1 : x ≤ 10 ^ 10
+hx : ¬x ≤ 10 ^ 6
+hx6 : 10 ^ 6 ≤ x
+hxpos : 0 < x
+hx1le : 1 ≤ x
+hx2 : 2 ≤ x
+hs : 0 < √x
+le_root_of_pow_le : ∀ {a x : ℝ}, 0 ≤ a → 0 ≤ x → ∀ (n : ℕ), 0 < n → a ^ n ≤ x → a ≤ x ^ (↑n)⁻¹
+hroot10 : 10 ≤ x ^ 6⁻¹
+hroot100 : 100 ≤ x ^ 3⁻¹
+hmul63 : x ^ 6⁻¹ * x ^ 3⁻¹ = √x
+hdiv3 : x ^ 3⁻¹ ≤ √x / 10
+hdiv6 : x ^ 6⁻¹ ≤ √x / 100
+hmono : ∀ {n : ℕ}, 6 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 6⁻¹
+hmono3 : ∀ {n : ℕ}, 3 ≤ n → x ^ (↑n)⁻¹ ≤ x ^ 3⁻¹
+hlog2 : 0 < Real.log 2
+hlogx : Real.log x < 35 * Real.log 2
+hfloor : ⌊Real.log x / Real.log 2⌋₊ ≤ 34
+hsplit : Finset.Icc 2 34 = sorry
+hsub : Chebyshev.psi x - Chebyshev.theta x ≤ Real.log 4 * (159 / 100 * √x)
+hlog4 : Real.log 4 ≤ 1.387
+hθψ : 0 ≤ Chebyshev.psi x - Chebyshev.theta x
+hmain : |Chebyshev.theta x - x| ≤ 0.94 * √x + Real.log 4 * (159 / 100 * √x)
+⊢ 314533 / 100000 * √x ≤ 9813 / 2500 * √x
+D:/math/Goldbach/lean/scratch/prover-a/Cut67bb9d0a.lean:71:17: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+real	0m34.913s
+user	0m0.031s
+sys	0m0.046s

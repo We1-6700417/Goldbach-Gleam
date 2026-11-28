@@ -1,0 +1,7 @@
+# Python dependencies for the literature scripts in scripts/fetch/.
+# Install into the project venv (through the proxy):
+#   HTTPS_PROXY=http://127.0.0.1:10808 HTTP_PROXY=http://127.0.0.1:10808 \
+#     /c/Users/w1857/miniconda3/envs/goldbach/python.exe -m pip install -r scripts/fetch/requirements.txt
+# fetch_papers.py itself needs only the standard library (urllib + xml).
+# pypdf is used by pdf2text.py to extract text from downloaded PDFs (installed: 7.2.0).
+pypdf==7.2.0
