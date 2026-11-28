@@ -1,0 +1,212 @@
+#### 平凡性模式扫描（全部 394 条）
+P1 含 .im 的命题: 0
+P2 数值前提可能自相矛盾的命题: 0
+P3 同时含集合差与交集的命题: 12 -> -045ad9b37, -1d51ebd1d, -431ec0143, -5ed010ec1, -6a20d180f, -bbc0081ab, -e22dd774b, -f999588d6, ket-deep-l, ket-deep-s, ket-deep-w, e-remainde
+P4 含 sdiff/Sdiff 的命题: 0
+P5 结论为纯基数比较的命题: 36
+
+#### 450–600 字符的命题（68 条）：中文说明 + Lean 命题开头
+● -238e3d427d5f922101a320bb | 0.6h | 在途=0 | 深=3 | exceptions
+    中文: L-goldbach-cut-d251c217e9e11d2465a7bac4 的拆题前提 1/2
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (2 : ℕ) ^ (↑(x4 x5) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (4 : ℕ) = (0 : ℕ) → x4 % (8 : ℕ) = (0 : ℕ) → have x9 
+● -7b5d3d7e54266ded358496b0 | 0.7h | 在途=0 | 深=3 | exceptions
+    中文: L-goldbach-cut-d251c217e9e11d2465a7bac4 的拆题前提 2/2
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (2 : ℕ) ^ (↑(x4 x5) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (4 : ℕ) = (0 : ℕ) → x4 % (8 : ℕ) = (4 : ℕ) → have x9 
+● -25237e74a55328cbc8cb593f | 1.1h | 在途=0 | 深=1 | frontier-grh-and-zero-chains
+    中文: 在三分之五水平以内，只对无平方因子的模数估计最坏互素余类误差总和。
+    Lean: have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => Finset.filter Squarefree (Finset.Icc (1 : ℕ) ⌊(↑x1 : ℝ) ^ (3 / 5 : ℝ)⌋₊); have x2 : ℕ → ℕ → ℕ → ℝ := fun (x2 x3 x4 : ℕ) => |∑ x5 ∈ Finset.Icc (1 : ℕ) x2 with x5 % x3 = x4 % x3, (ArithmeticFunction.vonMangoldt : ℕ → ℝ) x5 - (↑x2 : ℝ) / (↑x3.totient : ℝ)|; ∀ (
+● -c84933dedc6d4ddfd47ce24b | 1.1h | 在途=0 | 深=1 | frontier-grh-and-zero-chains
+    中文: 在同一水平内，只对含有素数平方因子的模数估计最坏互素余类误差总和。
+    Lean: have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => {x2 ∈ Finset.Icc (1 : ℕ) ⌊(↑x1 : ℝ) ^ (3 / 5 : ℝ)⌋₊ | ¬Squarefree x2}; have x2 : ℕ → ℕ → ℕ → ℝ := fun (x2 x3 x4 : ℕ) => |∑ x5 ∈ Finset.Icc (1 : ℕ) x2 with x5 % x3 = x4 % x3, (ArithmeticFunction.vonMangoldt : ℕ → ℝ) x5 - (↑x2 : ℝ) / (↑x3.totient : ℝ)|; ∀ (x3 
+● -200c592c9f4db9536600dcfc | 1.2h | 在途=1 | 深=1 | explicit-sieve-analytic-inputs
+    中文: L-goldbach-rh-schoenfeld-pi-assembly 的拆题前提 2/2
+    Lean: (∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ)) → have x2 : ℝ := Real.eulerMascheroniConstant + Real.log (Real.log (2 : ℝ)) + ∑' (x2 : ℕ), Real.log (2 : ℝ) ^ 
+● -bd114848783d83cf40f4abf8 | 1.2h | 在途=3 | 深=1 | explicit-sieve-analytic-inputs
+    中文: L-goldbach-rh-schoenfeld-pi-assembly 的拆题前提 1/2
+    Lean: (∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ)) → have x2 : ℝ := Real.eulerMascheroniConstant + Real.log (Real.log (2 : ℝ)) + ∑' (x2 : ℕ), Real.log (2 : ℝ) ^ 
+● -860475615ead36bf9e9abbe7 | 1.4h | 在途=0 | 深=4 | exceptions
+    中文: 对所有仿射曲线光滑的整数水平值，一致估计方框内的正整数解数。
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ (x8 : ℤ), (have x9 : Polynomial ℂ := Polynomial.map (Int.castRingHom ℂ) x1; ¬∃ (x10 : ℂ) (x11 : ℂ), Polynomial.eval x10 (Polynomial.derivative x9) = (0 : ℂ) ∧ Polynomial
+● -4f6e85659602d7b440cb45bc | 1.4h | 在途=0 | 深=1 | exceptions
+    中文: 对每对系数，以任意对数幂统一控制不存在合适互补素数商的目标数。
+    Lean: let x1 : ℕ → ℕ → ℕ → Prop := fun (x1 x2 x3 : ℕ) => {x4 ∈ Finset.range (x1 + (1 : ℕ)) | Nat.Prime x4 ∧ x2 * x4 ≤ x1 ∧ x3 ∣ x1 - x2 * x4 ∧ Nat.Prime ((x1 - x2 * x4) / x3) ∧ ((2 : ℝ) * ↑(x2 * x4) - ↑x1) ^ (2 : ℕ) ≤ (4 : ℝ) * ↑x1}.Nonempty; ∀ (x2 x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 : ℕ
+● -d251c217e9e11d2465a7bac4 | 1.6h | 在途=0 | 深=2 | exceptions
+    中文: L-goldbach-cut-3a9e1cb97827f31eb74b5085 的拆题前提 1/2
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (2 : ℕ) ^ (↑(x4 x5) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (4 : ℕ) = (0 : ℕ) → have x8 : Finset ℕ := Finset.filt
+● -e59d9ae7f16cb015d03c6755 | 1.6h | 在途=0 | 深=2 | exceptions
+    中文: L-goldbach-cut-3a9e1cb97827f31eb74b5085 的拆题前提 2/2
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (2 : ℕ) ^ (↑(x4 x5) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (4 : ℕ) = (2 : ℕ) → have x8 : Finset ℕ := Finset.filt
+● -41abc43041f207f79fe32397 | 1.8h | 在途=0 | 深=1 | frontier-grh-and-zero-chains
+    中文: 在三分之五水平以内，对各模数互素剩余类偏离其自身均值的最坏误差求和。
+    Lean: ∀ (x1 : ℝ), (0 : ℝ) < x1 → ∃ (x3 : ℝ) (x4 : ℕ), (0 : ℝ) < x3 ∧ ∀ (x5 : ℕ), x4 ≤ x5 → ∃ (x7 : ℕ → ℝ), (∀ x8 ∈ Finset.Icc (1 : ℕ) ⌊(↑x5 : ℝ) ^ (3 / 5 : ℝ)⌋₊, ∀ (x10 : ℕ), x10.Coprime x8 → |∑ x12 ∈ Finset.Icc (1 : ℕ) x5 with x12 % x8 = x10 % x8, (ArithmeticFunction.vonMangoldt : ℕ → ℝ) x12 - (∑ x12 ∈ F
+● -3f153d6d2ee00a2de9073927 | 2.2h | 在途=0 | 深=2 | exceptions
+    中文: L-goldbach-cut-fffb7eb7e6eec207cada90da 的拆题前提 2/2
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → (2 : ℕ) + (1 : ℕ) ≤ x6 → ∀ x9 ⊆ Finset.Icc (1 : ℕ) x6, have x11 : Finset (Fin (4 : ℕ) → ℕ) := Fintype.piFinset fun (x11 : Fin (4 : ℕ)) => x9; have x12 : (Fin (4 : ℕ) → ℕ) 
+● -000cdd76013c03af172c1ea9 | 2.5h | 在途=0 | 深=1 | explicit-sieve-analytic-inputs
+    中文: L-goldbach-mertens-tail-js32 的拆题前提 1/2
+    Lean: have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (10 : ℝ) ^ (12 : ℕ) < x2 → x2 ≤ (10 : ℝ) ^ (15 : ℕ) → Real.log (Real.log x2) + x1 - 2964e-9 / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with N
+● -3a9e1cb97827f31eb74b5085 | 2.5h | 在途=0 | 深=1 | exceptions
+    中文: 在 3 mod 4 的奇目标类上，同样的支撑盈余。
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime (↑x3 : ℕ) ∧ x2 = (↑x3 : ℕ) + ∑ x5 : Fin x1, (2 : ℕ) ^ ((↑(x4 x5) : ℕ) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → have x7 : Finset ℕ := Finset.filter Odd 
+● -cbc86ab94ab099799958268e | 2.5h | 在途=0 | 深=1 | exceptions
+    中文: 在 1 mod 4 的奇目标类上，一个素数加两个或三个二幂的两类表示支撑数之和超过该类基数的固定正比例。
+    Lean: let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (1 : ℕ))) (x4 : Fin x1 → Fin (x2 + (1 : ℕ))), Nat.Prime (↑x3 : ℕ) ∧ x2 = (↑x3 : ℕ) + ∑ x5 : Fin x1, (2 : ℕ) ^ ((↑(x4 x5) : ℕ) + (1 : ℕ)); ∃ (x2 : ℝ), (0 : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → have x7 : Finset ℕ := Finset.filter Odd 
+● -4bb11765c6173062c9729b8e | 2.5h | 在途=0 | 深=4 | vaughan-bilinear
+    中文: L-goldbach-cut-6ec80692b1ed09dd47ea56b6 的拆题前提 1/2
+    Lean: have x1 : ℕ → ℝ := fun (x1 : ℕ) => ArithmeticFunction.vonMangoldt x1; have x2 : (ℕ → ℝ) → ℕ → ℕ → ℝ := fun (x2 : ℕ → ℝ) (x3 x4 : ℕ) => ∑ x5 ∈ Finset.Icc (1 : ℕ) ((x3 - (1 : ℕ)) / x4), ∑ x6 ∈ Finset.range (x3 - x4 * x5), x2 x6 * x2 (x6 + x4 * x5); ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ),
+● -91bc15b62d7349cc9ea2a30e | 2.6h | 在途=1 | 深=2 | exceptions
+    中文: L-goldbach-cut-d114212d6c52bf3acc0a2d0c 的拆题前提 2/2
+    Lean: have x1 : Polynomial ℤ → Finset ℕ → ℝ → ℂ := fun (x1 : Polynomial ℤ) (x2 : Finset ℕ) (x3 : ℝ) => ∑ x4 : ↥x2, Complex.exp ((2 : ℂ) * ↑Real.pi * Complex.I * ↑(Polynomial.eval (↑↑x4) x1) * ↑x3); ∀ (x2 : Polynomial ℤ), (3 : ℕ) ≤ x2.natDegree → ∀ (x4 : ℝ), (0 : ℝ) < x4 → ∃ (x6 : ℝ), (0 : ℝ) < x6 ∧ ∀ (x7 
+● -991fba3dc9691a61bf8f6a62 | 2.8h | 在途=0 | 深=1 | exceptions
+    中文: 对有序三元组的多项式值之和相等、坐标和不同的配对，证明一致的计数上界 C M^ε |A|³。
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : (Fin (3 : ℕ) → ↥x8) → ℤ := fun (x10 : Fin (3 : ℕ) → ↥x8) => ∑ x11 : Fin (3 : ℕ), Polynomial.eval (↑↑(x10 x11)) x1; have x11 : (Fin
+● -50a40513c436e24f66c452da | 3.0h | 在途=0 | 深=1 | exceptions
+    中文: 在原有 GRH 和轮模范围下，求两点素数配对权重的统一下界，仅保留同时整除 N、W 的素数修正。
+    Lean: (∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (0 : ℝ) < x4.re → x4.re < (1 : ℝ) → DirichletCharacter.LFunction x3 x4 = (0 : ℂ) → x4.re = (1 / 2 : ℝ)) → have x2 : ℕ → ℝ := fun (x2 : ℕ) => if Nat.Prime x2 then Real.log ↑x2 else (0 : ℝ); have x3 : ℕ → ℝ := fun (x3 : ℕ) => ∑ x4 ∈
+● -d55c623036f94675316625bd | 3.0h | 在途=0 | 深=1 | minor-truncation
+    中文: 在奇数目标上，证明原始二阶矩比 4 N L⁶ 至少小一个固定比例。
+    Lean: have x1 : ℕ → ℕ := fun (x1 : ℕ) => Nat.log (2 : ℕ) x1; have x2 : ℕ → ℕ → ℝ := fun (x2 x3 : ℕ) => ∑ x4 ∈ Finset.Icc (1 : ℕ) (x1 x2), ∑ x5 ∈ Finset.Icc (1 : ℕ) (x1 x2), ∑ x6 ∈ Finset.Icc (1 : ℕ) (x1 x2), have x7 : ℕ := x3 - ((2 : ℕ) ^ x4 + (2 : ℕ) ^ x5 + (2 : ℕ) ^ x6); if Nat.Prime x7 then Real.log (↑
+● -a7139871ace81aa46d790b67 | 3.4h | 在途=0 | 深=1 | minor-truncation
+    中文: 短移位（解析输入）：对每个 ε>0 与充分大的 N，所有 0 < h ≤ √N 使差为 h 的素数对计数不超过 (283/50+ε)·C₀·N·localFactor/(log N)²。
+    Lean: ∀ (x1 : ℝ), (0 : ℝ) < x1 → ∃ (x3 : ℕ), ∀ (x4 x5 : ℕ), x3 ≤ x4 → (0 : ℕ) < x5 → x5 ≤ x4.sqrt → (↑{x9 ∈ Finset.range (x4 + (1 : ℕ)) | Nat.Prime x9 ∧ x9 + x5 ≤ x4 ∧ Nat.Prime (x9 + x5)}.card : ℝ) ≤ ((((283 / 50 : ℝ) + x1) * ∏' (x9 : ℕ), if Nat.Prime x9 ∧ (2 : ℕ) < x9 then (1 : ℝ) - (1 : ℝ) / ((↑x9 : ℝ)
+● -faf7a3f63284dea7220001c5 | 3.4h | 在途=0 | 深=1 | minor-truncation
+    中文: 长移位（解析输入）：对每个 ε>0 与充分大的 N，所有 √N < h < N 使差为 h 的素数对计数不超过 (283/50+ε)·C₀·N·localFactor/(log N)²。
+    Lean: ∀ (x1 : ℝ), (0 : ℝ) < x1 → ∃ (x3 : ℕ), ∀ (x4 x5 : ℕ), x3 ≤ x4 → (0 : ℕ) < x5 → x4.sqrt < x5 → x5 < x4 → (↑{x10 ∈ Finset.range (x4 + (1 : ℕ)) | Nat.Prime x10 ∧ x10 + x5 ≤ x4 ∧ Nat.Prime (x10 + x5)}.card : ℝ) ≤ ((((283 / 50 : ℝ) + x1) * ∏' (x10 : ℕ), if Nat.Prime x10 ∧ (2 : ℕ) < x10 then (1 : ℝ) - (1 
+● -5cc021679356f45c4050e429 | 3.5h | 在途=0 | 深=1 | farey-inverse-sieve
+    中文: 粗糙半素数的中央质量（解析输入）：对充分大的每个偶数 N，中央窗 [N/4, 3N/4] 中使 N−p 为两个均大于 N^(1/6) 的素数之积的素数 p 至少有 (27/25)·C₀·D·N/(lo
+    Lean: ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → (27 / 25 : ℝ) * (((∏' (x5 : ℕ), if Nat.Prime x5 ∧ (2 : ℕ) < x5 then (1 : ℝ) - (1 : ℝ) / ((↑x5 : ℝ) - (1 : ℝ)) ^ (2 : ℕ) else (1 : ℝ)) * ∏ x5 ∈ x2.primeFactors with (2 : ℕ) < x5, ((↑x5 : ℝ) - (1 : ℝ)) / ((↑x5 : ℝ) - (2 : ℝ))) * (↑x2 : ℝ) / Real.log (↑x2 : ℝ
+● -dea4b3881ad28d0974de1a33 | 3.5h | 在途=0 | 深=1 | minor-truncation
+    中文: δ = 1/2 时例外集的计数界：存在 X₀，使所有足够大的 X 有计数 ≤ X^(1/2)。
+    Lean: have x1 : ℕ → ℕ := fun (x1 : ℕ) => Nat.log (2 : ℕ) x1; have x2 : ℕ → ℕ → ℝ := fun (x2 x3 : ℕ) => ∑ x4 ∈ Finset.Icc (1 : ℕ) (x1 x2), ∑ x5 ∈ Finset.Icc (1 : ℕ) (x1 x2), ∑ x6 ∈ Finset.Icc (1 : ℕ) (x1 x2), have x7 : ℕ := x3 - ((2 : ℕ) ^ x4 + (2 : ℕ) ^ x5 + (2 : ℕ) ^ x6); if Nat.Prime x7 then Real.log ↑x
+● -1b3436f019d83e4616916c27 | 3.9h | 在途=1 | 深=4 | exceptions
+    中文: L-goldbach-cut-5eb70d35d0d67d8ffb2800d9 的拆题前提 2/2
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → x1.natDegree ≠ (3 : ℕ) → ∀ (x4 : ℝ), (0 : ℝ) < x4 → ∃ (x6 : ℝ), (0 : ℝ) < x6 ∧ ∀ (x7 : ℕ), (2 : ℕ) ≤ x7 → (2 : ℕ) + (1 : ℕ) ≤ x7 → ∀ x10 ⊆ Finset.Icc (1 : ℕ) x7, have x12 : Finset (Fin (3 : ℕ) → ℕ) := Fintype.piFinset fun (x12 : Fin (3 : ℕ)) => x10; ha
+● -f00bacf4037ddbe4a99d60e0 | 4.3h | 在途=0 | 深=2 | exceptions
+    中文: 对 H 乘以 (1+log X)^(A+1) 仍小于整数平方根的较短窗口，证明中央素数表示不足的目标数界。
+    Lean: have x1 : ℕ → ℕ := fun (x1 : ℕ) => {x2 ∈ Finset.range (x1 + (1 : ℕ)) | Nat.Prime x2 ∧ Nat.Prime (x1 - x2) ∧ x1 ≤ (3 : ℕ) * x2 ∧ (3 : ℕ) * x2 ≤ (2 : ℕ) * x1}.card; ∀ (x2 : ℝ), (0 : ℝ) < x2 → ∀ (x4 : ℕ), ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∃ (x6 : ℕ), ∀ (x7 x8 : ℕ), x6 ≤ x7 → x8 ≤ x7 → (↑x7 : ℝ) ^ ((7 / 120 : 
+● -6ec80692b1ed09dd47ea56b6 | 4.8h | 在途=0 | 深=3 | vaughan-bilinear
+    中文: 对所有允许的 N、p 和截断 X，纯素数对数权重的相关差满足原问题的正指数界。
+    Lean: have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (0 : ℝ); have x2 : (ℕ → ℝ) → ℕ → ℕ → ℝ := fun (x2 : ℕ → ℝ) (x3 x4 : ℕ) => ∑ x5 ∈ Finset.Icc (1 : ℕ) ((x3 - (1 : ℕ)) / x4), ∑ x6 ∈ Finset.range (x3 - x4 * x5), x2 x6 * x2 (x6 + x4 * x5); ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℕ), ∀
+● -f3b8295147feeadf4ba8e477 | 4.8h | 在途=0 | 深=1 | exceptions
+    中文: 二进间隙素数对（解析输入）：存在 c>0 与 X₀，对每个 X≥X₀，低带 e≤⌊log₂X⌋/4 与高带 ⌊log₂X⌋/4<f≤⌊log₂X⌋/2 中满足 X≤p+2^e<2X 且 p+2^e=q
+    Lean: ∃ (x1 : ℝ), (0 : ℝ) < x1 ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → x1 * ↑x3 ≤ ∑ x5 ∈ Finset.Icc (1 : ℕ) (Nat.log (2 : ℕ) x3 / (2 : ℕ) / (2 : ℕ)), ∑ x6 ∈ Finset.Icc (Nat.log (2 : ℕ) x3 / (2 : ℕ) / (2 : ℕ) + (1 : ℕ)) (Nat.log (2 : ℕ) x3 / (2 : ℕ)), ∑ x7 ∈ Finset.range ((2 : ℕ) * x3), ∑ x8 ∈ Finset.range ((2
+● -39a7c9bfd1028e263cc3e532 | 4.8h | 在途=0 | 深=1 | finite-rfc-third
+    中文: 在 D* 上，每个 n 或有普通哥德巴赫表示，或有两个素数加数 p 不同的高段表示 n=p+rv，其中 r<v 为素数、r 不整除 n 且 r³>n。
+    Lean: ∀ (x1 : ℕ), (4000000000000000000 : ℕ) < x1 → (30 : ℕ) ∣ x1 → ↑x1 < Real.exp (Real.exp (19 / 5 : ℝ)) → (∃ (x5 : ℕ) (x6 : ℕ), Nat.Prime x5 ∧ Nat.Prime x6 ∧ x5 + x6 = x1) ∨ ∃ (x5 : ℕ) (x6 : ℕ) (x7 : ℕ) (x8 : ℕ) (x9 : ℕ) (x10 : ℕ), x5 ≠ x8 ∧ (Nat.Prime x5 ∧ Nat.Prime x6 ∧ Nat.Prime x7 ∧ x6 < x7 ∧ ¬x6 ∣ 
+● -db37fed14c3ae7a60e30791f | 4.8h | 在途=0 | 深=1 | explicit-sieve-analytic-inputs
+    中文: 尾段（x > exp 100）上 Mertens 尾项的双侧估计。
+    Lean: ∀ (x1 : ℝ), Real.exp (100 : ℝ) < x1 → Real.log (Real.log x1) + (Real.eulerMascheroniConstant + ∑' (x3 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ))) - 2964e-9 / Real.log x1 ≤ ∑ x3 ∈ Finset.range ⌈x1⌉₊ with Nat.Prime x3, (1 : ℝ) / (↑x3 : ℝ) ∧ ∑ x3 ∈ Fin
+● -bce67d4a088a33fc40a0cd0d | 5.3h | 在途=0 | 深=1 | exceptions
+    中文: 控制平方样本中同时避开特殊素数形式和两个陈指标之和的例外数。
+    Lean: let x1 : ℕ → Prop := fun (x1 : ℕ) => Nat.Prime x1 ∧ (x1 + (2 : ℕ)).primeFactorsList.length ≤ (2 : ℕ); let x2 : ℕ → Prop := fun (x2 : ℕ) => ¬((x2 = (1 : ℕ) ∨ (3 : ℕ) ∣ x2) ∧ Nat.Prime ((6 : ℕ) * x2 + (1 : ℕ)) ∧ Nat.Prime ((2 : ℕ) * x2 + (1 : ℕ))) ∧ ¬{x3 ∈ Finset.range x2 | x1 ((6 : ℕ) * x3 + (5 : ℕ))
+● -912c938106b5c25f04a60345 | 5.5h | 在途=0 | 深=2 | exceptions
+    中文: 对次数至少为四的整系数多项式，控制六个指标两两不同的三元组等和碰撞数。
+    Lean: ∀ (x1 : Polynomial ℤ), (4 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : (Fin (3 : ℕ) → ↥x8) → ℤ := fun (x10 : Fin (3 : ℕ) → ↥x8) => ∑ x11 : Fin (3 : ℕ), Polynomial.eval (↑↑(x10 x11)) x1; have x11 : Fins
+● -8333773a581a76a80c674047 | 5.5h | 在途=1 | 深=2 | exceptions
+    中文: 对三次整系数多项式，控制六个指标两两不同的三元组等和碰撞数。
+    Lean: ∀ (x1 : Polynomial ℤ), x1.natDegree = (3 : ℕ) → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : (Fin (3 : ℕ) → ↥x8) → ℤ := fun (x10 : Fin (3 : ℕ) → ↥x8) => ∑ x11 : Fin (3 : ℕ), Polynomial.eval (↑↑(x10 x11)) x1; have x11 : Fins
+● -00d8203ec3951bd1b1ea9803 | 5.6h | 在途=0 | 深=1 | explicit-sieve-analytic-inputs
+    中文: 在 exp(10) 与十的十二次方之间使用中段双边估计。
+    Lean: have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), Real.exp (10 : ℝ) < x2 → x2 ≤ (10 : ℝ) ^ (12 : ℕ) → Real.log (Real.log x2) + x1 - 2964e-9 / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat
+● -2af9a8793fd8df8dd7f25015 | 5.6h | 在途=0 | 深=2 | vaughan-bilinear
+    中文: 对每个允许的截断点，控制冯·曼戈尔特权重在 p² 正倍数位移与 p 正倍数位移平均之间的有符号相关差。
+    Lean: have x1 : (ℕ → ℝ) → ℕ → ℕ → ℝ := fun (x1 : ℕ → ℝ) (x2 x3 : ℕ) => ∑ x4 ∈ Finset.Icc (1 : ℕ) ((x2 - (1 : ℕ)) / x3), ∑ x5 ∈ Finset.range (x2 - x3 * x4), x1 x5 * x1 (x5 + x3 * x4); ∀ (x2 : ℝ), (0 : ℝ) < x2 → ∃ (x4 : ℕ), ∀ (x5 x6 : ℕ), x4 ≤ x5 → (2 : ℕ) ≤ x5 → Nat.Prime x6 → (x6 ^ (2 : ℕ)) ^ (2 : ℕ) ≤ x5
+● -4379276139ff6eb74dfd05fc | 5.9h | 在途=0 | 深=3 | exceptions
+    中文: L-goldbach-cut-623eb52cdf1bd37a88d7d4b7 的拆题前提 2/2
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → (2 : ℕ) + (1 : ℕ) ≤ x6 → ∀ x9 ⊆ Finset.Icc (1 : ℕ) x6, have x11 : Finset (Fin (3 : ℕ) → ℕ) := Fintype.piFinset fun (x11 : Fin (3 : ℕ)) => x9; have x12 : (Fin (3 : ℕ) → ℕ) 
+● -107d6cf374d0c7b10a5901f4 | 6.5h | 在途=0 | 深=1 | minor-truncation
+    中文: 对每个充分大的偶数目标，存在同一范围内的一组截断参数，使带符号计数的二阶矩低于给定阈值。
+    Lean: ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → ∃ (x4 : ℕ) (x5 : ℕ), (0 : ℕ) < x4 ∧ x5 + (3 : ℕ) * (2 : ℕ) ^ x4 ≤ x2 / (1000000 : ℕ) ∧ have x6 : ℕ → ℕ → ℝ := fun (x6 x7 : ℕ) => ∑ x8 : Fin x6 → Fin x4, have x9 : ℕ := x7 - ∑ x9 : Fin x6, (2 : ℕ) ^ (↑(x8 x9) + (1 : ℕ)); if x5 < x9 ∧ Nat.Prime x9 then Real.log ↑x9 el
+● -5eb70d35d0d67d8ffb2800d9 | 6.8h | 在途=0 | 深=3 | exceptions
+    中文: L-goldbach-cut-623eb52cdf1bd37a88d7d4b7 的拆题前提 2/2
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → x1.natDegree ≠ (3 : ℕ) → ∀ (x4 : ℝ), (0 : ℝ) < x4 → ∃ (x6 : ℝ), (0 : ℝ) < x6 ∧ ∀ (x7 : ℕ), (2 : ℕ) ≤ x7 → ∀ x9 ⊆ Finset.Icc (1 : ℕ) x7, have x11 : Finset (Fin (3 : ℕ) → ℕ) := Fintype.piFinset fun (x11 : Fin (3 : ℕ)) => x9; have x12 : (Fin (3 : ℕ) → ℕ) 
+● -35d05a47eb26f61a1d223d68 | 7.0h | 在途=0 | 深=1 | exceptions
+    中文: 尾部 `10^6 ≤ k` 上的二进带质量下界（承载全部渐近内容）。
+    Lean: have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (0 : ℝ); have x2 : ℕ → ℝ := fun (x2 : ℕ) => ∑ x3 ∈ Finset.range (x2 + (1 : ℕ)) with x2 ≤ (3 : ℕ) * x3 ∧ (3 : ℕ) * x3 ≤ (2 : ℕ) * x2, x1 x3 * x1 (x2 - x3); ∃ (x3 : ℝ), (0 : ℝ) < x3 ∧ ∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5 → (10 : ℕ) ^
+● -78953fd90e03a2b392177ff7 | 7.0h | 在途=0 | 深=1 | exceptions
+    中文: L-goldbach-chen-coprime-shift-products 的拆题前提 4/4
+    Lean: let x1 : ℕ → Prop := fun (x1 : ℕ) => Nat.Prime x1 ∧ (x1 + (2 : ℕ)).primeFactorsList.length ≤ (2 : ℕ); let x2 : ℕ → ℕ → Finset ℕ := fun (x2 x3 : ℕ) => {x4 ∈ Finset.range (x2 + (1 : ℕ)) | x1 x4 ∧ x1 (x2 - x4) ∧ x4 ≠ x2 - x4 ∧ x3 ≤ (x4 + (2 : ℕ)).minFac}; ∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ
+● unsmooth-psi-ap | 7.2h | 在途=1 | 深=0 | explicit-sieve-analytic-inputs
+    中文: Grenié–Molteni（2019，推论 1）算术级数显式 GRH 界：对 x ≥ 100、d ≥ 3 且 gcd(a, d) = 1，成立 |ψ(x; d, a) − x/φ(d)| ≤ √x 
+    Lean: (∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0) → ∀ (x : ℝ) (d a : ℕ), 100 ≤ x → 3 ≤ d → Nat.Coprime a d → |(∑ n ∈ (Finset.Icc 1 ⌊x⌋₊).filter (fun n => Nat.ModEq d n a), ArithmeticFunction.vonMangoldt n) - x / (Nat.to
+● schoenfeld-pi-assembly | 7.2h | 在途=5 | 深=0 | explicit-sieve-analytic-inputs
+    中文: 纯 Mathlib GRH/RH 下的 Schoenfeld（1976，推论 1）素数计数总装界：对一切 x ≥ 2657，|π(x) − (Li(x) + li(2))| ≤ √x log x / 
+    Lean: (∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0) → let li2 : ℝ := Real.eulerMascheroniConstant + Real.log (Real.log 2) + ∑' k : ℕ, (Real.log 2) ^ (k + 1) / (((k + 1 : ℕ) : ℝ) * ((k + 1).factorial : ℝ)); ∀ x : ℝ, 2657 ≤
+● -623eb52cdf1bd37a88d7d4b7 | 7.2h | 在途=0 | 深=2 | exceptions
+    中文: 排除重排后，控制三元组等和碰撞数。三次多项式允许支撑大小四次幂，更高次数要求三次幂。
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : Finset (Fin (3 : ℕ) → ℕ) := Fintype.piFinset fun (x10 : Fin (3 : ℕ)) => x8; have x11 : (Fin (3 : ℕ) → ℕ) → ℤ := fun (x11 : Fin (3 
+● -785caaca7b618816f35d1354 | 7.2h | 在途=0 | 深=1 | vaughan-bilinear
+    中文: 对所有前缀 X ≤ N，控制冯·曼戈尔特权重在模 p 的每个剩余类内向模 p² 提升时的离均平方和。
+    Lean: have x1 : (ℕ → ℝ) → ℕ → ℕ → ℝ := fun (x1 : ℕ → ℝ) (x2 x3 : ℕ) => have x4 : ℕ → ℕ → ℝ := fun (x4 x5 : ℕ) => ∑ x6 ∈ Finset.range x2 with x6 % x3 ^ (2 : ℕ) = x4 + x3 * x5, x1 x6; ∑ x5 ∈ Finset.range x3, ∑ x6 ∈ Finset.range x3, (x4 x5 x6 - (∑ x7 ∈ Finset.range x3, x4 x5 x7) / ↑x3) ^ (2 : ℕ); ∀ (x2 : ℝ),
+● -ed80da70d3c644513f4027b1 | 7.2h | 在途=0 | 深=1 | frontier-grh-and-zero-chains
+    中文: 中区间（开放前沿）：对每个 A>0，存在 C 与阈值，使 X^(1/2) < q ≤ X^(3/5) 范围内的每个既约类上 ψ(X;q,a)−X/φ(q) 都不超过 B q，且 B q 在该范围上的和
+    Lean: ∀ (x1 : ℝ), (0 : ℝ) < x1 → ∃ (x3 : ℝ) (x4 : ℕ), (0 : ℝ) < x3 ∧ ∀ (x5 : ℕ), x4 ≤ x5 → ∃ (x7 : ℕ → ℝ), (∀ x8 ∈ Finset.Icc (⌊(↑x5 : ℝ) ^ (1 / 2 : ℝ)⌋₊ + (1 : ℕ)) ⌊(↑x5 : ℝ) ^ (3 / 5 : ℝ)⌋₊, ∀ (x10 : ℕ), x10.Coprime x8 → |∑ x12 ∈ Finset.Icc (1 : ℕ) x5 with x12 % x8 = x10 % x8, (ArithmeticFunction.vonMan
+● -6853587e4ce0c24fa2092d4b | 8.0h | 在途=0 | 深=1 | exceptions
+    中文: 在题面允许的短区间上，估计中央素数表示数不足的偶数目标。
+    Lean: have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => {x2 ∈ Finset.range (x1 + (1 : ℕ)) | Nat.Prime x2 ∧ Nat.Prime (x1 - x2) ∧ x1 ≤ (3 : ℕ) * x2 ∧ (3 : ℕ) * x2 ≤ (2 : ℕ) * x1}; ∀ (x2 : ℝ), (0 : ℝ) < x2 → ∀ (x4 : ℕ), ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∃ (x6 : ℕ), ∀ (x7 x8 : ℕ), x6 ≤ x7 → x8 ≤ x7 → (↑x7 : ℝ) ^ ((7 / 120 
+● -cf31ee0035dd0c15996af01a | 8.1h | 在途=0 | 深=1 | rough-fifth-parity
+    中文: 解析 parity 预算（Liouville 和与哥德巴赫表示数的联合下界）：存在 N₀，对每个充分大的偶数 N，中央粗糙候选集满足 2|C N| ≤ 5·Σ_{p∈C N} λ(N−p) + 10·
+    Lean: ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → (2 : ℝ) * ↑{x5 ∈ Finset.range x2 | Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) * x2 ∧ (1 : ℕ) < x2 - x5 ∧ x2 < (x2 - x5).minFac ^ (5 : ℕ)}.card ≤ (5 : ℝ) * ∑ x5 ∈ Finset.range x2 with Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) 
+● -756d10db76cd43da7f0162e7 | 8.6h | 在途=0 | 深=1 | odd-character-interference
+    中文: L-goldbach-dyadic-cell-reflected-cancellation 的拆题前提 2/2
+    Lean: have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (0 : ℝ); ∃ (x2 : ℕ), ∀ x3 ≥ x2, have x5 : ℕ := (2 : ℕ) ^ x3; have x6 : ℕ := (2 : ℕ) ^ (x3 - x3 / (4 : ℕ)); have x7 : ℕ := (2 : ℕ) ^ (x3 / (4 : ℕ) - (3 : ℕ)); have x8 : ℕ → ℕ → ℕ := fun (x8 x9 : ℕ) => x5 / (2 : ℕ) + x8 * x6 + x
+● -f4329697d080a9cd3944119f | 10.4h | 在途=0 | 深=1 | rough-fifth-parity
+    中文: 奇数个素因子的补数占比下界（解析输入）：存在固定的 δ∈(0,1/5)，对充分大的每个偶数 N，C N 中使 N−p 的素因子个数（计重）为奇数的 p 至少占 (3/10+δ)。
+    Lean: ∃ (x1 : ℝ), (0 : ℝ) < x1 ∧ x1 < (1 / 5 : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → Even x3 → ((3 / 10 : ℝ) + x1) * ↑{x6 ∈ Finset.range x3 | Nat.Prime x6 ∧ x3 < (3 : ℕ) * x6 ∧ (3 : ℕ) * x6 < (2 : ℕ) * x3 ∧ (1 : ℕ) < x3 - x6 ∧ x3 < (x3 - x6).minFac ^ (5 : ℕ)}.card ≤ ↑{x6 ∈ {x6 ∈ Finset.range x3 | Nat.Pri
+● -ee65927f1e161cd7bc31d1be | 11.9h | 在途=0 | 深=1 | exceptions
+    中文: 相邻目标的好移位密度（解析输入）：对每个充分大的偶数 n，使 n − 2^e 为两素数之和的可容许移位数加上使 n + 2 − 2^e 为两素数之和的可容许移位数，严格大于可容许移位总数。
+    Lean: ∃ (x1 : ℕ), ∀ x2 ≥ x1, Even x2 → {x5 ∈ Finset.Icc (1 : ℕ) x2 | (2 : ℕ) ≤ x5 ∧ ((2 : ℕ) ^ x5) ^ (2 : ℕ) ≤ x2 ∧ (0 : ℕ) < {x6 ∈ Finset.range (x2 - (2 : ℕ) ^ x5 + (1 : ℕ)) | Nat.Prime x6 ∧ Nat.Prime (x2 - (2 : ℕ) ^ x5 - x6)}.card}.card + {x5 ∈ Finset.Icc (1 : ℕ) x2 | (2 : ℕ) ≤ x5 ∧ ((2 : ℕ) ^ x5) ^ (2 
+● -792bba92cd6ba2aa675ab0a4 | 12.0h | 在途=0 | 深=1 | exceptions
+    中文: 两个三元组之间没有共享指标时，控制多项式值的等和碰撞数。
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : (Fin (3 : ℕ) → ↥x8) → ℤ := fun (x10 : Fin (3 : ℕ) → ↥x8) => ∑ x11 : Fin (3 : ℕ), Polynomial.eval (↑↑(x10 x11)) x1; have x11 : Fins
+● ey-buchstab-reflected-limit | 12.3h | 在途=0 | 深=0 | farey-inverse-sieve
+    中文: 对每个充分大的偶数，确定中央反射窗口中立方根粗糙数对的归一化极限。
+    Lean: by classical exact let I := fun n : ℕ => Finset.Icc ((n+2)/3) ((2*n)/3); let P := fun z : ℕ => (Finset.Icc 2 z).filter Nat.Prime; let V := fun n z : ℕ => ((I n).card:ℝ)*(n.totient:ℝ)/n * ∏ p ∈ (P z).filter (fun p => ¬ p ∣ n), (1-2/(p:ℝ)); let S := fun n z : ℕ => ((I n).filter (fun u => u.Coprime n ∧
+● -d114212d6c52bf3acc0a2d0c | 12.3h | 在途=0 | 深=1 | exceptions
+    中文: 控制六次矩超过支撑大小平方乘二次矩的正部，聚焦大谱值。
+    Lean: have x1 : Polynomial ℤ → Finset ℕ → ℝ → ℂ := fun (x1 : Polynomial ℤ) (x2 : Finset ℕ) (x3 : ℝ) => ∑ x4 : ↥x2, Complex.exp ((2 : ℂ) * ↑Real.pi * Complex.I * ↑(Polynomial.eval (↑↑x4) x1) * ↑x3); ∀ (x2 : Polynomial ℤ), (3 : ℕ) ≤ x2.natDegree → ∀ (x4 : ℝ), (0 : ℝ) < x4 → ∃ (x6 : ℝ), (0 : ℝ) < x6 ∧ ∀ (x7 
+● n-prime-reservoir | 13.2h | 在途=0 | 深=0 | exceptions
+    中文: 构造一个固定素数集 B，至 X 只用 O(log X·log log X) 个元素。在每个长度 √X≤H≤X 的窗口 (X,X+H]，除 O(H/log² X) 个偶数外，每个偶数至少有 c log 
+    Lean: by classical exact ∃ B : Set ℕ, (∀ p ∈ B, Nat.Prime p) ∧ ∃ C c : ℝ, 0 < C ∧ 0 < c ∧ ∃ T : ℕ, ∀ X : ℕ, T ≤ X → (((Finset.Icc 1 X).filter (fun p => p ∈ B)).card : ℝ) ≤ C*Real.log (X : ℝ)*Real.log (Real.log (X : ℝ)) ∧ ∀ H : ℕ, X ≤ H^2 → H ≤ X → let small := fun n : ℕ => (((Finset.Icc 1 n).filter (fun p
+● -fffb7eb7e6eec207cada90da | 13.6h | 在途=0 | 深=1 | exceptions
+    中文: 剔除右侧只是左侧重排的解，按三次或更高次数的规定稀疏集指数，估计两组四项多项式值之和相等的有序解数。
+    Lean: ∀ (x1 : Polynomial ℤ), (3 : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), (2 : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (1 : ℕ) x6, have x10 : Finset (Fin (4 : ℕ) → ℕ) := Fintype.piFinset fun (x10 : Fin (4 : ℕ)) => x8; have x11 : (Fin (4 : ℕ) → ℕ) → ℤ := fun (x11 : Fin (4 
+● ey-late-positive-excess | 13.6h | 在途=1 | 深=0 | farey-inverse-sieve
+    中文: 按最小命中素数 p 将立方根到平方根之间的末段拆开。对所有充分大偶数，证明各个 p 的实际命中数超出模型减少量的正部之和至多为终筛主项的 9/20。
+    Lean: let I := fun n : ℕ => Finset.Icc ((n+2)/3) ((2*n)/3); let P := fun z : ℕ => (Finset.Icc 2 z).filter Nat.Prime; let V := fun n z : ℕ => ((I n).card:ℝ)*(n.totient:ℝ)/n * ∏ p ∈ (P z).filter (fun p => ¬ p ∣ n), (1-2/(p:ℝ)); let Z₁ := fun n : ℕ => ⌊(n:ℝ)^(1/3:ℝ)⌋₊; let Z₂ := Nat.sqrt; let hit := fun n p 
+● anced-linear-square-root | 13.8h | 在途=0 | 深=0 | exceptions
+    中文: 在 [N,2N] 中，除去 O(N/logᴱ N) 个共同例外，对所有不超过 logᶜ N 的互素正系数 a,b 和满足局部条件的 n，找到素数 p,q，使 ap+bq=n 且两项距离 n/2 均不超
+    Lean: by classical let missed := fun (n a b : ℕ) => Nat.Coprime n (a*b) ∧ n % 2 = (a+b) % 2 ∧ ¬ ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ a*p+b*q=n ∧ |((a*p : ℕ) : ℝ) - (n : ℝ)/2| ≤ Real.sqrt n ∧ |((b*q : ℕ) : ℝ) - (n : ℝ)/2| ≤ Real.sqrt n exact ∀ c E : ℕ, ∃ C : ℝ, 0 < C ∧ ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → 2 ≤ N →
+● -2ba004c9e42a7e3e2dd2da00 | 13.8h | 在途=0 | 深=1 | vaughan-bilinear
+    中文: L-goldbach-mangoldt-denominator-decay 的拆题前提 1/2
+    Lean: have x1 : ℕ → ℝ → ℂ := fun (x1 : ℕ) (x2 : ℝ) => ∑ x3 ∈ Finset.range x1 with Nat.Prime x3, (↑((ArithmeticFunction.vonMangoldt : ℕ → ℝ) x3) : ℂ) * Complex.exp ((↑((2 : ℝ) * Real.pi * (↑x3 : ℝ) * x2) : ℂ) * Complex.I); ∀ (x2 : ℝ), (0 : ℝ) < x2 → ∃ (x4 : ℕ), ∀ (x5 x6 : ℕ), x4 ≤ x5 → (2 : ℕ) ≤ x5 → ∀ (x9
+● tty-common-exceptions | 14.1h | 在途=1 | 深=0 | representations
+    中文: 固定 1<α<2 的有限型无理斜率，寻找大小仅 Oα(√X) 的共同例外集；对集外每个偶数及每个实平移 β，都有两个同一 Beatty 序列中素数的表示。
+    Lean: let bt := fun (u v : ℝ) (p : ℕ) => ∃ j : ℤ, ⌊u*(j : ℝ)+v⌋ = (p : ℤ); ∀ α : ℝ, 1 < α → α < 2 → Irrational α → (∃ c τ : ℝ, 0 < c ∧ 0 < τ ∧ ∀ q : ℕ, 0 < q → ∀ a : ℤ, c/(q : ℝ)^τ ≤ |α-(a : ℝ)/(q : ℝ)|) → ∃ C : ℝ, 0 < C ∧ ∃ X₀ : ℕ, ∀ X : ℕ, X₀ ≤ X → let bad := fun n : ℕ => Even n ∧ ∃ β : ℝ, ¬ ∃ p q : ℕ, 
+● ction-shifted-mangoldt-second-moment | 14.2h | 在途=1 | 深=0 | large-sieve-dispersion
+    中文: 在整段 D 至 2D 的分母与全部剩余类上，对平移 Mangoldt 指数和的平方求和，将次弧误差 D²X^(−1/3) 改进为 D²X^(−3/8)。
+    Lean: let S := fun (w : ℝ → ℝ) (X t : ℝ) => ∑ n ∈ Finset.range (⌊X⌋₊+1), (((ArithmeticFunction.vonMangoldt n : ℝ)*w ((n : ℝ)/X) : ℝ) : ℂ)*Complex.exp (((2*Real.pi*(n : ℝ)*t : ℝ) : ℂ)*Complex.I); ∀ w : ℝ → ℝ, ContDiff ℝ ⊤ w → Function.support w ⊆ Set.Icc 0 1 → ∀ ε : ℝ, 0 < ε → ∃ C : ℝ, 0 < C ∧ ∀ X D x : ℝ,
+● ing-window-two-factor-chen | 14.6h | 在途=0 | 深=0 | farey-inverse-sieve
+    中文: 在充分大偶数 N 的每个允许窗口 [A,A+H] 内，证明至少 c C(N)H/(log N)² 个素数 p 的补数是素数或半素数。同一个正常数适用于全部窗口：起点为零时 H≥N^0.817，其他 0
+    Lean: let C₀ : ℝ := ∏' p : ℕ, if Nat.Prime p ∧ 2 < p then 1 - 1 / ((p : ℝ)-1)^2 else 1; ∃ c : ℝ, 0 < c ∧ ∃ N₀ : ℕ, ∀ N A H : ℕ, N₀ ≤ N → Even N → 2*A ≤ N → A+H ≤ N → (N : ℝ)^(817/1000 : ℝ) ≤ (H : ℝ) → (A=0 ∨ (N : ℝ)^(697/800 : ℝ) ≤ (H : ℝ)) → let S := (Finset.Icc A (A+H)).filter (fun p => Nat.Prime p ∧ (N
+● scribed-residues-square-root-moduli | 14.6h | 在途=0 | 深=0 | progressions
+    中文: 在几乎所有不超过 √N/对数幂的模数 q 上，同时对每一对互素剩余类 a、b 证明：至 N 的可容许偶数中，没有指定两素数表示的仅为 o(N/q)。同一批例外模数适用于所有剩余类。
+    Lean: let missed := fun q a b n : ℕ => Even n ∧ n % q = (a+b) % q ∧ ¬ ∃ p r : ℕ, Nat.Prime p ∧ Nat.Prime r ∧ p+r=n ∧ p%q=a ∧ r%q=b; ∀ B : ℕ, ∃ A : ℕ, ∀ ε : ℝ, 0 < ε → ∃ N₀ : ℕ, ∀ N R : ℕ, N₀ ≤ N → 3 ≤ R → (R : ℝ)*(Real.log (N : ℝ))^A ≤ Real.sqrt (N : ℝ) → ∃ T : Finset ℕ, T ⊆ Finset.Icc 3 R ∧ (T.card : ℝ)*
+● ey-first-hit-middle-lower | 32.9h | 在途=1 | 深=0 | farey-inverse-sieve
+    中文: 中段首次命中的下界筛：z1=n^(1/3) 处幸存数不少于主项减终端误差八分之一（HD6 的 parity/level barrier）。
+    Lean: let I := fun n : ℕ => Finset.Icc ((n+2)/3) ((2*n)/3); let P := fun z : ℕ => (Finset.Icc 2 z).filter Nat.Prime; let V := fun n z : ℕ => ((I n).card:ℝ)*(n.totient:ℝ)/n * ∏ p ∈ (P z).filter (fun p => ¬ p ∣ n), (1-2/(p:ℝ)); let S := fun n z : ℕ => ((I n).filter (fun u => u.Coprime n ∧ z < (u*(n-u)).minF
+● el-two-shift-floor | 37.6h | 在途=0 | 深=0 | exceptions
+    中文: 假设 GRH。问是否存在统一常数 c>0，使对每个充分大的偶数 N 及事先给定的偶平方自由轮模 W（W¹²≤N），两点 N、N+W 的素数对数权表示数之和至少为 cNW·#U/φ(W)²。
+    Lean: (∀ (Q : ℕ) [NeZero Q] (χ : DirichletCharacter ℂ Q) (s : ℂ), 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2) → let w : ℕ → ℝ := fun k => if Nat.Prime k then Real.log (k : ℝ) else 0; let R := fun n : ℕ => Finset.sum (Finset.range (n + 1)) (fun p => w p * w (n - p)); let U :=
+● ey-first-hit-late | 42.4h | 在途=1 | 深=0 | farey-inverse-sieve
+    中文: 新路线 · Farey 分母对与逆元筛 · HD-8015 · 挑战 · 末段首次命中的二分之一终筛预算
+    Lean: let I := fun n : ℕ => Finset.Icc ((n+2)/3) ((2*n)/3); let P := fun z : ℕ => (Finset.Icc 2 z).filter Nat.Prime; let V := fun n z : ℕ => ((I n).card:ℝ)*(n.totient:ℝ)/n * ∏ p ∈ (P z).filter (fun p => ¬ p ∣ n), (1-2/(p:ℝ)); let Z₁ := fun n : ℕ => ⌊(n:ℝ)^(1/3:ℝ)⌋₊; let Z₂ := Nat.sqrt; ∃ N₀ : ℕ, 64 ≤ N₀ ∧
+● ey-first-hit-middle | 42.5h | 在途=1 | 深=0 | farey-inverse-sieve
+    中文: 新路线 · Farey 分母对与逆元筛 · HD-8012 · 挑战 · 中段首次命中的四分之一终筛预算
+    Lean: let I := fun n : ℕ => Finset.Icc ((n+2)/3) ((2*n)/3); let P := fun z : ℕ => (Finset.Icc 2 z).filter Nat.Prime; let V := fun n z : ℕ => ((I n).card:ℝ)*(n.totient:ℝ)/n * ∏ p ∈ (P z).filter (fun p => ¬ p ∣ n), (1-2/(p:ℝ)); let Z₀ := fun n U : ℕ => ⌊(n:ℝ)^((1:ℝ)/(U:ℝ))⌋₊; let Z₁ := fun n : ℕ => ⌊(n:ℝ)^(
+● ite-minor-fixed-105-dstar | 42.5h | 在途=1 | 深=0 | finite-rfc-third
+    中文: 新路线 · 小偶数覆盖第三批 · FR-9015 · 在 D* 上控制固定 105 分母弧的实际补集
+    Lean: let E := fun x : ℝ => Complex.exp (((2*Real.pi*x:ℝ):ℂ)*Complex.I); let S := fun (n : ℕ) (α : ℝ) => ∑ k ∈ Finset.Icc 1 n, (ArithmeticFunction.vonMangoldt k:ℂ)*E ((k:ℝ)*α); let arcs := fun (n : ℕ) => {t : ℝ | ∃ (q a : ℕ) (z : ℤ), 1≤q ∧ q≤105 ∧ a<q ∧ Nat.Coprime a q ∧ |t-((a:ℝ)/q+(z:ℝ))|≤105/((q:ℝ)*(n:
+● ite-weighted-sieve-two-factor-dstar | 42.6h | 在途=2 | 深=0 | finite-rfc-third
+    中文: 新路线 · 小偶数覆盖第三批 · FR-9018 · 在 D* 上用原加权筛寻求最多两个因子的正余量
+    Lean: let W := fun (z y s : ℕ) => let P := (Finset.Ico z y).filter Nat.Prime; (2:ℤ)-((P.filter (fun p => p∣s)).card:ℤ)-((P.filter (fun p => p^2∣s)).card:ℤ); let A := fun (n z : ℕ) => (Finset.range (n+1)).filter (fun p => p.Prime ∧ ¬ (p ∣ n) ∧ ((Finset.Ico 2 z).filter (fun q => Nat.Prime q ∧ q ∣ (n-p))) = 

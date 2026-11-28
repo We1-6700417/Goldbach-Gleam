@@ -1,0 +1,917 @@
+● L-goldbach-cut-1bfc2eace897471eeaa2b2a8 | 在途=1 | wide-arc-signed-remainder | 相似度=1.000 | 差异片段=2
+    对比: Cuts.Task6af0a69f44e255854c404689
+    待证: ..., ( x5 x12 (  【x2】  x12 ) ( x3 x12
+    已证: ..., ( x5 x12 (  【x4】  x12 ) ( x3 x12
+    待证: ...) \ x5 x12 (  【x4】  x12 ) ( x3 x12
+    已证: ...) \ x5 x12 (  【x1】  x12 ) ( x3 x12
+● L-goldbach-cut-25227af4b08d825909a14616 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.999 | 差异片段=3
+    对比: Cuts.Task9eebbb6afd3d2ba0d112a927
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...x18 → ‖x14 x18 (  【】  x13 x18 ) ( x13
+    已证: ...x18 → ‖x14 x18 (  【x12 x18 ) ( x12 x18 ) - x14 x18 (】  x13 x18 ) ( x13
+    待证: ...( ↑x18 : ℝ )  【】  
+    已证: ...( ↑x18 : ℝ )  【)】  
+● L-goldbach-cut-5e249c393a88e877e5ed885e | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.997 | 差异片段=1
+    对比: Cuts.Task7e181265f0207b7ff02006b3
+    待证: ...( x14 x19 ) )  【.re|】  ≤ x16 * ( ↑x19
+    已证: ...( x14 x19 ) )  【.im|】  ≤ x16 * ( ↑x19
+● L-goldbach-cut-5ed010ec101a91b7d25c15f1 | 在途=1 | wide-arc-signed-remainder | 相似度=0.997 | 差异片段=4
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...x16 : ℕ ) =>  【(】  x12 x16 ∩ x13 x16
+    已证: ...x16 : ℕ ) =>  【】  x12 x16 ∩ x13 x16
+    待证: ...x12 x16 ∩ x13 x16  【) \】  x10 x16
+    已证: ...x12 x16 ∩ x13 x16  【∩】  x10 x16 )
+    待证: ...x16 ) \ x10 x16  【】  
+    已证: ...x13 x16 ∩ x10 x16  【)】  
+● L-goldbach-cut-ca2db0bf80409e025099ab43 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.997 | 差异片段=3
+    对比: Cuts.Task7e181265f0207b7ff02006b3
+    待证: ...∑ x15 ∈ x14.divisors with  【x10】  x13 < x15 ∧ x15
+    已证: ...∑ x15 ∈ x14.divisors with  【x9】  x13 < x15 ∧ x15
+    待证: ...< x15 ∧ x15 ≤  【x11】  x13 ∧ x9 x13 <
+    已证: ...< x15 ∧ x15 ≤  【x10】  x13 ∧ x9 x13 <
+    待证: ...( x14 x19 ) )  【.re|】  ≤ x16 * ( ↑x19
+    已证: ...( x14 x19 ) )  【.im|】  ≤ x16 * ( ↑x19
+● L-goldbach-cut-cb05175110d0b50e62ebef22 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.997 | 差异片段=3
+    对比: Cuts.Taskab52083ab057364609bd3bb8
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...( x12 x17 ) )  【.re|】  ≤ x14 * ( ↑x17
+    已证: ...( x12 x17 ) )  【.im|】  ≤ x14 * ( ↑x17
+    待证: ...( 2 : ℝ )  【】  
+    已证: ...( 2 : ℝ )  【)】  
+● L-goldbach-cut-ef1c9219e04f076f20f9d009 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.997 | 差异片段=3
+    对比: Cuts.Task8681b110dfc0625ae26222ac
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...( x13 x18 ) )  【.re|】  ≤ x15 * ( ↑x18
+    已证: ...( x13 x18 ) )  【.im|】  ≤ x15 * ( ↑x18
+    待证: ...( 2 : ℝ )  【】  
+    已证: ...( 2 : ℝ )  【)】  
+● L-goldbach-cut-045ad9b37c9cf5d9befd5d0e | 在途=0 | wide-arc-signed-remainder | 相似度=0.996 | 差异片段=3
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...- ( x16 / (  【3】  : ℝ ) * (
+    已证: ...- ( x16 / (  【2】  : ℝ ) * (
+    待证: ...x12 x16 ∩ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-1d51ebd1d22728a5823d93de | 在途=0 | wide-arc-signed-remainder | 相似度=0.996 | 差异片段=3
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...x19 → - ( x16  【】  * ( ↑x19 : ℝ
+    已证: ...x19 → - ( x16  【/ ( 2 : ℝ )】  * ( ↑x19 : ℝ
+    待证: ...x12 x16 ∩ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-3044e60f4e01089cb367739d | 在途=0 | wide-arc-signed-remainder | 相似度=0.995 | 差异片段=5
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...x16 : ℕ ) =>  【(】  x12 x16 \ x13 x16
+    已证: ...x16 : ℕ ) =>  【】  x12 x16 ∩ x13 x16
+    待证: ...) => ( x12 x16  【\】  x13 x16 ) \ x10
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【) \】  x10 x16
+    已证: ...x12 x16 ∩ x13 x16  【∩】  x10 x16 )
+    待证: ...x16 ) \ x10 x16  【】  
+    已证: ...x13 x16 ∩ x10 x16  【)】  
+● L-goldbach-cut-80eacd406cd4f1f35c538f20 | 在途=0 | wide-arc-signed-remainder | 相似度=0.993 | 差异片段=4
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...- ( x16 / (  【4】  : ℝ ) * (
+    已证: ...- ( x16 / (  【2】  : ℝ ) * (
+    待证: ...ℕ ) => x12 x16  【\】  x13 x16
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-ef83580acdbf0d5466265099 | 在途=0 | wide-arc-signed-remainder | 相似度=0.993 | 差异片段=4
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...x19 → - ( x16  【】  * ( ↑x19 : ℝ
+    已证: ...x19 → - ( x16  【/ ( 2 : ℝ )】  * ( ↑x19 : ℝ
+    待证: ...ℕ ) => x12 x16  【\】  x13 x16
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-77d90a3a07baf27fc3b61559 | 在途=1 | wide-arc-signed-remainder | 相似度=0.991 | 差异片段=6
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...- ( x16 / (  【4】  : ℝ ) * (
+    已证: ...- ( x16 / (  【2】  : ℝ ) * (
+    待证: ...x16 : ℕ ) =>  【( (】  x12 x16 \ x13 x16
+    已证: ...x16 : ℕ ) =>  【】  x12 x16 ∩ x13 x16
+    待证: ...=> ( ( x12 x16  【\】  x13 x16 ) \ x10
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【) \】  x10 x16 ) \ x13
+    已证: ...x12 x16 ∩ x13 x16  【∩】  x10 x16 )
+    待证: ...) \ x10 x16 )  【\ x13 x16】  
+    已证: ...x16 ∩ x10 x16 )  【】  
+● L-goldbach-cut-f488507aea050735db78964c | 在途=1 | frontier-type2-dyadic-matrix | 相似度=0.990 | 差异片段=5
+    对比: Cuts.Taskab52083ab057364609bd3bb8
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...) ^ ( 1 /  【3】  : ℝ ) ⌋₊; have
+    已证: ...) ^ ( 1 /  【4】  : ℝ ) ⌋₊; have
+    待证: ...: ℝ ) ^ (  【2】  / 3 : ℝ )
+    已证: ...: ℝ ) ^ (  【1】  / 3 : ℝ )
+    待证: ...( x12 x17 ) )  【.re|】  ≤ x14 * ( ↑x17
+    已证: ...( x12 x17 ) )  【.im|】  ≤ x14 * ( ↑x17
+    待证: ...( 2 : ℝ )  【】  
+    已证: ...( 2 : ℝ )  【)】  
+● L-goldbach-cut-35d05a47eb26f61a1d223d68 | 在途=0 | exceptions | 相似度=0.988 | 差异片段=2
+    对比: Cuts.Taskaa282ab4b327defae3bb8833
+    待证: ..., x4 ≤ x5 →  【】  ( 10 : ℕ )
+    已证: ..., x4 ≤ x5 →  【x5 <】  ( 10 : ℕ )
+    待证: ...( 6 : ℕ )  【≤ x5】  → have x8 : Finset
+    已证: ...( 6 : ℕ )  【】  → have x8 : Finset
+● L-goldbach-fixed-ap-bmor-psi | 在途=4 | representations | 相似度=0.988 | 差异片段=2
+    对比: Conjectures/Goldbach/FinitePhaseBmorTailCost.Conjectures.Goldbach.FinitePhaseBmorTailCost
+    待证: ...  【】  ∀ ( q a n
+    已证: ...  【theorem Conjectures.Goldbach.FinitePhaseBmorTailCost : (】  ∀ ( q a n
+    待证: ...Real.log ( n:ℝ ) )  【】  
+    已证: ...Real.log ( n:ℝ ) )  【) → let D】  
+● L-goldbach-cut-09c3c1c5736315939755ab54 | 在途=0 | wide-arc-signed-remainder | 相似度=0.987 | 差异片段=5
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ..., x18 ≤ x19 →  【( 10 : ℕ ) ^ ( 12 : ℕ ) < x19 →】  Even x19 → - (
+    已证: ..., x18 ≤ x19 →  【】  Even x19 → - (
+    待证: ...x19 → - ( x16  【】  * ( ↑x19 : ℝ
+    已证: ...x19 → - ( x16  【/ ( 2 : ℝ )】  * ( ↑x19 : ℝ
+    待证: ...ℕ ) => x12 x16  【\】  x13 x16
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-2227bc30cdcedfaeb5f95979 | 在途=1 | wide-arc-signed-remainder | 相似度=0.984 | 差异片段=11
+    对比: Cuts.Task249f0f79ef8cf31ce382588e
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...ℝ ) < x16 →  【∀】  x18 ≤ ( 10 :
+    已证: ...ℝ ) < x16 →  【∃ (】  x18 : ℕ ) ,
+    待证: ...< x16 → ∀ x18  【≤ ( 10 : ℕ ) ^ ( 12】  : ℕ ) , Even
+    已证: ...x16 → ∃ ( x18  【】  : ℕ ) , ∀
+    待证: ...12 : ℕ ) ,  【】  Even x18 → - (
+    已证: ...x18 : ℕ ) ,  【∀ ( x19 : ℕ ) , x18 ≤ x19 →】  Even x19 → - (
+    待证: ...: ℕ ) , Even  【x18】  → - ( x16 *
+    已证: ...x18 ≤ x19 → Even  【x19】  → - ( x16 /
+    待证: ...x18 → - ( x16  【】  * ( ↑x18 : ℝ
+    已证: ...x19 → - ( x16  【/ ( 2 : ℝ )】  * ( ↑x19 : ℝ
+    待证: ...- ( x16 * (  【↑x18】  : ℝ ) ) ≤
+    已证: ...: ℝ ) * (  【↑x19】  : ℝ ) ) ≤
+    待证: ...ℝ ) ) ≤ x14  【x18】  ( x15 x18 ) ;
+    已证: ...ℝ ) ) ≤ x14  【x19】  ( x15 x19 ) ;
+    待证: ...≤ x14 x18 ( x15  【x18】  ) ; x15 fun (
+    已证: ...≤ x14 x19 ( x15  【x19】  ) ; x15 fun (
+    待证: ...ℕ ) => x12 x16  【\】  x13 x16
+    已证: ...ℕ ) => x12 x16  【∩】  x13 x16 ∩ x10 x16
+    待证: ...x12 x16 \ x13 x16  【】  
+    已证: ...x12 x16 ∩ x13 x16  【∩ x10 x16 )】  
+● L-goldbach-cut-0b24030c66e5ac8d8507eca1 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.982 | 差异片段=6
+    对比: Cuts.Task7e181265f0207b7ff02006b3
+    待证: ...∑ x15 ∈ x14.divisors with  【x10】  x13 < x15 ∧ x15
+    已证: ...∑ x15 ∈ x14.divisors with  【x9】  x13 < x15 ∧ x15
+    待证: ...< x15 ∧ x15 ≤  【x11】  x13 ∧ x9 x13 <
+    已证: ...< x15 ∧ x15 ≤  【x10】  x13 ∧ x9 x13 <
+    待证: ..., x18 ≤ x19 →  【( 10 : ℕ ) ^ ( 12 : ℕ ) < x19 →】  Even x19 → ‖x15 x19
+    已证: ..., x18 ≤ x19 →  【】  Even x19 → | (
+    待证: ...x19 → Even x19 →  【‖x15】  x19 ( x13 x19 )
+    已证: ...x19 → Even x19 →  【| ( x15】  x19 ( x13 x19 )
+    待证: ...) ( x14 x19 )  【‖】  ≤ x16 * ( ↑x19
+    已证: ...) ( x14 x19 )  【) .im|】  ≤ x16 * ( ↑x19
+    待证: ...( ↑x19 : ℝ )  【】  
+    已证: ...( ↑x19 : ℝ )  【/ ( 2 : ℝ )】  
+● L-goldbach-cut-ccf7b5ffa2a528df92f758d9 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.980 | 差异片段=6
+    对比: Cuts.Taskab52083ab057364609bd3bb8
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...) ^ ( 1 /  【3】  : ℝ ) ⌋₊; have
+    已证: ...) ^ ( 1 /  【4】  : ℝ ) ⌋₊; have
+    待证: ...: ℝ ) ^ (  【2】  / 3 : ℝ )
+    已证: ...: ℝ ) ^ (  【1】  / 3 : ℝ )
+    待证: ...x17 → Even x17 →  【‖x13】  x17 ( x12 x17 )
+    已证: ...x17 → Even x17 →  【| ( x13】  x17 ( x12 x17 )
+    待证: ...) ( x12 x17 )  【‖】  ≤ x14 * ( ↑x17
+    已证: ...) ( x12 x17 )  【) .im|】  ≤ x14 * ( ↑x17
+    待证: ...( ↑x17 : ℝ )  【】  
+    已证: ...( ↑x17 : ℝ )  【/ ( 2 : ℝ ) )】  
+● L-goldbach-cut-110f8ec1eedb468a4b32f7d1 | 在途=0 | odd-character-interference | 相似度=0.979 | 差异片段=13
+    对比: Cuts.Task44cc050b744ef62ef57cacb7
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...-↑x5 * x6 ) ;  【∀】  ( x6 : ℝ )
+    已证: ...-↑x5 * x6 ) ;  【∃】  ( x6 : ℝ )
+    待证: ...: ℝ ) < x6  【→】  ∃ ( x8 : ℕ
+    已证: ...: ℝ ) < x6  【∧】  ∃ ( x7 : ℕ
+    待证: ...< x6 → ∃ (  【x8】  : ℕ ) , ∀
+    已证: ...< x6 ∧ ∃ (  【x7】  : ℕ ) , ∀
+    待证: ...: ℕ ) , ∀  【x9】  ≥ x8 , have x11
+    已证: ...: ℕ ) , ∀  【x8】  ≥ x7 , have x10
+    待证: ...) , ∀ x9 ≥  【x8】  , have x11 : ℕ
+    已证: ...) , ∀ x8 ≥  【x7】  , have x10 : ℕ
+    待证: ...x9 ≥ x8 , have  【x11】  : ℕ := ( 2
+    已证: ...x8 ≥ x7 , have  【x10】  : ℕ := ( 2
+    待证: ...2 : ℕ ) ^  【x9; - (】  x6 * ↑x11 ) ≤
+    已证: ...2 : ℕ ) ^  【x8;】  x6 * ↑x10 ≤ (
+    待证: ...x9; - ( x6 *  【↑x11 )】  ≤ ( intervalIntegral ( (
+    已证: ...) ^ x8; x6 *  【↑x10】  ≤ ( intervalIntegral ( (
+    待证: ...( intervalIntegral ( ( x4  【x11】  ) ᶜ.indicator ( x5 x11
+    已证: ...( intervalIntegral ( ( x4  【x10】  ) .indicator ( x5 x10
+    待证: ...( ( x4 x11 )  【ᶜ.indicator】  ( x5 x11 ) )
+    已证: ...( ( x4 x10 )  【.indicator】  ( x5 x10 ) )
+    待证: ...x11 ) ᶜ.indicator ( x5  【x11】  ) ) ( 0 :
+    已证: ...x10 ) .indicator ( x5  【x10】  ) ) ( 0 :
+    ... 还有 1 处差异
+● L-goldbach-cut-4379276139ff6eb74dfd05fc | 在途=0 | exceptions | 相似度=0.979 | 差异片段=2
+    对比: Cuts.Task0681b470843917324fcfb455
+    待证: ...ℕ ) ≤ x6 →  【】  ( 2 : ℕ )
+    已证: ...ℕ ) ≤ x6 →  【x6 ≤】  ( 2 : ℕ )
+    待证: ...( 2 : ℕ )  【+ ( 1 : ℕ ) ≤ x6】  → ∀ x9 ⊆ Finset.Icc
+    已证: ...( 2 : ℕ )  【】  → ∀ x9 ⊆ Finset.Icc
+● L-goldbach-cut-5eb70d35d0d67d8ffb2800d9 | 在途=0 | exceptions | 相似度=0.978 | 差异片段=4
+    对比: Cuts.Taskc1374e5a144c390fd55782fc
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...) ≤ x1.natDegree → x1.natDegree  【≠】  ( 3 : ℕ )
+    已证: ...) ≤ x1.natDegree → x1.natDegree  【=】  ( 3 : ℕ )
+    待证: ...x4 * ↑x9.card ^ (  【3】  : ℕ )
+    已证: ...x4 * ↑x9.card ^ (  【4】  : ℕ ) )
+    待证: ...( 3 : ℕ )  【】  
+    已证: ...( 4 : ℕ )  【)】  
+● L-goldbach-cut-40c3028e42775952983f6668 | 在途=0 | exceptions | 相似度=0.972 | 差异片段=4
+    对比: Cuts.Task4389eafea635dd030183ee92
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...ℕ ) x7 , (  【】  ↑x7 : ℝ ) ^
+    已证: ...ℕ ) x7 , (  【↑x9.card : ℝ ) ≤ (】  ↑x7 : ℝ ) ^
+    待证: ...( 4 : ℝ )  【) < ( ↑x9.card : ℝ】  ) → have x12 :
+    已证: ...( 4 : ℝ )  【】  ) → have x12 :
+    待证: ...( 3 : ℕ )  【】  
+    已证: ...( 3 : ℕ )  【)】  
+● L-goldbach-cut-d444bba869fbec5fe5a581a6 | 在途=0 | exceptions | 相似度=0.971 | 差异片段=5
+    对比: Cuts.Task7f8e9af21a4b2d0d31b4f289
+    待证: ...( ↑{x15 ∈ x14 |  【∀】  ( x16 x17 : Fin
+    已证: ...( ↑{x15 ∈ x14 |  【∃】  ( x16 : Fin (
+    待证: ...x14 | ∀ ( x16  【】  x17 : Fin ( 4
+    已证: ...x14 | ∃ ( x16  【: Fin ( 4 : ℕ ) × Fin ( 4 : ℕ ) ) (】  x17 : Fin ( 4
+    待证: ...) , x16.1 ≠ x16.2  【→】  x17.1 ≠ x17.2 → Polynomial.eval
+    已证: ...) , x16.1 ≠ x16.2  【∧】  x17.1 ≠ x17.2 ∧ Polynomial.eval
+    待证: ...x16.2 → x17.1 ≠ x17.2  【→】  Polynomial.eval ( ↑ ( x15.1
+    已证: ...x16.2 ∧ x17.1 ≠ x17.2  【∧】  Polynomial.eval ( ↑ ( x15.1
+    待证: ...) : ℤ ) x1  【≠】  Polynomial.eval ( ↑ ( x15.2
+    已证: ...) : ℤ ) x1  【=】  Polynomial.eval ( ↑ ( x15.2
+● L-goldbach-cut-c9e0e509d15967feb5f688e4 | 在途=0 | exceptional-set-four-sevenths | 相似度=0.964 | 差异片段=5
+    对比: Cuts.Task01a82732a124f5b3221e0ead
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...: ℝ ) * x5⌋₊;  【x2 * x5 ≤】  ∑ x7 ∈ x6 ,
+    已证: ...: ℝ ) * x5⌋₊;  【】  ∑ x7 ∈ x6 ,
+    待证: ...∈ x6 , x1 x7  【∧】  ( 2 : ℝ )
+    已证: ...∈ x6 , x1 x7  【^】  ( 2 : ℕ )
+    待证: ...x7 ∧ ( 2 :  【ℝ】  ) ≤ x3
+    已证: ...x7 ^ ( 2 :  【ℕ】  ) ≤ x2 * x5
+    待证: ...2 : ℝ ) ≤  【x3】  
+    已证: ...2 : ℕ ) ≤  【x2 * x5 )】  
+● L-goldbach-cut-06b70cb961b56615eafad36b | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.958 | 差异片段=37
+    对比: Cuts.Taskab52083ab057364609bd3bb8
+    待证: ...  【】  have x1 : ℝ →
+    已证: ...  【(】  have x1 : ℝ →
+    待证: ...x11 : ℕ → ℕ  【】  → ℝ := fun (
+    已证: ...x11 : ℕ → ℕ  【:= fun ( x11 : ℕ ) => ⌊ ( ↑x11 : ℝ ) ^ ( 1 / 3 : ℝ ) ⌋₊; have x12 : ℕ → ℕ】  → ℝ := fun (
+    待证: ...→ ℝ := fun (  【x11】  x12 : ℕ ) =>
+    已证: ...→ ℝ := fun (  【】  x12 x13 : ℕ )
+    待证: ...:= fun ( x11 x12  【】  : ℕ ) => ∑
+    已证: ...ℝ := fun ( x12  【x13】  : ℕ ) => ∑
+    待证: ...: ℕ ) => ∑  【x13 ∈ x12.divisors with x9 x11 < x13 ∧ x13 ≤ x10 x11 ∧ x9 x11 < x12 / x13 , ( ∑】  x14 ∈ x13.divisors with x9
+    已证: ...: ℕ ) => ∑  【】  x14 ∈ x13.divisors with x10
+    待证: ...∑ x14 ∈ x13.divisors with  【x9 x11】  < x14 , x8 x14
+    已证: ...∑ x14 ∈ x13.divisors with  【x10 x12】  < x14 ∧ x14 ≤
+    待证: ...with x9 x11 < x14  【】  , x8 x14 ) *
+    已证: ...with x10 x12 < x14  【∧ x14 ≤ x11 x12 ∧ x9 x12 < x13 / x14 , ( ∑ x15 ∈ x14.divisors with x9 x12 < x15】  , x8 x15 ) *
+    待证: ...x11 < x14 , x8  【x14】  ) * ( x7 :
+    已证: ...x12 < x15 , x8  【x15】  ) * ( x7 :
+    待证: ...ℕ → ℝ ) (  【x12】  / x13 ) ; have
+    已证: ...ℕ → ℝ ) (  【x13】  / x14 ) ; have
+    待证: ...ℝ ) ( x12 /  【x13】  ) ; have x12 :
+    已证: ...ℝ ) ( x13 /  【x14】  ) ; have x13 :
+    待证: .../ x13 ) ; have  【x12】  : ℕ → ( ℕ
+    已证: .../ x14 ) ; have  【x13】  : ℕ → ( ℕ
+    待证: ...→ ℂ := fun (  【x12】  : ℕ ) ( x13
+    已证: ...→ ℂ := fun (  【x13】  : ℕ ) ( x14
+    ... 还有 25 处差异
+● L-goldbach-cut-27305a17163572cfdaf1ad79 | 在途=0 | farey-inverse-sieve | 相似度=0.957 | 差异片段=16
+    对比: Cuts.Task4512d8b138116b8d04f0f5b0
+    待证: ...5 : ℝ ) ⌋₊;  【∃】  ( x8 : ℕ )
+    已证: ...5 : ℝ ) ⌋₊;  【∀】  ( x8 : ℕ )
+    待证: ...x8 : ℕ ) ,  【∀】  ( x9 : ℕ )
+    已证: ...x8 : ℕ ) ,  【】  ( ↑{x9 ∈ x5 x8
+    待证: ...ℕ ) , ∀ (  【x9 : ℕ ) , x8 ≤ x9 → Even x9 → ( ↑{x12】  ∈ x5 x9 | x12.minFac
+    已证: ...: ℕ ) , (  【↑{x9】  ∈ x5 x8 | x9.minFac
+    待证: ...→ ( ↑{x12 ∈ x5  【x9】  | x12.minFac ≤ x6 x9
+    已证: ..., ( ↑{x9 ∈ x5  【x8】  | x9.minFac ≤ x6 x8
+    待证: ...↑{x12 ∈ x5 x9 |  【x12.minFac】  ≤ x6 x9 ∧ (
+    已证: ...↑{x9 ∈ x5 x8 |  【x9.minFac】  ≤ x6 x8 ∧ (
+    待证: ...x9 | x12.minFac ≤ x6  【x9】  ∧ ( x9 - x12
+    已证: ...x8 | x9.minFac ≤ x6  【x8】  ∧ ( x8 - x9
+    待证: ...≤ x6 x9 ∧ (  【】  x9 - x12 ) .minFac
+    已证: ...≤ x6 x8 ∧ (  【x8 -】  x9 ) .minFac ≤ x6
+    待证: ...x6 x9 ∧ ( x9  【- x12】  ) .minFac ≤ x6 x9
+    已证: ...∧ ( x8 - x9  【】  ) .minFac ≤ x6 x8
+    待证: ...x12 ) .minFac ≤ x6  【x9】  ∧ ( x7 x9 <
+    已证: ...x9 ) .minFac ≤ x6  【x8】  ∧ ( x7 x8 <
+    待证: ...x6 x9 ∧ ( x7  【x9】  < x12.minFac ∨ x7 x9
+    已证: ...x6 x8 ∧ ( x7  【x8】  < x9.minFac ∨ x7 x8
+    待证: ...∧ ( x7 x9 <  【x12.minFac】  ∨ x7 x9 < (
+    已证: ...∧ ( x7 x8 <  【x9.minFac】  ∨ x7 x8 < (
+    待证: ...x9 < x12.minFac ∨ x7  【x9】  < ( x9 - x12
+    已证: ...x8 < x9.minFac ∨ x7  【x8】  < ( x8 - x9
+    ... 还有 4 处差异
+● L-goldbach-cut-ade2510f1bc14ad0c890343c | 在途=0 | exceptional-set-four-sevenths | 相似度=0.955 | 差异片段=3
+    对比: Cuts.Task01a82732a124f5b3221e0ead
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...: ℝ ) * x5⌋₊;  【x2 * x5 ≤】  ∑ x7 ∈ x6 ,
+    已证: ...: ℝ ) * x5⌋₊;  【】  ∑ x7 ∈ x6 ,
+    待证: ...∈ x6 , x1 x7  【】  
+    已证: ...∈ x6 , x1 x7  【^ ( 2 : ℕ ) ≤ x2 * x5 )】  
+● L-goldbach-cut-3a77d17524277fc98ccf1d96 | 在途=0 | farey-inverse-sieve | 相似度=0.954 | 差异片段=11
+    对比: Cuts.Task0614e32929d2ae21b7ab9593
+    待证: ...5 : ℝ ) ⌋₊;  【∃】  ( x7 : ℕ )
+    已证: ...5 : ℝ ) ⌋₊;  【∀】  ( x7 : ℕ )
+    待证: ...x7 : ℕ ) ,  【∀】  ( x8 : ℕ )
+    已证: ...x7 : ℕ ) ,  【】  ( ↑{x8 ∈ x5 x7
+    待证: ...ℕ ) , ∀ (  【x8 : ℕ ) , x7 ≤ x8 → Even x8 → ( ↑{x11】  ∈ x5 x8 | x11.minFac
+    已证: ...: ℕ ) , (  【↑{x8】  ∈ x5 x7 | x8.minFac
+    待证: ...→ ( ↑{x11 ∈ x5  【x8】  | x11.minFac ≤ x6 x8
+    已证: ..., ( ↑{x8 ∈ x5  【x7】  | x8.minFac ≤ x6 x7
+    待证: ...↑{x11 ∈ x5 x8 |  【x11.minFac】  ≤ x6 x8 ∧ (
+    已证: ...↑{x8 ∈ x5 x7 |  【x8.minFac】  ≤ x6 x7 ∧ (
+    待证: ...x8 | x11.minFac ≤ x6  【x8】  ∧ ( x8 - x11
+    已证: ...x7 | x8.minFac ≤ x6  【x7】  ∧ ( x7 - x8
+    待证: ...≤ x6 x8 ∧ (  【】  x8 - x11 ) .minFac
+    已证: ...≤ x6 x7 ∧ (  【x7 -】  x8 ) .minFac ≤ x6
+    待证: ...x6 x8 ∧ ( x8  【- x11】  ) .minFac ≤ x6 x8}.card
+    已证: ...∧ ( x7 - x8  【】  ) .minFac ≤ x6 x7}.card
+    待证: ...x11 ) .minFac ≤ x6  【x8}.card】  : ℝ ) ≤ (
+    已证: ...x8 ) .minFac ≤ x6  【x7}.card】  : ℝ ) ≤ (
+    待证: ...: ℝ ) ≤ (  【2 / 25】  : ℝ ) * x4
+    已证: ...: ℝ ) ≤ (  【↑ ( x5 x7 ) .card】  : ℝ )
+    待证: .../ 25 : ℝ )  【* x4 x8】  
+    已证: ...) .card : ℝ )  【】  
+● L-goldbach-cut-8535988d94c474ae7c4b1e9d | 在途=0 | exceptions | 相似度=0.953 | 差异片段=6
+    对比: Cuts.Task4bdabed8fa607625bcad4247
+    待证: ...Polynomial ℤ ) , (  【4】  : ℕ ) ≤ x1.natDegree
+    已证: ...Polynomial ℤ ) , (  【3】  : ℕ ) ≤ x1.natDegree
+    待证: ...↑{x15 ∈ x13 | (  【】  6 : ℕ ) ≤
+    已证: ...↑{x15 ∈ x13 | (  【x14 x15 ) .card ≤ if x1.natDegree = ( 3 : ℕ ) then (】  6 : ℕ ) else
+    待证: ...( 6 : ℕ )  【≤】  ( x14 x15 ) .card}.card
+    已证: ...( 6 : ℕ )  【else】  ( 5 : ℕ )
+    待证: ...: ℕ ) ≤ (  【x14 x15】  ) .card}.card : ℝ )
+    已证: ...: ℕ ) else (  【5 : ℕ】  ) }.card : ℝ )
+    待证: ...≤ ( x14 x15 )  【.card}.card】  : ℝ ) ≤ x5
+    已证: ...( 5 : ℕ )  【}.card】  : ℝ ) ≤ x5
+    待证: ...↑x8.card : ℝ ) ^  【】  ( 4 : ℕ )
+    已证: ...↑x8.card : ℝ ) ^  【if x1.natDegree = ( 3 : ℕ ) then ( 5 : ℕ ) else】  ( 4 : ℕ )
+● L-goldbach-cut-9e510890f78b98c699cd88c9 | 在途=1 | farey-inverse-sieve | 相似度=0.946 | 差异片段=8
+    对比: Cuts.Taskdbbda3e1903a4811e4fc5a71
+    待证: ...: ℝ ) ) ;  【∃】  ( x5 : ℕ )
+    已证: ...: ℝ ) ) ;  【∀】  ( x5 : ℕ )
+    待证: ...x5 : ℕ ) ,  【∀】  ( x6 : ℕ )
+    已证: ...x5 : ℕ ) ,  【】  ( ↑{x6 ∈ x3 x5
+    待证: ...ℕ ) , ∀ (  【x6 : ℕ ) , x5 ≤ x6 → Even x6 → ( ↑{x9】  ∈ x3 x6 | x6
+    已证: ...: ℕ ) , (  【↑{x6】  ∈ x3 x5 | x5
+    待证: ...→ ( ↑{x9 ∈ x3  【】  x6 | x6 - x9
+    已证: ..., ( ↑{x6 ∈ x3  【x5 | x5 -】  x6 ∈ x3 x5}.card :
+    待证: ...( ↑{x9 ∈ x3 x6  【| x6 - x9】  ∈ x3 x6}.card : ℝ
+    已证: ...x5 | x5 - x6  【】  ∈ x3 x5}.card : ℝ
+    待证: ...x6 - x9 ∈ x3  【x6}.card】  : ℝ ) ≤ (
+    已证: ...x5 - x6 ∈ x3  【x5}.card】  : ℝ ) ≤ (
+    待证: ...: ℝ ) ≤ (  【23 / 50】  : ℝ ) * x4
+    已证: ...: ℝ ) ≤ (  【↑ ( x3 x5 ) .card】  : ℝ )
+    待证: .../ 50 : ℝ )  【* x4 x6】  
+    已证: ...) .card : ℝ )  【】  
+● L-goldbach-cut-beb0a2ac68700a43ff11315b | 在途=0 | minor-truncation | 相似度=0.943 | 差异片段=7
+    对比: Cuts.Taske279f058a85d26bca8e383a7
+    待证: ...  【】  ∃ ( x1 : ℕ
+    已证: ...  【(】  ∃ ( x1 : ℕ
+    待证: ...x2 → ( 0 :  【ℕ】  ) < {x5 ∈ (
+    已证: ...x2 → ( 0 :  【ℝ】  ) < ↑{x5 ∈ (
+    待证: ...0 : ℕ ) <  【{x5】  ∈ ( Finset.range ( x2
+    已证: ...0 : ℝ ) <  【↑{x5】  ∈ ( Finset.range ( x2
+    待证: ....product ( Fintype.piFinset fun (  【x5】  : Fin ( 5 :
+    已证: ....product ( Fintype.piFinset fun (  【_x5】  : Fin ( 13 :
+    待证: ...( x5 : Fin (  【5】  : ℕ ) ) =>
+    已证: ...( _x5 : Fin (  【13】  : ℕ ) ) =>
+    待证: ...∑ x6 : Fin (  【5】  : ℕ ) , (
+    已证: ...∑ x6 : Fin (  【13】  : ℕ ) , (
+    待证: ...) ) ) ) }.card  【】  
+    已证: ...) ) ) ) }.card  【)】  
+● L-goldbach-cut-02aab4ac77906f1936d14042 | 在途=0 | exceptions | 相似度=0.938 | 差异片段=9
+    对比: Cuts.Task4bdabed8fa607625bcad4247
+    待证: ...: Polynomial ℤ ) ,  【x1.natDegree =】  ( 3 : ℕ )
+    已证: ...: Polynomial ℤ ) ,  【】  ( 3 : ℕ )
+    待证: ...( 3 : ℕ )  【】  → ∀ ( x3 :
+    已证: ...( 3 : ℕ )  【≤ x1.natDegree】  → ∀ ( x3 :
+    待证: ...ℕ ) ) => x8;  【have】  x11 : ( Fin (
+    已证: ...ℕ ) ) => x8;  【let】  x11 : ( Fin (
+    待证: ...↑ ( x11 x12 )  【】  ) x1; have x12 :
+    已证: ...↑ ( x11 x12 )  【: ℤ】  ) x1; have x12 :
+    待证: ...Finset.univ ∪ Finset.image x14.2 Finset.univ;  【】  ↑{x15 ∈ x13 | (
+    已证: ...Finset.univ ∪ Finset.image x14.2 Finset.univ;  【(】  ↑{x15 ∈ x13 | (
+    待证: ...( x14 x15 ) .card  【】  = ( 8 : ℕ
+    已证: ...( x14 x15 ) .card  【≤ if x1.natDegree】  = ( 3 : ℕ
+    待证: ...x15 ) .card = (  【8】  : ℕ ) }.card ≤
+    已证: ...≤ if x1.natDegree = (  【3】  : ℕ ) then (
+    待证: ...( 8 : ℕ )  【}.card ≤ x5 * ↑x6 ^ x3 * ↑x8.card ^】  ( 5 : ℕ )
+    已证: ...( 3 : ℕ )  【then ( 6 : ℕ ) else】  ( 5 : ℕ )
+    待证: ...( 5 : ℕ )  【】  
+    已证: ...( 5 : ℕ )  【}.card : ℝ ) ≤ x5 * ( ↑x6 : ℝ ) ^ x3 * ( ↑x8.card : ℝ ) ^ if x1.natDegree = ( 3 : ℕ ) then ( 5 : ℕ ) else ( 4 : ℕ )】  
+● L-goldbach-cut-de939e786df445d4e8d0faf9 | 在途=0 | farey-inverse-sieve | 相似度=0.938 | 差异片段=7
+    对比: Cuts.Taskdbbda3e1903a4811e4fc5a71
+    待证: ...: ℝ ) ) ;  【∃】  ( x5 : ℕ )
+    已证: ...: ℝ ) ) ;  【∀】  ( x5 : ℕ )
+    待证: ...x5 : ℕ ) ,  【∀】  ( x6 : ℕ )
+    已证: ...x5 : ℕ ) ,  【】  ( ↑{x6 ∈ x3 x5
+    待证: ...ℕ ) , ∀ (  【x6 : ℕ ) , x5 ≤ x6 → Even x6 → ( ↑{x9】  ∈ x3 x6 | Nat.Prime
+    已证: ...: ℕ ) , (  【↑{x6】  ∈ x3 x5 | x5
+    待证: ...→ ( ↑{x9 ∈ x3  【】  x6 | Nat.Prime ( x6
+    已证: ..., ( ↑{x6 ∈ x3  【x5 | x5 -】  x6 ∈ x3 x5}.card :
+    待证: ...( ↑{x9 ∈ x3 x6  【| Nat.Prime ( x6 - x9 ) }.card】  : ℝ ) ≤ (
+    已证: ...x5 | x5 - x6  【∈ x3 x5}.card】  : ℝ ) ≤ (
+    待证: ...: ℝ ) ≤ (  【16 / 25】  : ℝ ) * x4
+    已证: ...: ℝ ) ≤ (  【↑ ( x3 x5 ) .card】  : ℝ )
+    待证: .../ 25 : ℝ )  【* x4 x6】  
+    已证: ...) .card : ℝ )  【】  
+● L-goldbach-cut-25fdf1cc2597522008bace5c | 在途=0 | odd-character-interference | 相似度=0.925 | 差异片段=4
+    对比: Cuts.Task4ff34127e499c02d70fe09bf
+    待证: ...  【】  ∃ ( x1 : ℕ
+    已证: ...  【(】  ∃ ( x1 : ℕ
+    待证: ...x9 + x8 ) ;  【】  ∑ x9 ∈ Finset.range x6
+    已证: ...x9 + x8 ) ;  【↑x6 * ↑x4 / ( 32 : ℝ ) ≤】  ∑ x9 ∈ Finset.range x6
+    待证: ...Finset.range x6 , x8 x9  【- ↑x6 * x8 ( 0 : ℕ】  ) ≤ ↑x6 * ↑x4
+    已证: ...Finset.range x6 , x8 x9  【】  )
+    待证: ...( 0 : ℕ )  【≤ ↑x6 * ↑x4 / ( 64 : ℝ )】  
+    已证: ...x6 , x8 x9 )  【】  
+● L-goldbach-cut-8a750399e442fdf80c7a5682 | 在途=0 | farey-inverse-sieve | 相似度=0.925 | 差异片段=7
+    对比: Cuts.Taskdbbda3e1903a4811e4fc5a71
+    待证: ...: ℝ ) ) ;  【∃】  ( x5 : ℕ )
+    已证: ...: ℝ ) ) ;  【∀】  ( x5 : ℕ )
+    待证: ...x5 : ℕ ) ,  【∀】  ( x6 : ℕ )
+    已证: ...x5 : ℕ ) ,  【】  ( ↑{x6 ∈ x3 x5
+    待证: ...ℕ ) , ∀ (  【x6 : ℕ ) , x5 ≤ x6 → ( 12 : ℕ ) ≤ x6 → Even x6 → ( ↑{x10】  ∈ x3 x6 | Nat.Prime
+    已证: ...: ℕ ) , (  【↑{x6】  ∈ x3 x5 | x5
+    待证: ...→ ( ↑{x10 ∈ x3  【】  x6 | Nat.Prime ( x6
+    已证: ..., ( ↑{x6 ∈ x3  【x5 | x5 -】  x6 ∈ x3 x5}.card :
+    待证: ...( ↑{x10 ∈ x3 x6  【| Nat.Prime ( x6 - x10 ) }.card】  : ℝ ) ≤ (
+    已证: ...x5 | x5 - x6  【∈ x3 x5}.card】  : ℝ ) ≤ (
+    待证: ...: ℝ ) ≤ (  【16 / 25】  : ℝ ) * x4
+    已证: ...: ℝ ) ≤ (  【↑ ( x3 x5 ) .card】  : ℝ )
+    待证: .../ 25 : ℝ )  【* x4 x6】  
+    已证: ...) .card : ℝ )  【】  
+● L-goldbach-cut-56d0ab61ccd5b0fa2ddef0d1 | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.923 | 差异片段=34
+    对比: Cuts.Task7e181265f0207b7ff02006b3
+    待证: ...: ℕ → ℕ →  【ℕ → ℕ →】  ℝ := fun ( x13
+    已证: ...: ℕ → ℕ →  【】  ℝ := fun ( x13
+    待证: ...:= fun ( x13 x14  【x15 x16】  : ℕ ) => ∑
+    已证: ...:= fun ( x13 x14  【】  : ℕ ) => ∑
+    待证: ...: ℕ ) => ∑  【x17】  ∈ x16.divisors with x14 <
+    已证: ...: ℕ ) => ∑  【x15】  ∈ x14.divisors with x9 x13
+    待证: ...) => ∑ x17 ∈  【x16.divisors】  with x14 < x17 ∧
+    已证: ...) => ∑ x15 ∈  【x14.divisors】  with x9 x13 < x15
+    待证: ...∑ x17 ∈ x16.divisors with  【x14】  < x17 ∧ x17 ≤
+    已证: ...∑ x15 ∈ x14.divisors with  【x9 x13】  < x15 ∧ x15 ≤
+    待证: ...∈ x16.divisors with x14 <  【x17】  ∧ x17 ≤ x15 ∧
+    已证: ...x14.divisors with x9 x13 <  【x15】  ∧ x15 ≤ x10 x13
+    待证: ...with x14 < x17 ∧  【x17】  ≤ x15 ∧ x9 x13
+    已证: ...x9 x13 < x15 ∧  【x15】  ≤ x10 x13 ∧ x9
+    待证: ...< x17 ∧ x17 ≤  【x15】  ∧ x9 x13 < x16
+    已证: ...< x15 ∧ x15 ≤  【x10 x13】  ∧ x9 x13 < x14
+    待证: ...x15 ∧ x9 x13 <  【x16】  / x17 , ( ∑
+    已证: ...x13 ∧ x9 x13 <  【x14】  / x15 , ( ∑
+    待证: ...x9 x13 < x16 /  【x17】  , ( ∑ x18 ∈
+    已证: ...x9 x13 < x14 /  【x15】  , ( ∑ x16 ∈
+    待证: .../ x17 , ( ∑  【x18】  ∈ x17.divisors with x9 x13
+    已证: .../ x15 , ( ∑  【x16】  ∈ x15.divisors with x9 x13
+    待证: ..., ( ∑ x18 ∈  【x17.divisors】  with x9 x13 < x18
+    已证: ..., ( ∑ x16 ∈  【x15.divisors】  with x9 x13 < x16
+    ... 还有 22 处差异
+● L-goldbach-cut-f33071a45165453264646efd | 在途=0 | frontier-type2-dyadic-matrix | 相似度=0.923 | 差异片段=34
+    对比: Cuts.Task7e181265f0207b7ff02006b3
+    待证: ...: ℕ → ℕ →  【ℕ → ℕ →】  ℝ := fun ( x13
+    已证: ...: ℕ → ℕ →  【】  ℝ := fun ( x13
+    待证: ...:= fun ( x13 x14  【x15 x16】  : ℕ ) => ∑
+    已证: ...:= fun ( x13 x14  【】  : ℕ ) => ∑
+    待证: ...: ℕ ) => ∑  【x17】  ∈ x16.divisors with x14 <
+    已证: ...: ℕ ) => ∑  【x15】  ∈ x14.divisors with x9 x13
+    待证: ...) => ∑ x17 ∈  【x16.divisors】  with x14 < x17 ∧
+    已证: ...) => ∑ x15 ∈  【x14.divisors】  with x9 x13 < x15
+    待证: ...∑ x17 ∈ x16.divisors with  【x14】  < x17 ∧ x17 ≤
+    已证: ...∑ x15 ∈ x14.divisors with  【x9 x13】  < x15 ∧ x15 ≤
+    待证: ...∈ x16.divisors with x14 <  【x17】  ∧ x17 ≤ x15 ∧
+    已证: ...x14.divisors with x9 x13 <  【x15】  ∧ x15 ≤ x10 x13
+    待证: ...with x14 < x17 ∧  【x17】  ≤ x15 ∧ x9 x13
+    已证: ...x9 x13 < x15 ∧  【x15】  ≤ x10 x13 ∧ x9
+    待证: ...< x17 ∧ x17 ≤  【x15】  ∧ x9 x13 < x16
+    已证: ...< x15 ∧ x15 ≤  【x10 x13】  ∧ x9 x13 < x14
+    待证: ...x15 ∧ x9 x13 <  【x16】  / x17 , ( ∑
+    已证: ...x13 ∧ x9 x13 <  【x14】  / x15 , ( ∑
+    待证: ...x9 x13 < x16 /  【x17】  , ( ∑ x18 ∈
+    已证: ...x9 x13 < x14 /  【x15】  , ( ∑ x16 ∈
+    待证: .../ x17 , ( ∑  【x18】  ∈ x17.divisors with x9 x13
+    已证: .../ x15 , ( ∑  【x16】  ∈ x15.divisors with x9 x13
+    待证: ..., ( ∑ x18 ∈  【x17.divisors】  with x9 x13 < x18
+    已证: ..., ( ∑ x16 ∈  【x15.divisors】  with x9 x13 < x16
+    ... 还有 22 处差异
+● L-goldbach-cut-e3fd73016ffe2702a766b4a3 | 在途=0 | minor-truncation | 相似度=0.921 | 差异片段=7
+    对比: Cuts.Taske279f058a85d26bca8e383a7
+    待证: ...  【】  ∃ ( x1 : ℕ
+    已证: ...  【(】  ∃ ( x1 : ℕ
+    待证: ...x2 → ( 0 :  【ℕ】  ) < {x5 ∈ (
+    已证: ...x2 → ( 0 :  【ℝ】  ) < ↑{x5 ∈ (
+    待证: ...0 : ℕ ) <  【{x5】  ∈ ( Finset.range ( x2
+    已证: ...0 : ℝ ) <  【↑{x5】  ∈ ( Finset.range ( x2
+    待证: ....product ( Fintype.piFinset fun (  【x5】  : Fin ( 5 :
+    已证: ....product ( Fintype.piFinset fun (  【_x5】  : Fin ( 13 :
+    待证: ...( x5 : Fin (  【5】  : ℕ ) ) =>
+    已证: ...( _x5 : Fin (  【13】  : ℕ ) ) =>
+    待证: ...∑ x6 : Fin (  【5】  : ℕ ) , (
+    已证: ...∑ x6 : Fin (  【13】  : ℕ ) , (
+    待证: ...) ) ) ) }.card  【∧ x1 ≤ x2】  
+    已证: ...) ) ) ) }.card  【)】  
+● L-goldbach-cut-623eb52cdf1bd37a88d7d4b7 | 在途=0 | exceptions | 相似度=0.920 | 差异片段=19
+    对比: Cuts.Task0681b470843917324fcfb455
+    待证: ...ℕ ) ≤ x6 →  【】  ∀ x8 ⊆ Finset.Icc (
+    已证: ...ℕ ) ≤ x6 →  【x6 ≤ ( 2 : ℕ ) →】  ∀ x9 ⊆ Finset.Icc (
+    待证: ...) ≤ x6 → ∀  【x8】  ⊆ Finset.Icc ( 1 :
+    已证: ...: ℕ ) → ∀  【x9】  ⊆ Finset.Icc ( 1 :
+    待证: ...ℕ ) x6 , have  【x10】  : Finset ( Fin (
+    已证: ...ℕ ) x6 , have  【x11】  : Finset ( Fin (
+    待证: ...) := Fintype.piFinset fun (  【x10】  : Fin ( 3 :
+    已证: ...) := Fintype.piFinset fun (  【x11】  : Fin ( 3 :
+    待证: ...: ℕ ) ) =>  【x8;】  have x11 : ( Fin
+    已证: ...: ℕ ) ) =>  【x9;】  have x12 : ( Fin
+    待证: ...) ) => x8; have  【x11】  : ( Fin ( 3
+    已证: ...) ) => x9; have  【x12】  : ( Fin ( 3
+    待证: ...→ ℤ := fun (  【x11】  : Fin ( 3 :
+    已证: ...→ ℤ := fun (  【x12】  : Fin ( 3 :
+    待证: ...→ ℕ ) => ∑  【x12】  : Fin ( 3 :
+    已证: ...→ ℕ ) => ∑  【x13】  : Fin ( 3 :
+    待证: ..., Polynomial.eval ( ↑ (  【x11】  x12 ) ) x1; ↑{x12
+    已证: ..., Polynomial.eval ( ↑ (  【】  x12 x13 ) ) x1;
+    待证: ...( ↑ ( x11 x12  【】  ) ) x1; ↑{x12 ∈
+    已证: ...Polynomial.eval ( ↑ ( x12  【x13】  ) ) x1; ↑{x13 ∈
+    待证: ...x11 x12 ) ) x1;  【↑{x12】  ∈ x10.product x10 | x11
+    已证: ...x12 x13 ) ) x1;  【↑{x13】  ∈ x11.product x11 | x12
+    待证: ...) ) x1; ↑{x12 ∈  【x10.product x10】  | x11 x12.1 = x11
+    已证: ...) ) x1; ↑{x13 ∈  【x11.product x11】  | x12 x13.1 = x12
+    ... 还有 7 处差异
+● L-goldbach-cut-7c3e45f31346eb82de601873 | 在途=0 | exceptions | 相似度=0.913 | 差异片段=6
+    对比: Cuts.Task4bdabed8fa607625bcad4247
+    待证: ...2 : ℕ ) };  【let】  x14 : ( Fin (
+    已证: ...2 : ℕ ) };  【have】  x14 : ( Fin (
+    待证: ...) → ℕ ) →  【Prop】  := fun ( x14 :
+    已证: ...) → ℕ ) →  【Finset ℕ】  := fun ( x14 :
+    待证: ...→ ℕ ) ) =>  【】  if x1.natDegree = ( 3
+    已证: ...→ ℕ ) ) =>  【Finset.image x14.1 Finset.univ ∪ Finset.image x14.2 Finset.univ; ( ↑{x15 ∈ x13 | ( x14 x15 ) .card ≤】  if x1.natDegree = ( 3
+    待证: ...3 : ℕ ) then  【¬Function.Injective x14.1 ∨ ¬Function.Injective x14.2】  else ¬Function.Injective x14.1 ∧ ¬Function.Injective
+    已证: ...3 : ℕ ) then  【( 6 : ℕ )】  else ( 5 : ℕ
+    待证: ...x14.1 ∨ ¬Function.Injective x14.2 else  【¬Function.Injective x14.1 ∧ ¬Function.Injective x14.2;】  ( ↑{x15 ∈ x13 |
+    已证: ...6 : ℕ ) else  【】  ( 5 : ℕ )
+    待证: ...x14.1 ∧ ¬Function.Injective x14.2; (  【↑{x15 ∈ x13 | ¬x14 x15}.card】  : ℝ ) ≤ x5
+    已证: ...: ℕ ) else (  【5 : ℕ ) }.card】  : ℝ ) ≤ x5
+● L-goldbach-cut-a7364fde84990749937a83b9 | 在途=0 | minor-truncation | 相似度=0.911 | 差异片段=8
+    对比: Cuts.Taske279f058a85d26bca8e383a7
+    待证: ...  【】  ∃ ( x1 : ℕ
+    已证: ...  【(】  ∃ ( x1 : ℕ
+    待证: ...x2 → ( 0 :  【ℕ】  ) < {x5 ∈ (
+    已证: ...x2 → ( 0 :  【ℝ】  ) < ↑{x5 ∈ (
+    待证: ...0 : ℕ ) <  【{x5】  ∈ ( Finset.range ( x2
+    已证: ...0 : ℝ ) <  【↑{x5】  ∈ ( Finset.range ( x2
+    待证: ....product ( Fintype.piFinset fun (  【x5】  : Fin ( 5 :
+    已证: ....product ( Fintype.piFinset fun (  【_x5】  : Fin ( 13 :
+    待证: ...( x5 : Fin (  【5】  : ℕ ) ) =>
+    已证: ...( _x5 : Fin (  【13】  : ℕ ) ) =>
+    待证: ...∑ x6 : Fin (  【5】  : ℕ ) , (
+    已证: ...∑ x6 : Fin (  【13】  : ℕ ) , (
+    待证: ...) ) ) ) }.card  【∧ ( 0 : ℕ】  ) ≤ x2
+    已证: ...) ) ) ) }.card  【】  )
+    待证: ...( 0 : ℕ )  【≤ x2】  
+    已证: ...) ) ) }.card )  【】  
+● L-goldbach-cut-1a9440c032dad8895d89bc0e | 在途=0 | odd-character-interference | 相似度=0.909 | 差异片段=27
+    对比: Cuts.Taska5d9337be66b43f28ebbbdf7
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...0 : ℝ ) ;  【∃】  ( x2 : ℝ )
+    已证: ...0 : ℝ ) ;  【∀】  ( x2 : ℝ )
+    待证: ...: ℝ ) < x2  【∧】  ∃ ( x3 : ℕ
+    已证: ...: ℝ ) < x2  【→】  ∃ ( x4 : ℕ
+    待证: ...< x2 ∧ ∃ (  【x3】  : ℕ ) , ∀
+    已证: ...< x2 → ∃ (  【x4】  : ℕ ) , ∀
+    待证: ...: ℕ ) , ∀  【】  x4 ≥ x3 , have
+    已证: ...: ℕ ) , ∀  【x5 ≥】  x4 , have x7 :
+    待证: ...ℕ ) , ∀ x4  【≥ x3】  , have x6 : ℕ
+    已证: ..., ∀ x5 ≥ x4  【】  , have x7 : ℕ
+    待证: ...x4 ≥ x3 , have  【x6】  : ℕ := ( 2
+    已证: ...x5 ≥ x4 , have  【x7】  : ℕ := ( 2
+    待证: ...2 : ℕ ) ^  【x4;】  have x7 : Finset ℕ
+    已证: ...2 : ℕ ) ^  【x5;】  have x8 : Finset ℕ
+    待证: ...ℕ ) ^ x4; have  【x7】  : Finset ℕ := {x7
+    已证: ...ℕ ) ^ x5; have  【x8】  : Finset ℕ := {x8
+    待证: ...x7 : Finset ℕ :=  【{x7】  ∈ Finset.range ( x6 +
+    已证: ...x8 : Finset ℕ :=  【{x8】  ∈ Finset.range ( x7 +
+    待证: ...:= {x7 ∈ Finset.range (  【x6】  + ( 1 : ℕ
+    已证: ...:= {x8 ∈ Finset.range (  【x7】  + ( 1 : ℕ
+    待证: ...: ℕ ) ) |  【x6】  ≤ ( 3 : ℕ
+    已证: ...: ℕ ) ) |  【x7】  ≤ ( 3 : ℕ
+    ... 还有 15 处差异
+● L-goldbach-cut-598fb96fc5c6a885fcb810bb | 在途=0 | frontier-moment-antispike | 相似度=0.907 | 差异片段=1
+    对比: Cuts.Task49373b60056438f6ecb9e560
+    待证: ...( x9 x15 ) .re  【】  
+    已证: ...( x9 x15 ) .re  【→ ∃ ( x19 : ℕ → ℝ ) , ( ∀ ( x20 : ℕ ) , ( 0 : ℝ ) ≤ x19 x20 ) ∧ ( ∑ x20 ∈ Finset.Icc x15 ( ( 2 : ℕ ) * x15 ) , x19 x20 ^ ( 2 : ℕ ) ) * ( ↑x15 : ℝ ) ^ ( ( 8 / 3 : ℝ ) + ( 1 : ℝ ) ) ≤ ( x11 / ( 2 : ℝ ) * ( ↑x15 : ℝ ) ) ^ ( 2 : ℕ ) ∧ ∑ x20 ∈ Finset.Icc x15 ( ( 2 : ℕ ) * x15 ) , x19 x20 * ( x10 x15 x20 ) .re - x11 / ( 2 : ℝ ) * ( ↑x15 : ℝ ) ≤ ( x9 x15 ) .re】  
+● L-goldbach-cut-1e05ee16f5cfdc2abf090622 | 在途=0 | exceptions | 相似度=0.898 | 差异片段=9
+    对比: Cuts.Taska5e48679227dec98492a3bad
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...) := Fintype.piFinset fun (  【x10】  : Fin ( 4 :
+    已证: ...) := Fintype.piFinset fun (  【_】  : Fin ( 4 :
+    待证: ...( ↑{x13 ∈ x12 |  【∀】  ( x14 x15 : Fin
+    已证: ...( ↑{x13 ∈ x12 |  【∃】  ( x14 : Fin (
+    待证: ...x12 | ∀ ( x14  【】  x15 : Fin ( 4
+    已证: ...x12 | ∃ ( x14  【: Fin ( 4 : ℕ ) × Fin ( 4 : ℕ ) ) (】  x15 : Fin ( 4
+    待证: ...) , x14.1 ≠ x14.2  【→】  x15.1 ≠ x15.2 → x13.1
+    已证: ...) , x14.1 ≠ x14.2  【∧】  x15.1 ≠ x15.2 ∧ x13.1
+    待证: ...≠ x14.2 → x15.1 ≠  【x15.2 → x13.1 x14.1 + x13.1 x14.2 ≠ x13.2 x15.1 + x13.2】  x15.2 ∧ x13.1 x14.1 ^
+    已证: ...≠ x14.2 ∧ x15.1 ≠  【】  x15.2 ∧ x13.1 x14.1 ^
+    待证: ...( 2 : ℕ )  【≠】  x13.2 x15.1 ^ ( 2
+    已证: ...( 2 : ℕ )  【=】  x13.2 x15.1 ^ ( 2
+    待证: ...↑x8.card : ℝ ) ^  【if x1.natDegree = ( 3 : ℕ ) then ( 5 : ℕ ) else】  ( 4 : ℕ )
+    已证: ...↑x8.card : ℝ ) ^  【】  ( 4 : ℕ )
+    待证: ...( 4 : ℕ )  【】  
+    已证: ...( 4 : ℕ )  【)】  
+● L-goldbach-cut-3f153d6d2ee00a2de9073927 | 在途=0 | exceptions | 相似度=0.896 | 差异片段=10
+    对比: Cuts.Task0681b470843917324fcfb455
+    待证: ...ℕ ) ≤ x6 →  【】  ( 2 : ℕ )
+    已证: ...ℕ ) ≤ x6 →  【x6 ≤】  ( 2 : ℕ )
+    待证: ...( 2 : ℕ )  【+ ( 1 : ℕ ) ≤ x6】  → ∀ x9 ⊆ Finset.Icc
+    已证: ...( 2 : ℕ )  【】  → ∀ x9 ⊆ Finset.Icc
+    待证: ...: Finset ( Fin (  【4】  : ℕ ) → ℕ
+    已证: ...: Finset ( Fin (  【3】  : ℕ ) → ℕ
+    待证: ...( x11 : Fin (  【4】  : ℕ ) ) =>
+    已证: ...( x11 : Fin (  【3】  : ℕ ) ) =>
+    待证: ...x12 : ( Fin (  【4】  : ℕ ) → ℕ
+    已证: ...x12 : ( Fin (  【3】  : ℕ ) → ℕ
+    待证: ...( x12 : Fin (  【4】  : ℕ ) → ℕ
+    已证: ...( x12 : Fin (  【3】  : ℕ ) → ℕ
+    待证: ...∑ x13 : Fin (  【4】  : ℕ ) , Polynomial.eval
+    已证: ...∑ x13 : Fin (  【3】  : ℕ ) , Polynomial.eval
+    待证: ...: Equiv.Perm ( Fin (  【4】  : ℕ ) ) )
+    已证: ...: Equiv.Perm ( Fin (  【3】  : ℕ ) ) )
+    待证: ...: ℕ ) then (  【5】  : ℕ ) else (
+    已证: ...: ℕ ) then (  【4】  : ℕ ) else (
+    待证: ...: ℕ ) else (  【4】  : ℕ )
+    已证: ...: ℕ ) else (  【3】  : ℕ )
+● L-goldbach-cut-1b3436f019d83e4616916c27 | 在途=1 | exceptions | 相似度=0.885 | 差异片段=23
+    对比: Cuts.Taskc1374e5a144c390fd55782fc
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...) ≤ x1.natDegree → x1.natDegree  【≠】  ( 3 : ℕ )
+    已证: ...) ≤ x1.natDegree → x1.natDegree  【=】  ( 3 : ℕ )
+    待证: ...ℕ ) ≤ x7 →  【( 2 : ℕ ) + ( 1 : ℕ ) ≤ x7 →】  ∀ x10 ⊆ Finset.Icc (
+    已证: ...ℕ ) ≤ x7 →  【】  ∀ x9 ⊆ Finset.Icc (
+    待证: ...) ≤ x7 → ∀  【x10】  ⊆ Finset.Icc ( 1 :
+    已证: ...) ≤ x7 → ∀  【x9】  ⊆ Finset.Icc ( 1 :
+    待证: ...ℕ ) x7 , have  【x12】  : Finset ( Fin (
+    已证: ...ℕ ) x7 , have  【x11】  : Finset ( Fin (
+    待证: ...) := Fintype.piFinset fun (  【x12】  : Fin ( 3 :
+    已证: ...) := Fintype.piFinset fun (  【x11】  : Fin ( 3 :
+    待证: ...: ℕ ) ) =>  【x10;】  have x13 : ( Fin
+    已证: ...: ℕ ) ) =>  【x9;】  have x12 : ( Fin
+    待证: ...) ) => x10; have  【x13】  : ( Fin ( 3
+    已证: ...) ) => x9; have  【x12】  : ( Fin ( 3
+    待证: ...→ ℤ := fun (  【x13】  : Fin ( 3 :
+    已证: ...→ ℤ := fun (  【x12】  : Fin ( 3 :
+    待证: ...→ ℕ ) => ∑  【x14】  : Fin ( 3 :
+    已证: ...→ ℕ ) => ∑  【x13】  : Fin ( 3 :
+    待证: ..., Polynomial.eval ( ↑ (  【】  x13 x14 ) ) x1;
+    已证: ..., Polynomial.eval ( ↑ (  【x12】  x13 ) ) x1; ↑{x13
+    待证: ...Polynomial.eval ( ↑ ( x13  【x14】  ) ) x1; ↑{x14 ∈
+    已证: ...( ↑ ( x12 x13  【】  ) ) x1; ↑{x13 ∈
+    ... 还有 11 处差异
+● L-goldbach-cut-756d10db76cd43da7f0162e7 | 在途=0 | odd-character-interference | 相似度=0.872 | 差异片段=8
+    对比: Cuts.Task0b0706e7f141ead08767f3ce
+    待证: ...  【】  have x1 : ℕ →
+    已证: ...  【(】  have x1 : ℕ →
+    待证: ...x8 x10 x11 ) ;  【】  ( 8951 : ℝ )
+    已证: ...x8 x10 x11 ) ;  【∀ x11 ∈ Finset.range x7 ,】  ( ( 0 : ℝ
+    待证: ...x10 x11 ) ; (  【8951 : ℝ ) * ↑x5 /】  ( 80000 : ℝ )
+    已证: ...∈ Finset.range x7 , (  【】  ( 0 : ℝ )
+    待证: ...) * ↑x5 / (  【80000】  : ℝ ) ≤ ∑
+    已证: ...Finset.range x7 , ( (  【0】  : ℝ ) ≤ ∑
+    待证: ...: ℝ ) ≤ ∑  【x11 ∈ Finset.range x7 , ∑ x12】  ∈ Finset.range x6 , x9
+    已证: ...: ℝ ) ≤ ∑  【x13】  ∈ Finset.range x6 , x9
+    待证: ...Finset.range x6 , x9 x11  【x12】  * x10 x11 x12
+    已证: ...Finset.range x6 , x9 x11  【x13 ∧ ∑ x13 ∈ Finset.range x6 , x9 x11 x13 ≤ ( 101 : ℝ )】  * ↑x6 / ( 100
+    待证: ..., x9 x11 x12 *  【】  x10 x11 x12
+    已证: ...101 : ℝ ) *  【↑x6 / ( 100 : ℝ ) ) ∧ ( 0 : ℝ ) ≤ ∑ x13 ∈ Finset.range x6 ,】  x10 x11 x13 ∧ ∑
+    待证: ...x11 x12 * x10 x11  【x12】  
+    已证: ...Finset.range x6 , x10 x11  【x13 ∧ ∑ x13 ∈ Finset.range x6 , x10 x11 x13 ≤ ( 101 : ℝ ) * ↑x6 / ( 100 : ℝ ) )】  
+● L-goldbach-cut-88a1aa9c0ef9ce0dd663f452 | 在途=1 | farey-inverse-sieve | 相似度=0.872 | 差异片段=8
+    对比: Cuts.Taskdbbda3e1903a4811e4fc5a71
+    待证: ...: ℝ ) ) ;  【∃】  ( x5 : ℕ )
+    已证: ...: ℝ ) ) ;  【∀】  ( x5 : ℕ )
+    待证: ...x5 : ℕ ) ,  【∀】  ( x6 : ℕ )
+    已证: ...x5 : ℕ ) ,  【】  ( ↑{x6 ∈ x3 x5
+    待证: ...ℕ ) , ∀ (  【x6 : ℕ ) , x5 ≤ x6 → Even x6 → ( ↑{x9 ∈ {x9】  ∈ x3 x6 | x6
+    已证: ...: ℕ ) , (  【↑{x6】  ∈ x3 x5 | x5
+    待证: ...↑{x9 ∈ {x9 ∈ x3  【】  x6 | x6 - x9
+    已证: ..., ( ↑{x6 ∈ x3  【x5 | x5 -】  x6 ∈ x3 x5}.card :
+    待证: ...∈ {x9 ∈ x3 x6  【| x6 - x9】  ∈ x3 x6} | ¬
+    已证: ...x5 | x5 - x6  【】  ∈ x3 x5}.card : ℝ
+    待证: ...x6 - x9 ∈ x3  【x6} | ¬ ( fun ( x10 : ℕ ) => x10.sqrt ^ ( 2 : ℕ ) = x10 ∨ ( x6 - x10 ) .sqrt ^ ( 2 : ℕ ) = x6 - x10 ) x9}.card】  : ℝ ) ≤ (
+    已证: ...x5 - x6 ∈ x3  【x5}.card】  : ℝ ) ≤ (
+    待证: ...: ℝ ) ≤ (  【45 / 100】  : ℝ ) * x4
+    已证: ...: ℝ ) ≤ (  【↑ ( x3 x5 ) .card】  : ℝ )
+    待证: .../ 100 : ℝ )  【* x4 x6】  
+    已证: ...) .card : ℝ )  【】  
+● L-goldbach-cut-bbc0081abcf7c8039dc972f6 | 在途=1 | frontier-type2-dyadic-matrix | 相似度=0.854 | 差异片段=19
+    对比: Cuts.Task7b249d0baf4924236e06e1e2
+    待证: ...  【】  have x1 : ℤ →
+    已证: ...  【(】  have x1 : ℤ →
+    待证: ...: ℤ ) ) x12;  【have x11 : ℕ → Set ℝ := fun】  ( x11 : ℕ )
+    已证: ...: ℤ ) ) x12;  【∃】  ( x11 : ℝ )
+    待证: ...:= fun ( x11 :  【ℕ】  ) => have x12 :
+    已证: ...x12; ∃ ( x11 :  【ℝ】  ) , ( 0 :
+    待证: ...( x11 : ℕ )  【=> have x12 : ℕ := ⌊】  ( ↑x11 : ℝ )
+    已证: ...( x11 : ℝ )  【,】  ( 0 : ℝ )
+    待证: ...: ℕ := ⌊ (  【↑x11】  : ℝ ) ^ (
+    已证: ...: ℝ ) , (  【0】  : ℝ ) < x11
+    待证: ...( ↑x11 : ℝ )  【^】  ( 1 / 3 :
+    已证: ...( 0 : ℝ )  【< x11 ∧ ∀】  ( x12 : ℕ )
+    待证: ...: ℝ ) ^ (  【1 / 3 : ℝ ) ⌋₊; have x13 : ℕ := ( 256 : ℕ ) *】  x12 * Nat.log ( 2
+    已证: ...< x11 ∧ ∀ (  【】  x12 : ℕ ) ,
+    待证: ...: ℕ ) * x12  【* Nat.log ( 2 : ℕ ) ( x11 + ( 2 : ℕ ) ) ^ ( 2 : ℕ ) ; {x14 : ℝ | ∃ ( x15 : ℕ ) ( x16】  : ℕ ) , (
+    已证: ...x11 ∧ ∀ ( x12  【】  : ℕ ) , (
+    待证: ...1 : ℕ ) ≤  【x15 ∧ x15 ≤】  x12 ∧ x16 ≤ x15
+    已证: ...1 : ℕ ) ≤  【】  x12 → ‖intervalIntegral ( x10
+    待证: ...x15 ∧ x15 ≤ x12  【∧ x16 ≤ x15 ∧ x16.Coprime x15 ∧ |x14 - ( ↑x16 : ℝ ) / ( ↑x15 : ℝ ) | ≤ ( ↑x13 : ℝ ) / ( ( ↑x15 : ℝ ) * ( ↑x11 : ℝ ) ) }; ∀ ( x12 : ℝ ) , ( 0 : ℝ ) < x12 → ∃ ( x14 : ℕ ) , ∀ x15 ≥ x14 , Even x15】  → ‖intervalIntegral ( x10 x15
+    已证: ...: ℕ ) ≤ x12  【】  → ‖intervalIntegral ( x10 x12
+    待证: ...x15 → ‖intervalIntegral ( x10  【x15】  ( x8 x15 \ x9
+    已证: ...x12 → ‖intervalIntegral ( x10  【x12】  ( x9 x12 ) )
+    待证: ...‖intervalIntegral ( x10 x15 (  【x8 x15 \】  x9 x15 ) ) (
+    已证: ...‖intervalIntegral ( x10 x12 (  【】  x9 x12 ) ) (
+    ... 还有 7 处差异
+● L-goldbach-cut-19b04fac3280ad8fa6b00a0b | 在途=0 | explicit-sieve-analytic-inputs | 相似度=0.848 | 差异片段=10
+    对比: Cuts.Taskcefe2059e65427cfde299eb2
+    待证: ...: ℝ ) , (  【】  10 : ℝ ) ^
+    已证: ...: ℝ ) , (  【2 : ℝ ) ≤ x2 → x2 ≤ Real.exp (】  10 : ℝ ) →
+    待证: ...( 10 : ℝ )  【^ ( 15 : ℕ ) < x2】  → Real.log ( Real.log x2
+    已证: ...( 10 : ℝ )  【】  → Real.log ( Real.log x2
+    待证: .../ Real.log x2 ≤ ∑  【x4】  ∈ Finset.range ⌈x2⌉₊ with Nat.Prime
+    已证: .../ Real.log x2 ≤ ∑  【x5】  ∈ Finset.range ⌈x2⌉₊ with Nat.Prime
+    待证: ...∈ Finset.range ⌈x2⌉₊ with Nat.Prime  【x4】  , ( 1 : ℝ
+    已证: ...∈ Finset.range ⌈x2⌉₊ with Nat.Prime  【x5】  , ( 1 : ℝ
+    待证: ...: ℝ ) / (  【↑x4】  : ℝ ) ∧ ∑
+    已证: ...: ℝ ) / (  【↑x5】  : ℝ ) ∧ ∑
+    待证: ...: ℝ ) ∧ ∑  【x4】  ∈ Finset.range ⌈x2⌉₊ with Nat.Prime
+    已证: ...: ℝ ) ∧ ∑  【x5】  ∈ Finset.range ⌈x2⌉₊ with Nat.Prime
+    待证: ...∈ Finset.range ⌈x2⌉₊ with Nat.Prime  【x4】  , ( 1 : ℝ
+    已证: ...∈ Finset.range ⌈x2⌉₊ with Nat.Prime  【x5】  , ( 1 : ℝ
+    待证: ...: ℝ ) / (  【↑x4】  : ℝ ) ≤ Real.log
+    已证: ...: ℝ ) / (  【↑x5】  : ℝ ) ≤ Real.log
+    待证: ...x2 ) + x1 +  【6836e-9 /】  Real.log x2
+    已证: ...x2 ) + x1 +  【if】  Real.log x2 > 8.9 then
+    待证: ...+ 6836e-9 / Real.log x2  【】  
+    已证: ...x1 + if Real.log x2  【> 8.9 then 1614e-6 else ( 1 : ℝ )】  
+● L-goldbach-cut-000cdd76013c03af172c1ea9 | 在途=0 | explicit-sieve-analytic-inputs | 相似度=0.846 | 差异片段=6
+    对比: Cuts.Taskcefe2059e65427cfde299eb2
+    待证: ...: ℝ ) , (  【10】  : ℝ ) ^ (
+    已证: ...: ℝ ) , (  【2】  : ℝ ) ≤ x2
+    待证: ...( 10 : ℝ )  【^ ( 12 : ℕ ) <】  x2 → x2 ≤ (
+    已证: ...( 2 : ℝ )  【≤】  x2 → x2 ≤ Real.exp
+    待证: ...< x2 → x2 ≤  【】  ( 10 : ℝ )
+    已证: ...≤ x2 → x2 ≤  【Real.exp】  ( 10 : ℝ )
+    待证: ...≤ ( 10 : ℝ  【) ^ ( 15 : ℕ】  ) → Real.log ( Real.log
+    已证: ...Real.exp ( 10 : ℝ  【】  ) → Real.log ( Real.log
+    待证: ...x2 ) + x1 +  【6836e-9 /】  Real.log x2
+    已证: ...x2 ) + x1 +  【if】  Real.log x2 > 8.9 then
+    待证: ...+ 6836e-9 / Real.log x2  【】  
+    已证: ...x1 + if Real.log x2  【> 8.9 then 1614e-6 else ( 1 : ℝ )】  
+● L-goldbach-cut-00d8203ec3951bd1b1ea9803 | 在途=0 | explicit-sieve-analytic-inputs | 相似度=0.839 | 差异片段=5
+    对比: Cuts.Taskcefe2059e65427cfde299eb2
+    待证: ...x2 : ℝ ) ,  【】  Real.exp ( 10 : ℝ
+    已证: ...x2 : ℝ ) ,  【( 2 : ℝ ) ≤ x2 → x2 ≤】  Real.exp ( 10 : ℝ
+    待证: ...Real.exp ( 10 : ℝ  【) < x2 → x2 ≤ ( 10 : ℝ ) ^ ( 12 : ℕ】  ) → Real.log ( Real.log
+    已证: ...Real.exp ( 10 : ℝ  【】  ) → Real.log ( Real.log
+    待证: ...x2 ) + x1 +  【】  ( 2 : ℝ )
+    已证: ...x2 ) + x1 +  【if Real.log x2 > 8.9 then 1614e-6 else】  ( 1 : ℝ )
+    待证: ...) + x1 + (  【2】  : ℝ ) / (
+    已证: ...8.9 then 1614e-6 else (  【1】  : ℝ )
+    待证: ...( 2 : ℝ )  【/ ( √x2 * Real.log x2 )】  
+    已证: ...( 1 : ℝ )  【】  
+● L-goldbach-cut-fffb7eb7e6eec207cada90da | 在途=0 | exceptions | 相似度=0.834 | 差异片段=27
+    对比: Cuts.Task0681b470843917324fcfb455
+    待证: ...ℕ ) ≤ x6 →  【】  ∀ x8 ⊆ Finset.Icc (
+    已证: ...ℕ ) ≤ x6 →  【x6 ≤ ( 2 : ℕ ) →】  ∀ x9 ⊆ Finset.Icc (
+    待证: ...) ≤ x6 → ∀  【x8】  ⊆ Finset.Icc ( 1 :
+    已证: ...: ℕ ) → ∀  【x9】  ⊆ Finset.Icc ( 1 :
+    待证: ...ℕ ) x6 , have  【x10】  : Finset ( Fin (
+    已证: ...ℕ ) x6 , have  【x11】  : Finset ( Fin (
+    待证: ...: Finset ( Fin (  【4】  : ℕ ) → ℕ
+    已证: ...: Finset ( Fin (  【3】  : ℕ ) → ℕ
+    待证: ...) := Fintype.piFinset fun (  【x10】  : Fin ( 4 :
+    已证: ...) := Fintype.piFinset fun (  【x11】  : Fin ( 3 :
+    待证: ...( x10 : Fin (  【4】  : ℕ ) ) =>
+    已证: ...( x11 : Fin (  【3】  : ℕ ) ) =>
+    待证: ...: ℕ ) ) =>  【x8;】  have x11 : ( Fin
+    已证: ...: ℕ ) ) =>  【x9;】  have x12 : ( Fin
+    待证: ...) ) => x8; have  【x11】  : ( Fin ( 4
+    已证: ...) ) => x9; have  【x12】  : ( Fin ( 3
+    待证: ...x11 : ( Fin (  【4】  : ℕ ) → ℕ
+    已证: ...x12 : ( Fin (  【3】  : ℕ ) → ℕ
+    待证: ...→ ℤ := fun (  【x11】  : Fin ( 4 :
+    已证: ...→ ℤ := fun (  【x12】  : Fin ( 3 :
+    待证: ...( x11 : Fin (  【4】  : ℕ ) → ℕ
+    已证: ...( x12 : Fin (  【3】  : ℕ ) → ℕ
+    待证: ...→ ℕ ) => ∑  【x12】  : Fin ( 4 :
+    已证: ...→ ℕ ) => ∑  【x13】  : Fin ( 3 :
+    ... 还有 15 处差异
+● L-goldbach-cut-912c938106b5c25f04a60345 | 在途=0 | exceptions | 相似度=0.832 | 差异片段=10
+    对比: Cuts.Taskf7c18a375028fb1ff2783f5b
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...Polynomial ℤ ) , (  【4】  : ℕ ) ≤ x1.natDegree
+    已证: ...Polynomial ℤ ) , (  【2】  : ℕ ) ≤ x1.natDegree
+    待证: ...x10 : ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...x10 : ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...( x10 : Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...( x10 : Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...∑ x11 : Fin (  【3】  : ℕ ) , Polynomial.eval
+    已证: ...∑ x11 : Fin (  【2】  : ℕ ) , Polynomial.eval
+    待证: ...Finset ( ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...Finset ( ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...) × ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...) × ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...| x10 x12.1 = x10  【x12.2 ∧ ( ∀ ( x13 x14 : Fin ( 3 : ℕ ) ) , x12.1 x13 ≠ x12.2 x14 ) ∧ Function.Injective x12.1 ∧ Function.Injective】  x12.2}.card ≤ x5 * ↑x6
+    已证: ...| x10 x12.1 = x10  【】  x12.2}.card ≤ x5 * ↑x6
+    待证: ...x3 * ↑x8.card ^ (  【3】  : ℕ )
+    已证: ...x3 * ↑x8.card ^ (  【2】  : ℕ ) )
+    待证: ...( 3 : ℕ )  【】  
+    已证: ...( 2 : ℕ )  【)】  
+● L-goldbach-cut-8333773a581a76a80c674047 | 在途=1 | exceptions | 相似度=0.820 | 差异片段=12
+    对比: Cuts.Taskf7c18a375028fb1ff2783f5b
+    待证: ...  【】  ∀ ( x1 : Polynomial
+    已证: ...  【(】  ∀ ( x1 : Polynomial
+    待证: ...: Polynomial ℤ ) ,  【x1.natDegree =】  ( 3 : ℕ )
+    已证: ...: Polynomial ℤ ) ,  【】  ( 2 : ℕ )
+    待证: ...) , x1.natDegree = (  【3】  : ℕ ) → ∀
+    已证: ...Polynomial ℤ ) , (  【2】  : ℕ ) ≤ x1.natDegree
+    待证: ...( 3 : ℕ )  【】  → ∀ ( x3 :
+    已证: ...( 2 : ℕ )  【≤ x1.natDegree】  → ∀ ( x3 :
+    待证: ...x10 : ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...x10 : ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...( x10 : Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...( x10 : Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...∑ x11 : Fin (  【3】  : ℕ ) , Polynomial.eval
+    已证: ...∑ x11 : Fin (  【2】  : ℕ ) , Polynomial.eval
+    待证: ...Finset ( ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...Finset ( ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...) × ( Fin (  【3】  : ℕ ) → ↥x8
+    已证: ...) × ( Fin (  【2】  : ℕ ) → ↥x8
+    待证: ...| x10 x12.1 = x10  【x12.2 ∧ ( ∀ ( x13 x14 : Fin ( 3 : ℕ ) ) , x12.1 x13 ≠ x12.2 x14 ) ∧ Function.Injective x12.1 ∧ Function.Injective】  x12.2}.card ≤ x5 * ↑x6
+    已证: ...| x10 x12.1 = x10  【】  x12.2}.card ≤ x5 * ↑x6
+    待证: ...x3 * ↑x8.card ^ (  【3】  : ℕ )
+    已证: ...x3 * ↑x8.card ^ (  【2】  : ℕ ) )
+    待证: ...( 3 : ℕ )  【】  
+    已证: ...( 2 : ℕ )  【)】  
+● L-goldbach-cut-e3eb66cc0faa223b633988fa | 在途=1 | exceptions | 相似度=0.806 | 差异片段=14
+    对比: Cuts.Taskf45436bd558b4113eea18aa8
+    待证: ...∧ ∀ ( x13 :  【Equiv.Perm】  ( Fin ( 4 :
+    已证: ...∧ ∀ ( x13 :  【Fin】  ( 4 : ℕ )
+    待证: ...( x13 : Equiv.Perm (  【】  Fin ( 4 : ℕ
+    已证: ...( x13 : Fin (  【4 : ℕ ) ×】  Fin ( 4 : ℕ
+    待证: ...4 : ℕ ) )  【)】  , x12.2 ≠ x12.1 ∘
+    已证: ...4 : ℕ ) )  【】  , x12.1 x13.1 ≠ x12.2
+    待证: ...ℕ ) ) ) ,  【】  x12.2 ≠ x12.1 ∘ (
+    已证: ...: ℕ ) ) ,  【x12.1 x13.1 ≠】  x12.2 x13.2}; ( ↑{x13 ∈
+    待证: ...) ) ) , x12.2  【≠ x12.1 ∘】  ( ⇑x13 : Fin (
+    已证: ..., x12.1 x13.1 ≠ x12.2  【x13.2};】  ( ↑{x13 ∈ x12 |
+    待证: ...x12.2 ≠ x12.1 ∘ (  【⇑x13】  : Fin ( 4 :
+    已证: ...x13.1 ≠ x12.2 x13.2}; (  【↑{x13 ∈ x12 | ∃ ( x14】  : Fin ( 4 :
+    待证: ...( 4 : ℕ )  【→】  Fin ( 4 : ℕ
+    已证: ...( 4 : ℕ )  【×】  Fin ( 4 : ℕ
+    待证: ...4 : ℕ ) )  【};】  ( ↑{x13 ∈ x12 |
+    已证: ...4 : ℕ ) )  【】  ( x15 : Fin (
+    待证: ...ℕ ) ) }; (  【↑{x13 ∈ x12 | ∀ ( x14】  x15 : Fin ( 4
+    已证: ...: ℕ ) ) (  【】  x15 : Fin ( 4
+    待证: ...( 4 : ℕ )  【】  ) , x13.1 x14 ≠
+    已证: ...( 4 : ℕ )  【× Fin ( 4 : ℕ )】  ) , x14.1 ≠ x14.2
+    待证: ...: ℕ ) ) ,  【】  x13.1 x14 ≠ x13.2 x15}.card
+    已证: ...: ℕ ) ) ,  【x14.1 ≠ x14.2 ∧ x15.1 ≠ x15.2 ∧】  x13.1 x14.1 + x13.1 x14.2
+    待证: ...ℕ ) ) , x13.1  【x14 ≠】  x13.2 x15}.card : ℝ )
+    已证: ...x15.1 ≠ x15.2 ∧ x13.1  【x14.1 + x13.1 x14.2 =】  x13.2 x15.1 + x13.2 x15.2}.card
+    ... 还有 2 处差异

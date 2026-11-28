@@ -1,0 +1,80 @@
+======== L-goldbach-cut-107d6cf374d0c7b10a5901f4 | 在途=0 | 深=1 | 6.5h | minor-truncation
+   中文: 对每个充分大的偶数目标，存在同一范围内的一组截断参数，使带符号计数的二阶矩低于给定阈值。
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → ∃ (x4 : ℕ) (x5 : ℕ), (0 : ℕ) < x4 ∧ x5 + (3 : ℕ) * (2 : ℕ) ^ x4 ≤ x2 / (1000000 : ℕ) ∧ have x6 : ℕ → ℕ → ℝ := fun (x6 x7 : ℕ) => ∑ x8 : Fin x6 → Fin x4, have x9 : ℕ := x7 - ∑ x9 : Fin x6, (2 : ℕ) ^ (↑(x8 x9) + (1 : ℕ)); if x5 < x9 ∧ Nat.Prime x9 then Real.log ↑x9 else (0 : ℝ);
+   have x7 : Fin x2 → ℝ := fun (x7 : Fin x2) => have x8 : ℕ := (2 : ℕ) * ↑x7 + (1 : ℕ); x6 (3 : ℕ) x8 - ↑x4 / (4 : ℝ) * x6 (2 : ℕ) x8 - ↑x4 ^ (2 : ℕ) / (16 : ℝ) * x6 (1 : ℕ) x8; ∑ x8 : Fin x2, x7 x8 ^ (2 : ℕ) ≤ ((241 / 128 : ℝ) + (1 / 1024 : ℝ)) * ((2 : ℝ) * ↑x2) * ↑x4 ^ (6 : ℕ)
+   -- 含集合运算的片段:
+   -- 末尾区域: []
+
+======== L-goldbach-cut-431ec0143b0a411f3d49e5fe | 在途=0 | 深=1 | 6.8h | frontier-medium-arc-scales
+   中文: 冻结裙边带 (wideArcs∖midArcs)∖(lowWideArcs∖arcs) 的'近心'部分（距有理中心 ≤ Q·n^{1/6}/(qn)）的积分实部最终下界 −εn。
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log (↑x1 : ℝ) else (0 : ℝ);
+   have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp ((↑((2 : ℝ) * Real.pi * x2) : ℂ) * Complex.I);
+   have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (1 : ℕ)), (↑(x4 x6) : ℂ) * x2 ((↑x6 : ℝ) * x5);
+   have x4 : ℕ → ℕ := fun (x4 : ℕ) => Nat.log (2 : ℕ) (x4 + (2 : ℕ)) ^ (2 : ℕ);
+   have x5 : ℕ → Set ℝ := fun (x5 : ℕ) => {x6 : ℝ | ∃ (x7 : ℕ) (x8 : ℕ), (1 : ℕ) ≤ x7 ∧ x7 ≤ x4 x5 ∧ x8 ≤ x7 ∧ x8.Coprime x7 ∧ |x6 - (↑x8 : ℝ) / (↑x7 : ℝ)| ≤ (↑(x4 x5) : ℝ) / ((↑x7 : ℝ) * (↑x5 : ℝ))};
+   have x6 : ℕ → ℝ → ℂ := fun (x6 : ℕ) (x7 : ℝ) => x3 x6 x1 x7 ^ (2 : ℕ) * x2 (-(↑x6 : ℝ) * x7);
+   have x7 : ℕ → ℕ := fun (x7 : ℕ) => ⌊(↑x7 : ℝ) ^ (1 / 3 : ℝ)⌋₊;
+   have x8 : ℕ → ℕ := fun (x8 : ℕ) => (256 : ℕ) * x7 x8 * x4 x8;
+   have x9 : ℕ → Set ℝ := fun (x9 : ℕ) => {x10 : ℝ | ∃ (x11 : ℕ) (x12 : ℕ), (1 : ℕ) ≤ x11 ∧ x11 ≤ x7 x9 ∧ x12 ≤ x11 ∧ x12.Coprime x11 ∧ |x10 - (↑x12 : ℝ) / (↑x11 : ℝ)| ≤ (↑(x4 x9) : ℝ) / ((↑x11 : ℝ) * (↑x9 : ℝ))};
+   have x10 : ℕ → Set ℝ := fun (x10 : ℕ) => {x11 : ℝ | ∃ (x12 : ℕ) (x13 : ℕ), (1 : ℕ) ≤ x12 ∧ x12 ≤ x7 x10 ∧ x13 ≤ x12 ∧ x13.Coprime x12 ∧ |x11 - (↑x13 : ℝ) / (↑x12 : ℝ)| ≤ (↑(x8 x10) : ℝ) / ((↑x12 : ℝ) * (↑x10 : ℝ))};
+   have x11 : ℕ → Set ℝ := fun (x11 : ℕ) => {x12 : ℝ | ∃ (x13 : ℕ) (x14 : ℕ), (1 : ℕ) ≤ x13 ∧ x13 ≤ x4 x11 ∧ x14 ≤ x13 ∧ x14.Coprime x13 ∧ |x12 - (↑x14 : ℝ) / (↑x13 : ℝ)| ≤ (↑(x8 x11) : ℝ) / ((↑x13 : ℝ) * (↑x11 : ℝ))};
+   have x12 : ℕ → Set ℝ := fun (x12 : ℕ) => (x10 x12 \ x9 x12) \ (x11 x12 \ x5 x12);
+   have x13 : ℕ → Set ℝ := fun (x13 : ℕ) => {x14 : ℝ | ∃ (x15 : ℕ) (x16 : ℕ), (1 : ℕ) ≤ x15 ∧ x15 ≤ x7 x13 ∧ x16 ≤ x15 ∧ x16.Coprime x15 ∧ |x14 - (↑x16 : ℝ) / (↑x15 : ℝ)| ≤ (↑(x4 x13) : ℝ) * (↑x13 : ℝ) ^ (1 / 6 : ℝ) / ((↑x15 : ℝ) * (↑x13 : ℝ))};
+   ∀ (x14 : ℝ), (0 : ℝ) < x14 → ∃ (x16 : ℕ), ∀ (x17 : ℕ), x16 ≤ x17 → Even x17 → -(x14 * (↑x17 : ℝ)) ≤ (∫ (x20 : ℝ) in (0 : ℝ)..(1 : ℝ), (x12 x17 ∩ x13 x17).indicator (x6 x17) x20).re
+   -- 含集合运算的片段:
+   -- 末尾区域: []
+
+======== L-goldbach-cut-6a20d180faa8b7ab9edfa35d | 在途=0 | 深=1 | 6.3h | frontier-grh-and-zero-chains
+   中文: 对充分大的偶数 n，冻结平方根弧带上素数指数和与固定有理模型之差的平方积分为 o(n / log n)。
+   ∀ (x1 : ℝ), (0 : ℝ) < x1 → ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → Even x4 → have x7 : ℕ := Nat.log (2 : ℕ) (x4 + (2 : ℕ));
+   have x8 : ℕ := ⌊√(↑x4 : ℝ) / (↑x7 : ℝ) ^ (4 : ℕ)⌋₊;
+   have x9 : ℕ → ℕ → ℕ → Set ℝ := fun (x9 x10 x11 : ℕ) => {x12 : ℝ | |x12 - (↑x11 : ℝ) / (↑x10 : ℝ)| ≤ (↑((256 : ℕ) * x9 * x7 ^ (2 : ℕ)) : ℝ) / ((↑x10 : ℝ) * (↑x4 : ℝ))};
+   have x10 : ℕ → Set ℝ := fun (x10 : ℕ) => {x11 : ℝ | ∃ (x12 : ℕ) (x13 : ℕ), (1 : ℕ) ≤ x12 ∧ x12 ≤ x10 ∧ x13 ≤ x12 ∧ x13.Coprime x12 ∧ x11 ∈ x9 x10 x12 x13};
+   have x11 : Set ℝ := Set.Ioc (0 : ℝ) (1 : ℝ) ∩ (x10 x8 \ x10 ⌊(↑x4 : ℝ) ^ (1 / 3 : ℝ)⌋₊);
+   have x12 : ℝ → ℂ := fun (x12 : ℝ) => Complex.exp ((↑((2 : ℝ) * Real.pi * x12) : ℂ) * Complex.I);
+   have x13 : ℝ → ℂ := fun (x13 : ℝ) => ∑ x14 ∈ Finset.Icc (1 : ℕ) x8, ∑ x15 ∈ Finset.range (x14 + (1 : ℕ)) with x15.Coprime x14, (x9 x8 x14 x15).indicator (fun (x16 : ℝ) => (↑((ArithmeticFunction.moebius : ℕ → ℤ) x14) : ℂ) / (↑x14.totient : ℂ) * ∑ x17 ∈ Finset.range (x4 + (1 : ℕ)), x12 ((↑x17 : ℝ) * (x16 - (↑x15 : ℝ) / (↑x14 : ℝ)))) x13;
+   have x14 : ℝ → ℂ := fun (x14 : ℝ) => ∑ x15 ∈ Finset.range (x4 + (1 : ℕ)), (↑(if Nat.Prime x15 then Real.log (↑x15 : ℝ) else (0 : ℝ)) : ℂ) * x12 ((↑x15 : ℝ) * x14); ∫ (x15 : ℝ) in x11, ‖x14 x15 - x13 x15‖ ^ (2 : ℕ) ≤ x1 * (↑x4 : ℝ) / Max.max (1 : ℝ) (Real.log (↑x4 : ℝ))
+   -- 含集合运算的片段:
+      have x11 : Set ℝ := Set.Ioc (0 : ℝ) (1 : ℝ) ∩ (x10 x8 \ x10 ⌊(↑x4 : ℝ) ^ (1 / 3 : ℝ)⌋₊);
+   -- 末尾区域: []
+
+======== L-goldbach-cut-e22dd774be5a51f8205056d1 | 在途=0 | 深=1 | 3.0h | minor-truncation
+   中文: 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (0 : ℝ);
+   have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((2 : ℝ) * Real.pi * x2) * Complex.I);
+   have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (1 : ℕ)), ↑(x4 x6) * x2 (↑x6 * x5);
+   have x4 : ℕ → ℕ := fun (x4 : ℕ) => Nat.log (2 : ℕ) (x4 + (2 : ℕ)) ^ (2 : ℕ);
+   have x5 : ℕ → Set ℝ := fun (x5 : ℕ) => {x6 : ℝ | ∃ (x7 : ℕ) (x8 : ℕ), (1 : ℕ) ≤ x7 ∧ x7 ≤ x4 x5 ∧ x8 ≤ x7 ∧ x8.Coprime x7 ∧ |x6 - ↑x8 / ↑x7| ≤ ↑(x4 x5) / (↑x7 * ↑x5)};
+   have x6 : ℕ → ℕ → ℝ := fun (x6 x7 : ℕ) => if x7 ^ (3 : ℕ) ≤ x6 then x1 x7 else (0 : ℝ);
+   have x7 : ℕ → ℕ → ℝ := fun (x7 x8 : ℕ) => x1 x8 - x6 x7 x8;
+   have x8 : ℕ → ℕ := fun (x8 : ℕ) => Max.max (1 : ℕ) (Nat.log (2 : ℕ) x8 / (2 : ℕ));
+   have x9 : ℕ → ℝ → ℝ := fun (x9 : ℕ) (x10 : ℝ) => (∑ x11 ∈ Finset.range (x8 x9), Real.cos ((2 : ℝ) * Real.pi * (2 : ℝ) ^ (x11 + (1 : ℕ)) * x10)) / ↑(x8 x9);
+   have x10 : ℕ → Set ℝ := fun (x10 : ℕ) => {x11 : ℝ | x11 ∉ x5 x10 ∧ (1 / 2 : ℝ) < x9 x10 x11};
+   have x11 : ℕ → (ℕ → Prop) → Set ℝ := fun (x11 : ℕ) (x12 : ℕ → Prop) => {x13 : ℝ | ∃ (x14 : ℕ) (x15 : ℕ), (1 : ℕ) ≤ x14 ∧ x14 ≤ x4 x11 ^ (2 : ℕ) ∧ x15 ≤ x14 ∧ x15.Coprime x14 ∧ x12 x14 ∧ |x13 - ↑x15 / ↑x14| ≤ ↑(x4 x11) ^ (2 : ℕ) / (↑x14 * ↑x11)};
+   have x12 : ℕ → ℝ → ℝ := fun (x12 : ℕ) (x13 : ℝ) => ‖x3 x12 (x7 x12) x13‖ ^ (2 : ℕ);
+   have x13 : ℕ → ℝ := fun (x13 : ℕ) => ↑x13 * ((1 : ℝ) + Real.log ↑x13) ^ (4 : ℕ);
+   have x14 : Set ℝ → (ℝ → ℝ) → ℝ := fun (x14 : Set ℝ) (x15 : ℝ → ℝ) => intervalIntegral (x14.indicator x15) (0 : ℝ) (1 : ℝ) MeasureTheory.MeasureSpace.volume;
+   ∃ (x15 : ℕ), ∀ x16 ≥ x15, (10 : ℕ) ^ (12 : ℕ) < x16 → Even x16 → x14 ((x10 x16 \ x11 x16 fun (x20 : ℕ) => True) ∩ {x20 : ℝ | x13 x16 < x12 x16 x20}) (x12 x16) ≤ ↑x16 / (2304 : ℝ)
+   -- 含集合运算的片段:
+   -- 末尾区域: []
+
+======== L-goldbach-cut-f999588d6b321c4744ef9482 | 在途=0 | 深=1 | 2.7h | minor-truncation
+   中文: 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (0 : ℝ);
+   have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((2 : ℝ) * Real.pi * x2) * Complex.I);
+   have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (1 : ℕ)), ↑(x4 x6) * x2 (↑x6 * x5);
+   have x4 : ℕ → ℕ := fun (x4 : ℕ) => Nat.log (2 : ℕ) (x4 + (2 : ℕ)) ^ (2 : ℕ);
+   have x5 : ℕ → Set ℝ := fun (x5 : ℕ) => {x6 : ℝ | ∃ (x7 : ℕ) (x8 : ℕ), (1 : ℕ) ≤ x7 ∧ x7 ≤ x4 x5 ∧ x8 ≤ x7 ∧ x8.Coprime x7 ∧ |x6 - ↑x8 / ↑x7| ≤ ↑(x4 x5) / (↑x7 * ↑x5)};
+   have x6 : ℕ → ℕ → ℝ := fun (x6 x7 : ℕ) => if x7 ^ (3 : ℕ) ≤ x6 then x1 x7 else (0 : ℝ);
+   have x7 : ℕ → ℕ → ℝ := fun (x7 x8 : ℕ) => x1 x8 - x6 x7 x8;
+   have x8 : ℕ → ℕ := fun (x8 : ℕ) => Max.max (1 : ℕ) (Nat.log (2 : ℕ) x8 / (2 : ℕ));
+   have x9 : ℕ → ℝ → ℝ := fun (x9 : ℕ) (x10 : ℝ) => (∑ x11 ∈ Finset.range (x8 x9), Real.cos ((2 : ℝ) * Real.pi * (2 : ℝ) ^ (x11 + (1 : ℕ)) * x10)) / ↑(x8 x9);
+   have x10 : ℕ → Set ℝ := fun (x10 : ℕ) => {x11 : ℝ | x11 ∉ x5 x10 ∧ (1 / 2 : ℝ) < x9 x10 x11};
+   have x11 : ℕ → (ℕ → Prop) → Set ℝ := fun (x11 : ℕ) (x12 : ℕ → Prop) => {x13 : ℝ | ∃ (x14 : ℕ) (x15 : ℕ), (1 : ℕ) ≤ x14 ∧ x14 ≤ x4 x11 ^ (2 : ℕ) ∧ x15 ≤ x14 ∧ x15.Coprime x14 ∧ x12 x14 ∧ |x13 - ↑x15 / ↑x14| ≤ ↑(x4 x11) ^ (2 : ℕ) / (↑x14 * ↑x11)};
+   have x12 : ℕ → ℝ → ℝ := fun (x12 : ℕ) (x13 : ℝ) => ‖x3 x12 (x7 x12) x13‖ ^ (2 : ℕ);
+   have x13 : ℕ → ℝ := fun (x13 : ℕ) => ↑x13 * ((1 : ℝ) + Real.log ↑x13) ^ (4 : ℕ);
+   have x14 : Set ℝ → (ℝ → ℝ) → ℝ := fun (x14 : Set ℝ) (x15 : ℝ → ℝ) => intervalIntegral (x14.indicator x15) (0 : ℝ) (1 : ℝ) MeasureTheory.MeasureSpace.volume;
+   ∃ (x15 : ℕ), ∀ x16 ≥ x15, (10 : ℕ) ^ (12 : ℕ) < x16 → Even x16 → ∀ (x20 : ℕ), have x21 : ℝ := (2 : ℝ) ^ x20 * x13 x16; (x21 * x14 ((x10 x16 \ x11 x16 fun (x22 : ℕ) => True) ∩ {x22 : ℝ | x21 < x12 x16 x22 ∧ x12 x16 x22 ≤ (2 : ℝ) * x21}) fun (x22 : ℝ) => (1 : ℝ)) ≤ ↑x16 / ((100000 : ℝ) * ((1 : ℝ) + Real.log ↑x16) ^ (2 : ℕ))
+   -- 含集合运算的片段:
+   -- 末尾区域: []
+

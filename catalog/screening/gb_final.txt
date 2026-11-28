@@ -1,0 +1,93 @@
+==== Ab­elThetaToPiLi 与 ExplicitPsiSubTheta 的公开定理
+
+==== RhSchoenfeldPsi 的公开定理（名）
+   perron_kernel, integral_pairK, integral_norm_pairK_le, perron_weighted_mu, hasSum_digamma, neg_norm_le_re, analyticOrderAt_weierstrassFactor_div_self, analyticOrderNatAt_weierstrassFactor_div_self, weierstrassFactor_sub_one_pow_bound, canonicalProduct_def, hasProdLocallyUniformlyOn_canonicalProduct, multipliableLocallyUniformlyOn_canonicalProduct, hasProdUniformlyOn_canonicalProduct_compact, canonicalProduct_converges_uniformOn_compact, differentiable_canonicalProduct, analyticOnNhd_canonicalProduct, logDeriv_weierstrassFactor_one_div, canonicalProduct_apply_eq_zero, canonicalProduct_eq_zero_of_mem_range, canonicalProduct_ne_zero, differentiableOn_canonicalPartialProduct, tendsto_deriv_canonicalPartialProduct, canonicalProduct_eq_zero_iff, canonicalProduct_ne_zero_iff, logDeriv_canonicalProduct_one_eq_tsum, divisorCanonicalProduct_eq_tprod_of_equiv, divisorCanonicalProduct_eq_canonicalProduct_of_equiv, tendstoUniformlyOn_mul_left_bounded, summable_logDerivTerms_divisorZeroIndex, hasProdUniformlyOn_divisorCanonicalProduct_univ, hasProdLocallyUniformlyOn_divisorCanonicalProduct_univ, differentiableOn_divisorCanonicalProduct_univ, differentiableAt_divisorCanonicalProduct_univ, logDeriv_divisorCanonicalProduct_one_eq_tsum, divisorZeroIndex, eventually_atTop_subset_fiberFinset, divisorComplementFactor_eq_one_of_mem, divisorComplementFactor_eq_weierstrassFactor_of_not_mem, differentiable_weierstrassFactor_divisorZeroIndex, differentiable_divisorPartialProduct, analyticAt_divisorPartialProduct, differentiable_divisorComplementPartialProduct, hasProdUniformlyOn_divisorComplementCanonicalProduct_univ, hasProdLocallyUniformlyOn_divisorComplementCanonicalProduct_univ, tendstoLocallyUniformlyOn_divisorComplementPartialProduct_univ, differentiableOn_divisorComplementCanonicalProduct_univ, eventually_eq_fiber_mul_divisorComplementPartialProduct, analyticOrderAt_finset_prod_weierstrassFactor_divisorZeroIndex, analyticOrderNatAt_finset_prod_weierstrassFactor_divisorZeroIndex, analyticOrderAt_partialProduct_eq_fiberCard_of_subset, exists_analyticAt_eq_pow_smul_of_partialProduct_contains_fiber, tendstoLocallyUniformlyOn_divisorPartialProduct_univ, tendstoUniformlyOn_divisorPartialProduct_div_pow_sub, tendstoLocallyUniformlyOn_divisorPartialProduct_div_pow_sub, exists_ball_eq_divisorCanonicalProduct_div_pow_eq, bddAbove_norm_divisorCanonicalProduct_div_pow_puncturedBall, divisorComplementCanonicalProduct_ne_zero_at, exists_ball_divisorComplementCanonicalProduct_ne_zero, eventually_exists_analyticAt_eq_pow_smul_divisorPartialProduct, eventually_eq_punctured_quotient_of_factorization, eventually_exists_ball_eq_punctured_quotient_of_factorization, differentiableOn_divisorPartialProduct_div_pow_sub, differentiableOn_divisorCanonicalProduct_div_pow_sub, differentiableOn_update_limUnder_divisorCanonicalProduct_div_pow, analyticAt_update_limUnder_divisorCanonicalProduct_div_pow, exists_analyticAt_divisorCanonicalProduct_quotient, analyticOrderNatAt_divisorCanonicalProduct_eq_fiber_card, analyticOrderNatAt_divisorCanonicalProduct_eq_analyticOrderNatAt, divisorCanonicalProduct_eq_zero_of_exists, divisorCanonicalProduct_eq_zero_at_index, analyticOrderAt_prod_fiberFinset, analyticOrderNatAt_prod_fiberFinset, analyticOrderAt_divisorCanonicalProduct_eq_fiber_card, divisorCanonicalProduct_ne_zero_of_forall_ne, logDeriv_divisorCanonicalProduct_one_eq_tsum_of_forall_ne, analyticOrderAt_divisorCanonicalProduct_at_index, eventually_exists_analyticAt_eq_pow_smul_divisorComplementPartialProduct, iUnion_annulusIco_eq_annulusIci, iUnion_annulusIoc_eq_annulusIoi, pairwise_disjoint_on_annulusIco_succ, pairwise_disjoint_on_annulusIoc_succ, pairwise_disjoint_on_annulusIoo_succ, pairwise_disjoint_on_eannulusIco_succ, pairwise_disjoint_on_eannulusIoc_succ, pairwise_disjoint_on_eannulusIoo_succ, centeredHadamardDenom_center_eq_one, centeredHadamardDenom_center_eq_zero, differentiable_divisorCanonicalProduct_univ, analyticAt_divisorCanonicalProduct_univ, differentiable_hadamardDenom, hadamardDenom_ne_zero_at, analyticOrderNatAt_hadamardDenom_eq, divisor_hadamardDenom_eq, divisor_hadamardQuotient_eq_zero, exists_entire_nonzero_hadamardQuotient, bddAbove_norm_divisorCanonicalProduct_div_pow_annulus, logCounting_divisor_eq_circleAverage_sub_const_of_differentiable, log_one_add_exp_le_add_log_two, log_one_add_le_add_log_two_of_le_exp, le_exp_of_log_one_add_le, neg_posLog_inv_le_log, le_exp_self, log_norm_le_log_one_add_norm, log_nonneg_mul_inv_norm_of_norm_le, log_two_le_log_two_mul_mul_inv_norm_of_norm_le, norm_le_exp_mul_rpow_of_exponent_le, norm_le_exp_mul_rpow_of_log_growth, log_growth_of_norm_le_exp_mul_rpow, exists_norm_le_exp_mul_pow_of_rpow_bound, sq_le_exp_const_mul_rpow, one_add_le_three_mul_one_add_of_le_two_mul_max, exp_mul_rpow_le_exp_mul_rpow_of_le_mul, exists_between_self_and_floor_add_one_same_floor, log_norm_le_of_log_one_add_growth_on_sphere, logCounting_divisor_le_of_log_growth, log_two_mul_massClosedBall, massClosedBall, Differentiable.divisor_nonneg, jensen_formula_logCounting_eq_circleAverage_sub_log_trailingCoeff, summable_norm_inv_rpow_divisorZeroIndex, summable_norm_inv_pow_divisorZeroIndex, norm_le_of_mem_ball_of_forall_sphere_norm_le, cartan_sum_majorant_le, borelCaratheodory_zero_closedBall, zero_free_polynomial_growth_is_exp_poly, natDegree_le_floor_of_growth_exp_eval, natDegree_le_floor_of_exp_eval_norm_bound, norm_inv_hadamardDenominator_le_exp_on_cartan_circle, hadamardQuotient_norm_le_exp_on_cartan_circle, hadamardQuotient_norm_le_exp_rpow_of_growth, hadamard_factorization_of_growth, centeredHadamardDenom_eq_hadamardDenom_translate, differentiable, exists_bound, of_norm_le_exp, exists_log_growth, comp_add_const, comp_sub_const, summable_norm_inv_pow_divisorZeroIndex, hadamard_factorization_of_order, hadamard_factorization_of_order_reindex, hadamard_factorization_of_order_sequence, hadamard_factorization_of_order_centered, hadamard_factorization_of_order_centered_reindex, hadamard_factorization_of_order_centered_sequence, logDeriv_exp_eval, degree_derivative_le_zero_of_degree_le_one, eval_derivative_eq_eval_derivative_zero_of_degree_le_one, zeta_functional_equation, riemannXi_zero, riemannXi_nontrivial, differentiable_riemannXi, riemannXi_eq_mul_completedRiemannZeta, riemannXi_one_sub, div_sub_one_eq_one_add_one_div, exists_pos_radius_forall_mem_ball_re_ge, le_one_of_mem_Icc, norm_le_Gamma_re, norm_le_one, norm_sq_le_Gamma_re_sq, norm_sq_le_norm_sq_Gamma_re, norm_le_strip, norm_bound_re_ge_one, stirling_bound_re_ge_zero, half_bound_re_ge_zero, bound_re_ge_zero, finite_order, log_mul_rpow_neg_le_two_div_mul_rpow_neg, one_le_one_add_norm_rpow, riemannZeta_eq_mul_tprod_inv_one_add, riemannZeta_div_riemannZeta_eq_tprod_inv_one_add, norm_riemannZeta_eulerProduct, norm_riemannZeta_div_riemannZeta, tprod_inv_one_add_real_le_riemannZeta_norm_on_verticalLine, one_div_natCast_cpow_eq_ite_cpow_neg, isPathConnected_halfSpace_re_gt_diff_singleton, integral_interval_rpow_neg_one_sub, integral_interval_rpow_neg_le, intervalIntegral.tendsto_integral_Ioi_of_ae_norm_le, integral_Ioi_rpow_neg_re_sub_one, fract_abs_le_one, continuousOn_ofReal_cpow, deriv_ofReal_cpow_neg, continuousOn_deriv_ofReal_cpow_neg, ofReal_cpow_mul_cpow_neg_sub_one, natCast_mul_cpow_neg_eq_cpow_one_sub, HasDerivAt.const_mul_ofReal_cpow_neg_sub_one, integral_congr_Ioc_of_le, norm_zetaAbelFractKernel_le, tendsto_integral_Ioi, integrableOn_Ioi, hasDerivAt_in_param, kernel_deriv_norm_bound_on_ball, integral_analytic, Finset.sum_Icc_one_eq_sum_range, Finset.sum_Icc_zero_eq_sum_Icc_one, Finset.sum_Icc_zero_eq_sum_range_succ, sum_Icc_zero_floor_eq_sum_range, abel_formula, tendsto_riemannZeta, zetaAbelContinuationReLower_pos, one_lt_zetaAbelContinuationReLower, one_sub_zetaAbelContinuationReLower, zetaAbelContinuationReLower_lt_half, isOpen_zetaAbelContinuationDomain, isPreconnected_zetaAbelContinuationDomain, two_mem_zetaAbelContinuationDomain, zetaAbelContinuationDomain_re_pos, mem_zetaAbelContinuationDomain_of_re, norm_div_re_le_ten_mul_norm_of_mem, riemannZeta_abel_integral, norm_zetaAbelContinuationFormula_le, analyticOn_zetaAbelContinuationFormula, riemannZeta_eq_zetaAbelContinuationFormula, norm_riemannZeta_ratio_le_on_verticalLine, norm_riemannZeta_ratio_le_on_vertical_line, norm_riemannZeta_le, norm_riemannZeta_lt_linear_im_on_strip, norm_riemannZeta_shift_le, completedRiemannZeta, zetaTimesSMinusOne_entire_one, zetaTimesSMinusOne_entire_eq_mul_riemannZeta, completedRiemannZeta_ne_zero_of_one_lt_re, eq_zetaTimesSMinusOne_entire_of_eq_on_compl_singleton, zetaTimesSMinusOne_entire_differentiableOn_compl_singleton, zetaTimesSMinusOne_entire_continuousAt_one, zetaTimesSMinusOne_entire_differentiable, zeta_minus_pole_entire_growth, completedRiemannZeta_two, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, riemannXi_entireOfOrderAtMost_one, summable_riemannXi_divisorZeroIndex, analyticOrderNatAt_riemannXi_zero, analyticOrderNatAt_completedRiemannZeta, summable_riemannXi_logDerivTerms_divisorZeroIndex, logDeriv_riemannXi_divisorCanonicalProduct_one_eq_tsum, logDeriv_riemannXi_eq_polynomial_derivative_add_tsum, riemannXi_hadamard_polynomial_derivative_eval_eq, riemannXi_hadamard_polynomial_derivative_eval_zero_eq, riemannXi_hadamard_factorization, riemannXi_hadamard_factorization_no_monomial, existsUnique_riemannXi_hadamard_polynomial_derivative_eval_zero, exists_riemannXi_logDeriv_eq_polynomial_derivative_add_tsum, riemannXi_hadamard_factorization_reindex, riemannXi_hadamard_factorization_reindex_no_monomial, riemannXi_hadamard_factorization_sequence, riemannXi_hadamard_factorization_sequence_no_monomial, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, completedRiemannZeta, riemannXi_one, riemannXi_eq_zero_re, countable_riemannXi_zeros, logDeriv_riemannXi_one, logDeriv_riemannXi_zero, summable_riemannXi_zeros_rpow, hasSum_logDeriv_riemannXi, harmonic_256_le, logDeriv_riemannZeta_eq_logDeriv_riemannXi, two_add_eulerMascheroni_sub_log_four_pi_lt, riemannXi_zero_re_mem, deriv_div_riemannXi_one, deriv_div_riemannXi_zero, hasSum_hadamard_riemannXi, logDeriv_riemannZeta_eq, two_mul_xiConst_lt, riemannXi_zero_re_of_RH, riemannXi_ne_zero_of_RH, riemannXi_zero_ne_zero, norm_sq_of_re_eq_half, norm_sq_shift_sub, one_sub_inv_add_inv_of_re_eq_half, hasSum_zero_inv_norm_sq, summable_zero_inv_norm_sq, tsum_zero_inv_norm_sq_le, re_inv_shift_sub_add_inv, hasSum_poisson, zeroSumW_term_nonneg, summable_zeroSumW, zeroSumW_nonneg, hasSum_trivZero, neg_logDeriv_zeta_eq, integrable_tsum_of_summable_integral_norm, explicit_formula_mu, sub_psi_le_of_RH, psi_sub_le_of_RH, re_logDeriv_riemannXi_le, sum_poisson_le, gAux_one, hasDerivAt_gAux, hasDerivAt_psiAux, sum_deriv_le, sum_zeroSumW_le, zeroSumW_le_of_RH', zeroSumW_le_of_RH, schoenfeld_large_of_contracts, schoenfeld_large_of_RH, forceNat_eq, forceB_eq, incStep_eq, incRun_zero, incRun_succ, prodRun_zero, prodRun_succ, lcmBatch_eq, lcmRunB_zero, lcmRunB_succ, lcmRun_eq, lcmUpto_zero, lcmUpto_succ, mul_incStep, prodRun_dvd, mul_incRun, lcmBatch_lcmUpto, lcmRunB_lcmUpto, lcmRun_lcmUpto, checkIv_iff, bound_of_checkIv, bound_of_walk, walk_data, schoenfeld_small, schoenfeldRH_of_halfPlane, Conjectures.Goldbach.RhSchoenfeldPsi
+
+==== 当前 394 条可领取任务的发布时长
+   <  1h: 6
+   <  2h: 36
+   <  3h: 77
+   <  6h: 173
+   < 12h: 274
+   < 24h: 350
+   < 48h: 381
+   中位: 6.8h
+
+==== 最近 3 小时内新发布的任务（按新旧）
+     0.6h 在途=0 深=3 exceptions | L-goldbach-cut-d251c217e9e11d2465a7bac4 的拆题前提 1/2
+     0.7h 在途=0 深=3 exceptions | L-goldbach-cut-d251c217e9e11d2465a7bac4 的拆题前提 2/2
+     0.8h 在途=0 深=2 frontier-grh-and-zero-chains | 在相同范围内，对从真因子诱导的非主特征保留剩余类相位，估计相应的加权总和。
+     0.9h 在途=0 深=2 frontier-grh-and-zero-chains | 在三分之五分布水平，对本原非主特征的扭和保留剩余类相位后，估计各模数上最大绝对值的加权总和。
+     0.9h 在途=0 深=2 minor-truncation | 对平方振幅门槛至少为 n 的 7/4 次幂的层，只在分母上限为 n 的 2/7 次幂的窄有理弧内估计同一预算。
+     0.9h 在途=1 深=2 minor-truncation | 控制平方振幅门槛低于 n 的 7/4 次幂的剩余深次弧层。
+     1.1h 在途=0 深=1 frontier-grh-and-zero-chains | 在三分之五水平以内，只对无平方因子的模数估计最坏互素余类误差总和。
+     1.1h 在途=0 深=1 frontier-grh-and-zero-chains | 在同一水平内，只对含有素数平方因子的模数估计最坏互素余类误差总和。
+     1.2h 在途=1 深=1 explicit-sieve-analytic-inputs | L-goldbach-rh-schoenfeld-pi-assembly 的拆题前提 2/2
+     1.2h 在途=3 深=1 explicit-sieve-analytic-inputs | L-goldbach-rh-schoenfeld-pi-assembly 的拆题前提 1/2
+     1.4h 在途=1 深=1 exceptions | 低指数带在每个充分大的二进窗口中命中超过一半的奇数，且比例有固定正余量。
+     1.4h 在途=0 深=4 exceptions | 对所有仿射曲线光滑的整数水平值，一致估计方框内的正整数解数。
+     1.4h 在途=0 深=1 exceptions | 高指数带在每个充分大的二进窗口中命中超过一半的奇数，且比例有固定正余量。
+     1.4h 在途=1 深=1 rh-grh-windows | 黎曼猜想下，对任意正实数 C 与所有 N ≥ 2，中心三角形双重和的绝对值 ≤ C·N·log²N。
+     1.4h 在途=1 深=3 odd-character-interference | 对充分大的二次幂 n，在奇数中央窗口中排除三的倍数后，双素数对数权重之和至少为 n/12。
+     1.4h 在途=0 深=1 minor-truncation | 截断包络后的二次幂移频平均在次弧上守住 -n/1152：对所有充分大的偶数 n，
+     1.4h 在途=0 深=1 exceptions | 对每对系数，以任意对数幂统一控制不存在合适互补素数商的目标数。
+     1.4h 在途=0 深=1 rh-grh-windows | 在黎曼猜想下，只对二的幂次截断证明中心化三角和的目标界。
+     1.4h 在途=1 深=2 farey-inverse-sieve | 对充分大的偶数，中央窗口中两侧均在原候选集且两侧均非平方数的指标，个数至多为筛体积的百分之四十五。
+     1.4h 在途=1 深=1 rh-grh-windows | 在黎曼猜想下，控制任意截断与其左侧最近二幂之间新增的有符号条带和。
+     1.4h 在途=0 深=1 minor-truncation | 共振带上的平方质量上界 n/576：对所有充分大的偶数 n，‖S n (high n) t‖^2 在
+     1.6h 在途=0 深=2 explicit-sieve-analytic-inputs | 在 10^12 < x ≤ 10^15 上证明 Mertens 倒数素数和的显式单侧上界。
+     1.6h 在途=0 深=2 explicit-sieve-analytic-inputs | 在 10^12 < x ≤ 10^15 上证明 Mertens 倒数素数和的显式单侧下界。
+     1.6h 在途=0 深=2 exceptions | L-goldbach-cut-3a9e1cb97827f31eb74b5085 的拆题前提 1/2
+     1.6h 在途=0 深=2 exceptions | L-goldbach-cut-3a9e1cb97827f31eb74b5085 的拆题前提 2/2
+     1.7h 在途=0 深=1 dyadic-reflection | 在精确中点半径和模六偏移类内，除幂节省例外外，同时通过试除和余因子检测的偏移数达到对数下界。
+     1.8h 在途=1 深=3 exceptions | 估计完整区间上三个坐标两两不同的三元多项式等值集。
+     1.8h 在途=0 深=3 exceptions | 在完整区间上一致估计二元曲线 2P(u)+P(v)=t 的整数点数。
+     1.8h 在途=1 深=2 explicit-sieve-analytic-inputs | 低段 [10^10, 10^14] 上的 ψ(x) 误差界 0.94√x；这一段只需中等高度的已验证零点表
+     1.8h 在途=0 深=2 exceptional-set-four-sevenths | 同一结论，附加已由 2 ≤ x3 蕴含的冗余条件。
+     1.8h 在途=0 深=1 frontier-grh-and-zero-chains | 在三分之五水平以内，对各模数互素剩余类偏离其自身均值的最坏误差求和。
+     1.8h 在途=0 深=1 frontier-type2-dyadic-matrix | L-goldbach-frontier-type2-b2-b3 的拆题前提 1/2
+     1.8h 在途=0 深=2 explicit-sieve-analytic-inputs | 高段 [10^14, 10^19] 上的同一误差界；这一段需要 Platt–Trudgian 级高高度零点验证，
+     1.8h 在途=0 深=1 frontier-type2-dyadic-matrix | L-goldbach-frontier-type2-b2-b3 的拆题前提 2/2
+     1.9h 在途=0 深=1 representations | 对每个目标同时控制由候选加数生成的有限个端点相位，并给出共同例外集的平方根界。
+     1.9h 在途=0 深=2 odd-character-interference | 在同一个窗口，模三非零的指标上，中心化乘积 (w(p)−2)(w(n−p)−2) 之和最终至少为 −n/2。
+     2.1h 在途=0 深=2 minor-truncation | 冻结的 Linnik 五幂表示计数结论，加上已被前提 x1 ≤ x2 蕴含的冗余条件。
+     2.1h 在途=1 深=2 exceptions | L-goldbach-cut-991fba3dc9691a61bf8f6a62 的拆题前提 1/2
+     2.1h 在途=0 深=2 minor-truncation | 同一计数结论，加上自然数非负的冗余条件。
+     2.2h 在途=0 深=1 wide-arc-signed-remainder | 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+     2.2h 在途=1 深=1 wide-arc-signed-remainder | 初段受限版本（变量≤ 10^12，无阈值）。
+     2.2h 在途=0 深=1 frontier-type2-dyadic-matrix | 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+     2.2h 在途=0 深=2 exceptions | L-goldbach-cut-fffb7eb7e6eec207cada90da 的拆题前提 2/2
+     2.2h 在途=0 深=6 exceptions | 对四次及以上整系数多项式，在排除两项普通和、平方和、多项式等和及四次情形的两项间距与乘积匹配后，控制去重坐标至少 6 的剩余四元组碰撞数。
+     2.5h 在途=0 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-tail-js32 的拆题前提 1/2
+     2.5h 在途=0 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-tail-js32 的拆题前提 2/2
+     2.5h 在途=1 深=6 exceptions | L-goldbach-cut-02aab4ac77906f1936d14042 的拆题前提 2/2
+     2.5h 在途=0 深=1 exceptions | 在 3 mod 4 的奇目标类上，同样的支撑盈余。
+     2.5h 在途=0 深=1 exceptions | 在 1 mod 4 的奇目标类上，一个素数加两个或三个二幂的两类表示支撑数之和超过该类基数的固定正比例。
+     2.5h 在途=0 深=2 minor-truncation | 同一表示但取相反次序 q ≤ p；与冻结命题真值相同。
+     2.5h 在途=0 深=1 explicit-sieve-analytic-inputs | L-goldbach-rh-schoenfeld-pi-assembly 的拆题前提 1/2
+     2.5h 在途=0 深=4 vaughan-bilinear | L-goldbach-cut-6ec80692b1ed09dd47ea56b6 的拆题前提 1/2
+     2.5h 在途=0 深=1 representations | L-goldbach-fixed-ap-bmor-psi 的拆题前提 2/3
+     2.5h 在途=0 深=1 representations | L-goldbach-fixed-ap-bmor-psi 的拆题前提 3/3
+     2.5h 在途=0 深=3 representations | 只在每个参考尺度的一条固定窗长上，统一控制例外数；右端点可在同一半倍区间内移动。
+     2.5h 在途=0 深=1 representations | L-goldbach-fixed-ap-bmor-psi 的拆题前提 1/3
+     2.6h 在途=0 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-mid-range-bjv16 的拆题前提 3/4
+     2.6h 在途=0 深=1 minor-truncation | 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+     2.6h 在途=0 深=1 farey-inverse-sieve | 下晚段（筛法输入）：对充分大的偶数 n，p ∈ (n^(1/3), n^(5/12)] 上正部差异之和至多为 (9/40)·V n √n。
+     2.6h 在途=0 深=2 minor-truncation | 冻结的六幂小和表示结论，附加次序 p ≤ q；与冻结命题真值相同。
+     2.6h 在途=1 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-mid-range-bjv16 的拆题前提 1/4
+     2.6h 在途=0 深=1 farey-inverse-sieve | 上晚段（筛法输入）：对充分大的偶数 n，p ∈ (n^(5/12), √n] 上正部差异之和至多为 (9/40)·V n √n。
+     2.6h 在途=0 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-mid-range-bjv16 的拆题前提 4/4
+     2.6h 在途=1 深=2 exceptions | L-goldbach-cut-d114212d6c52bf3acc0a2d0c 的拆题前提 2/2
+     2.6h 在途=1 深=1 explicit-sieve-analytic-inputs | L-goldbach-mertens-mid-range-bjv16 的拆题前提 2/4
+     2.6h 在途=0 深=1 minor-truncation | 初段受限版本（变量≤ 10^12，无阈值）。
+     2.7h 在途=0 深=5 exceptions | L-goldbach-cut-a7333324bc5804e5d42aeece 的拆题前提 2/2
+     2.7h 在途=0 深=1 exceptions | 对允许剩余类中的加权符号差，证明其平移倒数和的幂节省估计。
+     2.7h 在途=0 深=2 minor-truncation | 有序版本：存在阈值，使每个充分大的偶数都是两个素数（p ≤ q）与六个二的正整数次幂之和。
+     2.7h 在途=0 深=1 minor-truncation | 尾段受限版本（变量 > 10^12，保留冻结阈值）。
+     2.8h 在途=0 深=1 frontier-moment-antispike | L-goldbach-frontier-antispike-shift-transfer 的拆题前提 1/2
+     2.8h 在途=1 深=1 exceptions | 对多项式值之和与坐标和均相等、坐标平方和不同的有序三元组配对，证明同一量级的上界。
+     2.8h 在途=0 深=1 exceptions | 对有序三元组的多项式值之和相等、坐标和不同的配对，证明一致的计数上界 C M^ε |A|³。
+     2.9h 在途=0 深=1 farey-inverse-sieve | 四次方根层下界（筛法输入）：对充分大的每个偶数 n，z₀ = ⌊n^(1/4)⌋ 处的幸存数至少为 V n z₀ − V n √n / 16
+     2.9h 在途=1 深=3 wide-arc-signed-remainder | 父目标中落在 inner 之外的部分 B n = T n \ inner n 的积分实部，
+     2.9h 在途=0 深=1 farey-inverse-sieve | Buchstab 步（筛法输入）：对充分大的每个偶数 n，从 z₀ 到 z₁ = ⌊n^(1/3)⌋ 损失的幸存数至多为模型损失 V n z
+     3.0h 在途=0 深=1 minor-truncation | 尾段受限版本（变量 > 10^12，保留冻结阈值）。
