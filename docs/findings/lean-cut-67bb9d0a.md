@@ -72,9 +72,19 @@ x ≤ 10⁶ 时就是 T₂。以下设 x ∈ [10⁶, 10¹⁰]。
    再用 `theta_le_log4_mul_x` 得到 ψ − θ ≤ log 4·(√x + 3·x^{1/3} + 29·x^{1/6}) ≤ 1.59·log 4·√x。
    这条路在数学上同样可行（0.94 + 2.205 = 3.145），文件除结尾外都已编译通过；
    因为 `prover-b` 的证明先完成，主 agent 转去复核它，这一版没有收尾。
-5. **编译时间。** 最终文件在本机一次编译约 8 分钟（多个 `nlinarith` 在较大的上下文里），
-   低于研究台第二阶段 20 分钟的限制；若要缩短，可把 `nlinarith` 换成显式的 `mul_le_mul`。
+5. **编译时间因方式而异。** 用 `lake env lean` 单独编译文件约 8 分钟；在项目里用 `lake build` 编译同一文件
+   只要 33–48 秒（项目的 `lakefile.toml` 设了自己的 Lean 选项）。研究台走的是后者。
+   单独编译慢的原因没有查清。
 6. **并行尝试有效。** 两条互不通气的尝试里，`prover-b` 先成功；主 agent 随后独立重编译并核对了它的文件。
+
+## 重跑核验
+
+```bash
+cd /d/math/Goldbach && bash scripts/setup/verify_cut.sh \n  lean/proofs/cut-67bb9d0a/Cut67bb9d0a.lean lean/proofs/cut-67bb9d0a/parent_statement.txt reduce
+```
+
+脚本依次做静态守卫、以临时模块名构建、运行核验器、删除临时文件，约 3 分钟，不领取也不提交。
+2026-11-29 07:23 用它对 `lean/proofs/` 里的文件重跑过一次，结果 ACCEPTED。
 
 ## 并行尝试的结果
 
