@@ -1,0 +1,7 @@
+CHILDREN 2
+CHILD 1 ∀ (x1 : ℝ), (10 : ℝ) ^ (6 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+CHILD 2 ∀ (x1 : ℝ), (30000 : ℝ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (6 : ℕ) → |Chebyshev.theta x1 - x1| ≤ 3.9252 * √x1
+MODULES Conjectures.Cuts.CutGleamTheta67bb9d0a
+DEFS ResearchSupport.Defs
+ACCEPTED (reduce): Conjectures.Cuts.CutGleamTheta67bb9d0a; axioms [Quot.sound, propext, Classical.choice]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.CutGleamTheta67bb9d0a]
+rc=0

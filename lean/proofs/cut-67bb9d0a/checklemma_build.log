@@ -1,0 +1,11 @@
+✔ [18250/18253] Built ResearchSupport.Defs (1.9s)
+⚠ [18252/18253] Built Conjectures.Cuts.CutGleamTheta67bb9d0a (35s)
+warning: Conjectures\Cuts\CutGleamTheta67bb9d0a.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18253] Ran Conjectures.Cuts.CutGleamTheta67bb9d0a:irArts
+warning: Conjectures\Cuts\CutGleamTheta67bb9d0a.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).
+
+real	3m19.842s
+user	0m0.031s
+sys	0m0.062s
+rc=0
