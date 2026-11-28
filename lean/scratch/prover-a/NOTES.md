@@ -10,7 +10,8 @@
 | 03:4x | 改用 `(n : ℝ)⁻¹` 写法后重编译 | 只剩 `calc` 第一步的 `isDefEq` 超时（根式之积与 `√x` 的定义等价检查）；其余全部通过 |
 | 03:48 | 把两处 `calc` 改成 `have` + `rw` | 还有一些实打实的小错（隐式参数、`log_le_log` 的严格正性、两个引理名写错） |
 | 03:49 | 重写文件时把结尾写坏（自指的 `have` 和 `sorry`） | **未修复。** 此时 `prover-b` 已报告成功，主 agent 转去独立复核它 |
-| 06:58– | 配额重置后继续 | 复核 `prover-b` 的文件：编译通过、公理正确、守卫通过 |
+| 06:58– | 配额重置后继续 | 复核 `prover-b` 的文件：编译通过、公理正确、守卫通过；核验器 ACCEPTED |
+| 07:24 | 修好结尾后用 `scripts/setup/verify_cut.sh` 编译本版本 | **失败**，两处错误（见下）。不再继续 |
 
 ## 这个目录里的文件
 
@@ -20,9 +21,13 @@
 - `statement.txt`：父题冻结命题（与任务快照逐字节一致）。
 - `compile.log`：一次带超时的编译输出。
 
-## 如果要把这条路走完
+## 07:24 的状态
 
-文件里除结尾以外的部分都已编译通过。需要做的只有结尾：从 `hsub`（ψ − θ ≤ log 4·(159/100)·√x）
-和 `hmain`（|θ − x| ≤ 0.94√x + log 4·(159/100)·√x）出发，用
-`mul_le_mul_of_nonneg_left hlog4 (by positivity)` 和 `mul_le_mul_of_nonneg_right (by norm_num) hs.le`
-做显式的链式合并，避免 `calc` 和 `nlinarith`。
+结尾已重写（不再有 `sorry`）。在项目里用 `lake build` 编译，只剩两处错误：
+
+1. `hdecomp`（把 ψ − θ 写成 Σ θ(x^{1/n})）里，`rw [one_div] at h` 没有把 Mathlib 引理中的指数 `1 / ↑n` 改写成 `↑n⁻¹`，
+   随后的 `rw [hdecomp]` 报「Unknown identifier」；报错位置有误导性，没有继续追查。
+2. `mul_le_mul_of_nonneg_left hlog4 (by positivity)`：乘数是元变量，`positivity` 证成了 `0 ≤ x`。
+   应写成 `mul_le_mul_of_nonneg_left (c := (159 / 100 : ℝ) * √x) hlog4 (by positivity)`。
+
+**所以这个目录里的文件不是证明。** 采用的证明在 `lean/proofs/cut-67bb9d0a/`。

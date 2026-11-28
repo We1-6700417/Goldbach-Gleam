@@ -120,16 +120,10 @@ theorem Cut67bb9d0a
     -- 合并：θ 减 x 等于 ψ 减 x 再减去 ψ 减 θ，而 ψ 减 θ 非负
     have hθψ : 0 ≤ Chebyshev.psi x - Chebyshev.theta x :=
       sub_nonneg.mpr (Chebyshev.theta_le_psi x)
-    have hmain : |Chebyshev.theta x - x| ≤ 0.94 * √x + Real.log 4 * ((159 / 100 : ℝ) * √x) := by
-      have e1 : |Chebyshev.theta x - x| =
-          |Chebyshev.psi x - x - (Chebyshev.psi x - Chebyshev.theta x)| := by
-        congr 1
-        ring
-      have e2 : |Chebyshev.psi x - x - (Chebyshev.psi x - Chebyshev.theta x)| ≤
-          |Chebyshev.psi x - x| + (Chebyshev.psi x - Chebyshev.theta x) := by
-        have h := abs_sub (Chebyshev.psi x - x) x (Chebyshev.psi x - Chebyshev.theta x)
-        rwa [abs_of_nonneg hθψ]
-      exact e1.trans (hmain.trans (le_refl _)) |>.elim
-      -- 这一行会被下一行替换
-      exact e1.trans (hmain.trans (le_refl _)) |>.elim
-    sorry
+    have hL : Real.log 4 * ((159 / 100 : ℝ) * √x) ≤ (1.387 : ℝ) * ((159 / 100 : ℝ) * √x) :=
+      mul_le_mul_of_nonneg_left hlog4 (by positivity)
+    have hcoef : ((0.94 : ℝ) + 1.387 * (159 / 100 : ℝ)) * √x ≤ 3.9252 * √x :=
+      mul_le_mul_of_nonneg_right (by norm_num) hs.le
+    have h := abs_sub_le (Chebyshev.theta x) (Chebyshev.psi x) x
+    rw [abs_sub_comm, abs_of_nonneg hθψ] at h
+    nlinarith [h, h1 x hx6 hx1, hsub, hL, hcoef, hs]

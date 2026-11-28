@@ -70,8 +70,9 @@ x ≤ 10⁶ 时就是 T₂。以下设 x ∈ [10⁶, 10¹⁰]。
 4. **未完成的另一条路线**（`lean/scratch/prover-a/Cut67bb9d0a.lean`，以 `sorry` 结尾，仅作记录）：
    用 `Chebyshev.psi_eq_theta_add_sum_theta'` 把 ψ − θ 写成 Σ_{n=2}^{34} θ(x^{1/n})，
    再用 `theta_le_log4_mul_x` 得到 ψ − θ ≤ log 4·(√x + 3·x^{1/3} + 29·x^{1/6}) ≤ 1.59·log 4·√x。
-   这条路在数学上同样可行（0.94 + 2.205 = 3.145），文件除结尾外都已编译通过；
-   因为 `prover-b` 的证明先完成，主 agent 转去复核它，这一版没有收尾。
+   这条路在数学上同样可行（0.94 + 2.205 = 3.145）。07:24 修好结尾后在项目里编译，还剩两处错误
+   （`hdecomp` 里 `one_div` 的改写没有生效；`mul_le_mul_of_nonneg_left` 的乘数需要显式给出），
+   没有再继续。这个文件**不是证明**，卡点记在 `lean/scratch/prover-a/NOTES.md`。
 5. **编译时间因方式而异。** 用 `lake env lean` 单独编译文件约 8 分钟；在项目里用 `lake build` 编译同一文件
    只要 33–48 秒（项目的 `lakefile.toml` 设了自己的 Lean 选项）。研究台走的是后者。
    单独编译慢的原因没有查清。
@@ -91,7 +92,7 @@ cd /d/math/Goldbach && bash scripts/setup/verify_cut.sh \n  lean/proofs/cut-67bb
 | 尝试 | 结果 |
 |---|---|
 | `prover-b`（子 agent） | 成功，03:3x 编译通过，公理正确 |
-| `prover-a`（主 agent） | 未完成，见上面第 4 条 |
+| `prover-a`（主 agent） | 未完成（剩两处编译错误），见上面第 4 条 |
 
 ## 附：一个查出来是重复的拆题（不做）
 
