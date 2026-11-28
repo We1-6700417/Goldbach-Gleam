@@ -1,10 +1,13 @@
 # 状态：θ(x) 的显式误差界（30000 ≤ x ≤ 10¹⁰）
 
 > 研究台任务 `L-goldbach-cut-67bb9d0a3905be08e07a997a`
-> **状态：拆题证明已在本地编译通过并通过静态守卫；等待仓库所有者验证，尚未提交。**
+> **状态：拆题证明已通过本地核验（核验器 ACCEPTED）；但该任务已于夜里被研究台关闭，无法提交。尚未提交。**
 > 核验记录见 `docs/findings/lean-cut-67bb9d0a.md` 与 `lean/proofs/cut-67bb9d0a/verification.md`。
 
 ## 1. 命题
+
+> **任务状态（2026-11-29 07:30）：已关闭。** 父题 `L-goldbach-rh-schoenfeld-pi-assembly` 已被直接证明，
+> 它下面的拆题全部被取代，本任务停止领取。下文的阐述与证明作为独立结果保留。
 
 研究台上冻结的 Lean 命题（`lean/proofs/cut-67bb9d0a/parent_statement.txt`）：
 
@@ -90,7 +93,7 @@
 | 研究台静态守卫（`tools/goldbach.py` 的 `local_check_proof`） | 通过 |
 | 父题命题与研究台冻结文本逐字节比对 | 一致 |
 | 核验器 `checklemma … reduce` | 结果见 `lean/proofs/cut-67bb9d0a/verification.md` |
-| `claim` / `submit` | **未执行**，等待仓库所有者验证 |
+| `claim` / `submit` | **未执行**；任务已关闭，目前无法提交 |
 
 ## 6. 相关文件
 

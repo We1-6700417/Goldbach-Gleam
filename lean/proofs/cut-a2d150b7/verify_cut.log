@@ -1,0 +1,10 @@
+[07:34:17] 1/4 static guard
+GUARD OK  file=CutA2d150b7.lean  bytes=2568  module=Conjectures.Cuts.VerifyTmp073417
+[07:34:17] 2/4 stage as temporary module Conjectures.Cuts.VerifyTmp073417
+[07:34:18] 3/4 lake build (pinned Lean 4.36.0 + Mathlib)
+[07:34:59] 4/4 checklemma reduce
+CHILDREN 2
+CHILD 1 have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / ↑↑x1) + (1 : ℝ) / ↑↑x1); ∀ (x2 : ℝ), Real.exp (10 : ℝ) < x2 → x2 ≤ (10 : ℝ) ^ (8 : ℕ) → Real.log (Real.log x2) + x1 - 2964e-9 / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x5, (1 : ℝ) / ↑x5
+CHILD 2 have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / ↑↑x1) + (1 : ℝ) / ↑↑x1); ∀ (x2 : ℝ), (10 : ℝ) ^ (8 : ℕ) < x2 → x2 ≤ (10 : ℝ) ^ (12 : ℕ) → Real.log (Real.log x2) + x1 - 2964e-9 / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x5, (1 : ℝ) / ↑x5
+ACCEPTED (reduce): Conjectures.Cuts.VerifyTmp073417; axioms [propext, Classical.choice, Quot.sound]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.VerifyTmp073417]
+[07:36:14] verdict: ACCEPTED (reduce): Conjectures.Cuts.VerifyTmp073417; axioms [propext, Classical.choice, Quot.sound]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.VerifyTmp073417]

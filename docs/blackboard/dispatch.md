@@ -40,6 +40,10 @@
 **主攻路线的决定**：改做 `L-goldbach-cut-67bb9d0a3905be08e07a997a`（θ 的显式误差界）的拆题，
 因为 Mertens 中段命题的小常数来自直接计算（BJV 引理 16），无法用简单前提拆出。
 
+**07:30 的更正**：`cut-67bb9d0a` 在选题前（约 02:14）就已被研究台关闭，因为父题被直接证明。
+选题时用的是旧快照，没有重查状态。随后对仍然开放的 `cut-a2d150b7`（Mertens 下界的分段衔接）做了
+一个衔接型拆题，核验器 ACCEPTED，见 `lean/proofs/cut-a2d150b7/`。
+
 **并行尝试的效果**：主 agent 与 `prover-b` 互不参考地写同一个证明；`prover-b` 先成功，
 主 agent 的版本未完成（`lean/scratch/prover-a/NOTES.md`）。主 agent 随后独立重编译并核对了 `prover-b` 的文件。
 
