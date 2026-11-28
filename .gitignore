@@ -1,0 +1,19 @@
+# local toolchains, clones and build trees (re-creatable from scripts/setup/)
+tools/
+lean/gp/
+lean/scratch/_build/
+
+# raw downloads and bulky snapshots (re-creatable from scripts/fetch/)
+papers/*/*.pdf
+papers/*/*.tar.gz
+catalog/snapshots/task_details/
+catalog/snapshots/records/
+
+# logs
+logs/*
+!logs/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
