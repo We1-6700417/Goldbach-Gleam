@@ -19,6 +19,11 @@
 | `logs/` | 安装、下载、核验的日志 |
 | `tools/` | 本地工具链（elan、Lean 工具链；不入版本库） |
 
+## 交接
+
+换 harness 或换人接手时，先读 [`docs/findings/HANDOFF-2026-11-29.md`](docs/findings/HANDOFF-2026-11-29.md)：
+目标与硬约束、环境、研究台机制与陷阱、已完成的工作、候选命题、算力实测、未核实事项都在那一份里。
+
 ## 环境
 
 - **Lean**：便携安装在 `tools/elan`，版本 4.36.0（协作仓库锁定的版本）。Git Bash 里已通过 `~/.bashrc`
