@@ -1,0 +1,17 @@
+GUARD OK  file=Cut3034fd8e.lean  bytes=1111  module=Conjectures.Cuts.VerifyTmp3034fd8e
+⚠ [18252/18253] Built Conjectures.Cuts.VerifyTmp3034fd8e (443s)
+warning: Conjectures\Cuts\VerifyTmp3034fd8e.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18253] Ran Conjectures.Cuts.VerifyTmp3034fd8e:irArts
+warning: Conjectures\Cuts\VerifyTmp3034fd8e.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).
+CHILDREN 3
+CHILD 1 ∀ (x1 : ℝ), (10 : ℝ) ^ (15 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (17 : ℕ) → Chebyshev.psi x1 - x1 ≤ 0.94 * √x1
+CHILD 2 ∀ (x1 : ℝ), (10 : ℝ) ^ (17 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (19 : ℕ) → Chebyshev.psi x1 - x1 ≤ 0.94 * √x1
+CHILD 3 ∀ (x1 : ℝ), (10 : ℝ) ^ (14 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (19 : ℕ) → x1 - Chebyshev.psi x1 ≤ 0.94 * √x1
+MODULES Conjectures.Cuts.VerifyTmp3034fd8e
+DEFS ResearchSupport.Defs
+ACCEPTED (reduce): Conjectures.Cuts.VerifyTmp3034fd8e; axioms [Quot.sound, propext, Classical.choice]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.VerifyTmp3034fd8e]
+CHILD 1 UTF-8 MATCH L-goldbach-cut-e0184e7f409fd5939210ad12
+CHILD 2 UTF-8 MATCH L-goldbach-cut-fb1d3b3602e949b7d39cc64c
+CHILD 3 UTF-8 MATCH L-goldbach-cut-f6cbb0302d163f2812cd76cc
+PARENT UTF-8 MATCH L-goldbach-cut-3034fd8e483ce423767f8842
