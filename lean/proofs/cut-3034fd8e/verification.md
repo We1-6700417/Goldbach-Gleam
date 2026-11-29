@@ -29,3 +29,5 @@ bash scripts/setup/verify_cut.sh lean/proofs/cut-3034fd8e/Cut3034fd8e.lean lean/
 ## 研究台裁决
 
 2026-11-29，正式模块 `Conjectures.Cuts.Cutae837e0af3d96b8a4f9d6617` 通过 KProof 快速通道提交，并得到权威 Lean 核验的 `ACCEPTED` 裁决。公开拆题 `1795923253589849` 已启用，三条子题均复用了上表的原任务 ID。双侧原命题仍由三条单侧子题负责闭合。 [研究台任务](https://www.goldbach.tech/api/task?lemma=L-goldbach-cut-3034fd8e483ce423767f8842)
+
+截至北京时间 11:51，研究台显示证明源码正在发布。协作仓库 `main` 尚未出现正式模块。11:49–11:50 已发布的八笔核验提交，从研究台登记到 GitHub 提交的时间差约为 185–187 分钟。 [样本首笔](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/43effe8e) · [样本末笔](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/133df241)
