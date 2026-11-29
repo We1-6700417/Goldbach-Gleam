@@ -1,0 +1,14 @@
+GUARD OK  file=Cut2a0aae6a1a8e72500bd88562.lean  bytes=1353  module=Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562
+⚠ [18252/18253] Built Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562 (24s)
+warning: Conjectures\Cuts\Cut2a0aae6a1a8e72500bd88562.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18253] Ran Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562:irArts
+warning: Conjectures\Cuts\Cut2a0aae6a1a8e72500bd88562.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).
+CHILDREN 2
+CHILD 1 ∀ (x1 : ℝ), (10 : ℝ) ^ (6 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (10 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+CHILD 2 ∀ (x1 : ℝ), (10 : ℝ) ^ (10 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (12 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1
+MODULES Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562
+DEFS ResearchSupport.Defs
+ACCEPTED (reduce): Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562; axioms [propext, Classical.choice, Quot.sound]; kernel re-checked 1 constants of [ResearchSupport.Defs, Conjectures.Cuts.Cut2a0aae6a1a8e72500bd88562]
+CHILD 1 UTF-8 MATCH L-goldbach-cut-0591a6f08ab0a403450af054
+CHILD 2 UTF-8 MATCH L-goldbach-cut-006e54c2a983d9b0016ea6f6
