@@ -18,11 +18,14 @@
 
 直接形式化出版结果，需要把平滑比较、截断尾项和有限计算各自接到 Lean。只抄表 1 的数字，会把三条未证子题换成包含同样数值工作的前提。
 
+核对 PNT+ 的 Lean 源码后，`Buthe.theorem_2a` 和表 1 的逐行断言 `Buthe.eq_6_2` 都仍含 `sorry`。`theorem_2a_normalized` 在内部调用 `theorem_2a`，因此也继承这个缺口。表 1 的 Lean 数据可用于对照区间，表行的数值证书仍需补齐。 [PNT+，固定版本的 Buthe.lean](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/471f10c8164d59ed782680c5cd5d884e632e43c9/PrimeNumberTheoremAnd/IEANTN/Buthe.lean#L26-L137)
+
 ## 界不够紧的路线
 
 - **Schoenfeld 型界。** Johnston 由部分 RH 得到 $\sqrt{x}\log x(\log x-3)/(8\pi)$，其归一化系数在目标区间从约 43.34 增至 70.93。Lee 与 Nosal 在 RH 下的改进式将 $\log x-3$ 改为 $\log x-\log\log x$，目标两端的系数仍为约 42.60 和 69.58。该文献在 $x\le10^{19}$ 的证明也直接用到了 Büthe。 [Johnston 2022，命题 3.1](https://arxiv.org/pdf/2109.02249v2) · [Lee 与 Nosal 2026，定理 1.2](https://arxiv.org/pdf/2312.05628v4)
 - **线性相对误差。** 在右端点 $10^{19}$，目标要求 $|\psi(x)-x|/x\le2.973\cdot10^{-10}$。例如 Broadbent 等表 8 在 $[e^{40},e^{45}]$ 的线性系数是 $1.93378\cdot10^{-8}$，大约宽 65 倍。 [Broadbent 等 2021，表 8](https://arxiv.org/pdf/2002.11068v2)
 - **用已出版的 θ 界反推。** 写 $\psi(x)=\theta(x)+\sum_{k\ge2}\theta(x^{1/k})$。Büthe 定理 2 的 θ 上界 $\theta(t)<t$ 以及目标区间内 $\log_2x<64$ 给出素数幂修正的归一化上界 $1+x^{-1/6}+x^{-1/4}+60x^{-3/10}<1.00524$。该定理的 θ 下界用于平方根项给出归一化下界 $1-1.95x^{-1/4}>0.99965$。因此若分别能独立得到 $x-\theta(x)\ge0.066\sqrt{x}$ 与 $x-\theta(x)\le1.939\sqrt{x}$，就可以用这组修正得到所需两侧界。定理 2 直接给出的系数是 0.05 和 1.95，而且 §6.1 的 θ 证明本身依赖 ψ 的表 1。 [Büthe 2018，式 (1.6)–(1.7) 和 §6.1](https://arxiv.org/pdf/1511.02032v2)
+- **Chirre–Helfgott 的紧支撑显式公式。** 推论 9.3 在目标区间可取 $T=2\pi^2\sqrt{x}/\log x$，高度在约 $1.81\cdot10^7$ 至 $1.43\cdot10^9$ 之间。代入式 (9.4)，两个端点的 $\sqrt{x}$ 系数约为 39.94 和 65.05，仍远大于 0.94。第 10.3 节提出用三角窗拆分频段，再用快速傅里叶变换与插值认证零点和的相消。这是一条可继续研究的计算路线，该节未给出目标区间的数值证书。 [Chirre 与 Helfgott 2025，推论 9.3 与第 10.3 节](https://arxiv.org/html/2512.15709v1)
 
 ## 有限核验的整数端点
 
