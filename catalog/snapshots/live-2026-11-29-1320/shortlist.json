@@ -1,0 +1,178 @@
+[
+ {
+  "id": "L-goldbach-cut-25227af4b08d825909a14616",
+  "plain_statement": {
+   "zh": "L-goldbach-frontier-type2-b2-b2 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-frontier-type2-b2-b2"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 332,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ef1c9219e04f076f20f9d009",
+  "plain_statement": {
+   "en": "The real part of the deep-minor cross integral is o(n): |Re Jdeep| <= e*n/2.",
+   "zh": "该格子深次弧交叉积分的实部相对 n 可任意小。"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 353,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-98e77cf508c112c342549166",
+  "plain_statement": {
+   "en": "For cubic integer polynomials with large support, bound eight-distinct quadruple collisions having unequal total index sum and no matching pair sum or square sum.",
+   "zh": "对三次整系数多项式，当支撑充分大且左右四元组下标总和不等时，控制八项全互异且无匹配两项和或平方和的碰撞数。"
+  },
+  "track": "exceptions",
+  "points": 215,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f488507aea050735db78964c",
+  "plain_statement": {
+   "en": "The real part of the deep-minor integral term is o(n): |Re Jdeep| <= e*n/2 for all even n >= N.",
+   "zh": "该深次弧自配对积分的实部是 o(n)：对每个 e>0 存在 N，使所有偶数 n≥N 满足 |Re Jdeep| ≤ e·n/2。"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 286,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5f3e8e3b3184690666bae647",
+  "plain_statement": {
+   "en": "In the key range d at most sqrt x, the GRH bound for psi in arithmetic progressions holds.",
+   "zh": "在 d ≤ √x 的关键范围内，GRH 下算术级数 ψ 满足显式上界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 208,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-35d05a47eb26f61a1d223d68",
+  "plain_statement": {
+   "en": "Dyadic-band lower bound on the tail `10^6 ≤ k` (carries the asymptotic content).",
+   "zh": "尾部 `10^6 ≤ k` 上的二进带质量下界（承载全部渐近内容）。"
+  },
+  "track": "exceptions",
+  "points": 367,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0b24030c66e5ac8d8507eca1",
+  "plain_statement": {
+   "en": "Tail restriction (variable > 10^12, keeping the frozen threshold).",
+   "zh": "尾段受限版本（变量 > 10^12，保留冻结阈值）。"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 270,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-110f8ec1eedb468a4b32f7d1",
+  "plain_statement": {
+   "en": "For the same central truncation and dyadic target, the complementary coefficient has a lower bound of minus epsilon times the target for every positive epsilon.",
+   "zh": "保持同一中心窗截断和同一二幂靶点，在主弧补集上的系数实部具有任意小的单侧线性亏损。"
+  },
+  "track": "odd-character-interference",
+  "points": 344,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4379276139ff6eb74dfd05fc",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-623eb52cdf1bd37a88d7d4b7 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-623eb52cdf1bd37a88d7d4b7"
+  },
+  "track": "exceptions",
+  "points": 343,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-82797e53d80c4a459f42c31b",
+  "plain_statement": {
+   "en": "The cubic balanced exceptional bound on the core range 0 < eps <= 3/8.",
+   "zh": "核心区间 0 < eps <= 3/8 的三次平衡例外界（真正的困难部分）。"
+  },
+  "track": "exceptions",
+  "points": 194,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0433b1bd403dfca28b163a14",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-5c3ff4bc55792cbba5684975 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-5c3ff4bc55792cbba5684975"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 212,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-40c3028e42775952983f6668",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-5eb70d35d0d67d8ffb2800d9 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-5eb70d35d0d67d8ffb2800d9"
+  },
+  "track": "exceptions",
+  "points": 339,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e442aa2577387e6c921214a4",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-91bc15b62d7349cc9ea2a30e 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-91bc15b62d7349cc9ea2a30e"
+  },
+  "track": "exceptions",
+  "points": 217,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-edd33ccf1e1937e9ffcf01fb",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-02aab4ac77906f1936d14042 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-02aab4ac77906f1936d14042"
+  },
+  "track": "exceptions",
+  "points": 273,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0ad5a18435e0ebaf3f939c32",
+  "plain_statement": {
+   "en": "The cubic balanced exceptional bound for the parameter range eps at most one.",
+   "zh": "参数范围 eps 不超过一时的三次平衡例外界（中心窗口的短素数和）。"
+  },
+  "track": "exceptions",
+  "points": 209,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d444bba869fbec5fe5a581a6",
+  "plain_statement": {
+   "en": "For polynomials of degree at least 4, bound irreducible residual collisions with support at least 6 and no 2-to-2 local polynomial sum match.",
+   "zh": "对四次及以上多项式，控制不存在任何两项多项式等和局部匹配的去重坐标至少 6 的不可约残差四元组等和碰撞数。"
+  },
+  "track": "exceptions",
+  "points": 333,
+  "active_claims": 0,
+  "pending_verifications": 0
+ }
+]

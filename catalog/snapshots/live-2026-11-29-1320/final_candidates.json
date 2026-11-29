@@ -1,0 +1,350 @@
+[
+  {
+    "id": "L-goldbach-cut-200a38c59daebc5a6b312766",
+    "proved": false,
+    "points": 123,
+    "resolved": false,
+    "latest": null,
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "zh": "L-goldbach-cut-db37fed14c3ae7a60e30791f 的拆题前提 1/2",
+      "en": "Premise 1/2 of a cut of L-goldbach-cut-db37fed14c3ae7a60e30791f"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), Real.exp (100 : ℝ) < x1 → |Chebyshev.theta x1 - x1| ≤ (1 / 1000000 : ℝ) * x1 / Real.log x1",
+    "file": "lean/Conjectures/Cuts/Task200a38c59daebc5a6b312766.lean",
+    "imports": [],
+    "cuts": [],
+    "cut_origin": {
+      "run": 1795909182950400,
+      "pr": 0,
+      "head": "9812fb5e9788b85e9cdc1e7e663f7effa2b0bb3a",
+      "position": 1,
+      "contributor_wording": false
+    },
+    "takes_cuts": true,
+    "cut_reason": null,
+    "depth": 2,
+    "reductions_live": 0,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  },
+  {
+    "id": "L-goldbach-cut-00ccd6451ef324c852b7da76",
+    "proved": false,
+    "points": 227,
+    "resolved": false,
+    "latest": {
+      "run_id": 1795930924004546,
+      "head_sha": "cb6498b4686c5c9ac82231a048956c6b1ca9080e"
+    },
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "en": "Prove the upper one-sided psi error bound on the transition range.",
+      "zh": "在 x ≥ 10^19 且 log x ≤ 3000 上证明 ψ 误差的单侧上界。"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), (10 : ℝ) ^ (19 : ℕ) ≤ x1 → Real.log x1 ≤ (3000 : ℝ) → Chebyshev.psi x1 - x1 ≤ 875e-9 * x1 / Real.log x1",
+    "file": "lean/Conjectures/Cuts/Task00ccd6451ef324c852b7da76.lean",
+    "imports": [],
+    "cuts": [
+      {
+        "run_id": 1795925943699720,
+        "status": "live",
+        "reason": null,
+        "handle": "yff12581",
+        "pr": 0,
+        "head": "2b9c63a753909e925931e183b02c12b3cf5bdeda",
+        "children": [
+          "L-goldbach-cut-8495951d3809b9582da6b3aa",
+          "L-goldbach-cut-ba2e9555edc3d1d751a6a3d5"
+        ],
+        "points": 1
+      },
+      {
+        "run_id": 1795930895402620,
+        "status": "live",
+        "reason": null,
+        "handle": "cwlinab",
+        "pr": 0,
+        "head": "066f27c882621cadd888fcc68f072bf7261bce56",
+        "children": [
+          "L-goldbach-cut-16ac050275df8004121cdd73",
+          "L-goldbach-cut-74614476cc6b2a6b3d3acad9"
+        ],
+        "points": 1
+      },
+      {
+        "run_id": 1795930924004546,
+        "status": "live",
+        "reason": null,
+        "handle": "ranxu10",
+        "pr": 0,
+        "head": "cb6498b4686c5c9ac82231a048956c6b1ca9080e",
+        "children": [
+          "L-goldbach-cut-38ee8dfebe36ac6e2613b8ab",
+          "L-goldbach-cut-284100d9f8e404f0f310b33e"
+        ],
+        "points": 1
+      }
+    ],
+    "cut_origin": {
+      "run": 1795890567335082,
+      "pr": 0,
+      "head": "2c449d7adc5748df3e60c605b90ecf38714f5e45",
+      "position": 1,
+      "contributor_wording": true
+    },
+    "takes_cuts": false,
+    "cut_reason": "cut_limit",
+    "depth": 2,
+    "reductions_live": 3,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  },
+  {
+    "id": "L-goldbach-cut-ccdbfd8e1325898b0053f640",
+    "proved": false,
+    "points": 223,
+    "resolved": false,
+    "latest": {
+      "run_id": 1795921868501205,
+      "check_id": 141241972115
+    },
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "en": "The psi error bound holds on the upper half 1500 <= log x <= 3000 of the transition range.",
+      "zh": "过渡段的高半段 1500 ≤ log x ≤ 3000 上该 ψ 误差界成立。"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), (10 : ℝ) ^ (19 : ℕ) ≤ x1 → (1500 : ℝ) ≤ Real.log x1 → Real.log x1 ≤ (3000 : ℝ) → |Chebyshev.psi x1 - x1| ≤ 875e-9 * x1 / Real.log x1",
+    "file": "lean/Conjectures/Cuts/Taskccdbfd8e1325898b0053f640.lean",
+    "imports": [],
+    "cuts": [
+      {
+        "run_id": 1795921868501205,
+        "status": "live",
+        "reason": null,
+        "handle": "202608041755",
+        "pr": 0,
+        "head": "13cf3582093af4f2336a0c50ec3f30c709eb3373",
+        "children": [
+          "L-goldbach-cut-284100d9f8e404f0f310b33e",
+          "L-goldbach-cut-8fe25714b63de2437f183bdc"
+        ],
+        "points": 1
+      }
+    ],
+    "cut_origin": {
+      "run": 1795891227349661,
+      "pr": 0,
+      "head": "d5a0e0c8bb8048201e7eb22842da2eafd6b3952c",
+      "position": 2,
+      "contributor_wording": true
+    },
+    "takes_cuts": true,
+    "cut_reason": null,
+    "depth": 2,
+    "reductions_live": 1,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  },
+  {
+    "id": "L-goldbach-cut-873df04f1331378f9cb3b435",
+    "proved": false,
+    "points": 338,
+    "resolved": false,
+    "latest": {
+      "run_id": 1795898397570494,
+      "check_id": 141175578600
+    },
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "en": "Certify the Chebyshev psi error at most 0.94 sqrt(x) on [10^10, 10^19].",
+      "zh": "Büthe 有限大区间的 ψ 误差：10^10 ≤ x ≤ 10^19 时不超过 0.94√x。"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), (10 : ℝ) ^ (10 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (19 : ℕ) → |Chebyshev.psi x1 - x1| ≤ 0.94 * √x1",
+    "file": "lean/Conjectures/Cuts/Task873df04f1331378f9cb3b435.lean",
+    "imports": [],
+    "cuts": [
+      {
+        "run_id": 1795882822063863,
+        "status": "live",
+        "reason": null,
+        "handle": "huler-cloud",
+        "pr": 0,
+        "head": "9e37480ee2b9861f165ac1161cff48d4246ee992",
+        "children": [
+          "L-goldbach-cut-79e31153082f60dc62ee49b0",
+          "L-goldbach-cut-b5b9f08cf196c1ca06feef33"
+        ],
+        "points": 1
+      },
+      {
+        "run_id": 1795890997345156,
+        "status": "live",
+        "reason": null,
+        "handle": "qxingyshu",
+        "pr": 0,
+        "head": "f14a9a5f47c32aff8824c7504dd212d68ff9431d",
+        "children": [
+          "L-goldbach-cut-c68c5d2627c08d3935572c5c",
+          "L-goldbach-cut-44924341d9ed7fd5b329568d"
+        ],
+        "points": 1
+      },
+      {
+        "run_id": 1795898397570494,
+        "status": "live",
+        "reason": null,
+        "handle": "ranxu10",
+        "pr": 0,
+        "head": "3886117be1306054a67ba9151c333c1f5d346315",
+        "children": [
+          "L-goldbach-cut-8a0bbbc3f8f71d343d073b03",
+          "L-goldbach-cut-3034fd8e483ce423767f8842"
+        ],
+        "points": 1
+      }
+    ],
+    "cut_origin": {
+      "run": 1795870456609018,
+      "pr": 4991,
+      "head": "5165ad89ba21f0a5dacbb088a5c6b9f63e041bfa",
+      "position": 2,
+      "contributor_wording": true
+    },
+    "takes_cuts": false,
+    "cut_reason": "cut_limit",
+    "depth": 1,
+    "reductions_live": 3,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  },
+  {
+    "id": "L-goldbach-cut-09370bd9402420b8417d63e4",
+    "proved": false,
+    "points": 124,
+    "resolved": false,
+    "latest": {
+      "run_id": 1795929248802584,
+      "head_sha": "8473738b7ba72799387582baad07145f5e175b5d"
+    },
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "en": "On the range from five times ten to the eighth up to ten to the ninth the same bound holds.",
+      "zh": "区间 (5·10^8, 10^9] 上同一上界成立。"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), (10 : ℝ) ^ (8 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (9 : ℕ) → (5 : ℝ) * (10 : ℝ) ^ (8 : ℕ) < x1 → Chebyshev.psi x1 - x1 ≤ 0.94 * √x1",
+    "file": "lean/Conjectures/Cuts/Task09370bd9402420b8417d63e4.lean",
+    "imports": [],
+    "cuts": [
+      {
+        "run_id": 1795929248802584,
+        "status": "live",
+        "reason": null,
+        "handle": "kingsznhone",
+        "pr": 0,
+        "head": "8473738b7ba72799387582baad07145f5e175b5d",
+        "children": [
+          "L-goldbach-cut-d63fa4c23d4dfbaddc2cfcd0",
+          "L-goldbach-cut-c475d3c91e5b989edbd39370"
+        ],
+        "points": 1
+      }
+    ],
+    "cut_origin": {
+      "run": 1795909052946689,
+      "pr": 0,
+      "head": "d7d1638ac91e591d9524d0185eca78289cc0b5c8",
+      "position": 2,
+      "contributor_wording": true
+    },
+    "takes_cuts": true,
+    "cut_reason": null,
+    "depth": 4,
+    "reductions_live": 1,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  },
+  {
+    "id": "L-goldbach-cut-b628c706f1bf2a508de2c369",
+    "proved": false,
+    "points": 124,
+    "resolved": false,
+    "latest": null,
+    "claims_closed": false,
+    "refutation": null,
+    "plain_statement": {
+      "en": "On the range from ten to the eighth up to five times ten to the eighth the explicit psi bound holds.",
+      "zh": "区间 [10^8, 5·10^8] 上 psi 的显式上界成立。"
+    },
+    "route_id": "explicit-sieve-analytic-inputs",
+    "route_parent": "L-goldbach-mertens-tail-js32",
+    "track": "explicit-sieve-analytic-inputs",
+    "program": "foundation",
+    "parallel": true,
+    "map_route": "explicit-sieve-analytic-inputs",
+    "assignment": null,
+    "statement": "∀ (x1 : ℝ), (10 : ℝ) ^ (8 : ℕ) ≤ x1 → x1 ≤ (10 : ℝ) ^ (9 : ℕ) → x1 ≤ (5 : ℝ) * (10 : ℝ) ^ (8 : ℕ) → Chebyshev.psi x1 - x1 ≤ 0.94 * √x1",
+    "file": "lean/Conjectures/Cuts/Taskb628c706f1bf2a508de2c369.lean",
+    "imports": [],
+    "cuts": [],
+    "cut_origin": {
+      "run": 1795909052946689,
+      "pr": 0,
+      "head": "d7d1638ac91e591d9524d0185eca78289cc0b5c8",
+      "position": 1,
+      "contributor_wording": true
+    },
+    "takes_cuts": true,
+    "cut_reason": null,
+    "depth": 4,
+    "reductions_live": 0,
+    "active_claims": 0,
+    "pending_verifications": 0,
+    "dependents": []
+  }
+]

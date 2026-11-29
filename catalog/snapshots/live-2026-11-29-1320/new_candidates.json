@@ -1,0 +1,2752 @@
+[
+ {
+  "id": "L-goldbach-cut-04c3953c82beae04df1b7b15",
+  "plain_statement": {
+   "en": "There is a threshold N₀ such that every even N ≥ N₀ admits such a representation with the ordering p ≤ q.",
+   "zh": "存在起点 N₀，使每个 N ≥ N₀ 的偶数有带序关系 p ≤ q 的六幂表示。"
+  },
+  "track": "minor-truncation",
+  "points": 333,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2b1d8a3e77ce6f8193c23095",
+  "plain_statement": {
+   "en": "For polynomials of degree at least 4, bound triple collisions with all six indices pairwise distinct.",
+   "zh": "对次数至少为 4 的整系数多项式，控制六个下标两两互异的三元组等和碰撞数。"
+  },
+  "track": "exceptions",
+  "points": 215,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-89dac90bbb1e597ca34770c1",
+  "plain_statement": {
+   "en": "On the right half, exceptions for Gaussian-norm primes stay power-sparse.",
+   "zh": "区间右半段中高斯范数素数的例外数为幂节省。"
+  },
+  "track": "exceptions",
+  "points": 178,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f00dc52737af323d7259b69c",
+  "plain_statement": {
+   "en": "Simplified scale-by-scale one-sided lower bound -n/64 for the Ico (n/2) (n/2 + n/8) Goldbach sum minus the sum of cell-mean products for k >= 12.",
+   "zh": "化简区间 [n/2, n/2 + n/8) 上的哥德巴赫加权和减去块均值乘积之和，在 k ≥ 12 时满足单侧下界 -n/64。"
+  },
+  "track": "odd-character-interference",
+  "points": 144,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-38f34598d950b939207a8b78",
+  "plain_statement": {
+   "en": "For the even targets congruent to 6 modulo 8: some origin works so every such even at or above it is a sum of two primes and six positive powers of two.",
+   "zh": "模 8 余 6 的偶目标：存在起点，使每个不小于它的 8k+6 型偶数可表为两个素数与六个二的正整数次幂之和。"
+  },
+  "track": "exceptions",
+  "points": 143,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b15f88eeb9895ccb81db8704",
+  "plain_statement": {
+   "en": "For the even targets congruent to 2 modulo 8: some origin works so every such even at or above it is a sum of two primes and six positive powers of two.",
+   "zh": "模 8 余 2 的偶目标：存在起点，使每个不小于它的 8k+2 型偶数可表为两个素数与六个二的正整数次幂之和。"
+  },
+  "track": "exceptions",
+  "points": 143,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2fd9a83a7a18c6c6f244144d",
+  "plain_statement": {
+   "en": "On the remaining interval, prescribed-progression two-Chen exceptions stay power-sparse.",
+   "zh": "区间其余部分中指定剩余类的双陈表示例外数为幂节省。"
+  },
+  "track": "exceptions",
+  "points": 142,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-8b6b4b3e8c709c329ca20cdc",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 102,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cfba5bde6d5a27f278f61f28",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：数字不平衡族下半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 102,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d75323d81e41c859514d96cc",
+  "plain_statement": {
+   "en": "Child 1: on the left half range(b^k/4) of the unbalanced digit family's lower half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：数字不平衡族下半部分的左半 range(b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 102,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5473d6f70be326ced250db47",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter [3b^k/4, b^k), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：数字不平衡族上半部分的右四分之一 [3b^k/4, b^k) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 101,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ae40668e9ca263c77f8d3846",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter [b^k/2, 3b^k/4) of the unbalanced digit family's upper half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：数字不平衡族上半部分的左四分之一 [b^k/2, 3b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 101,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5271c1e0d65a98aac2553033",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 100,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c79f00a7e523f2345c91540d",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 99,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-02cd0f781df50c833a9ca774",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：数字镜像族下半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 98,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a488b186214845a3065b2df2",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 98,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cc01e460257ba27413755cdb",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 98,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-18e20f2d20915c7e83320043",
+  "plain_statement": {
+   "en": "The frozen large sixth-power two-prime representation with the ordering p ≤ q.",
+   "zh": "冻结的充分大六次幂两素数和表示，附加 p ≤ q 的次序。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3167f7255ddb1f48586bf9f5",
+  "plain_statement": {
+   "en": "Same representation with the reversed ordering q ≤ p.",
+   "zh": "同一表示，附加相反的次序 q ≤ p。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-77947281ddb55bab4c7d2fd9",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter [b^k/2, 3b^k/4) of the mirror digit family's upper half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：数字镜像族上半部分的左四分之一 [b^k/2, 3b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7b0d3d42088614255e40d01a",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：移动字母表族下半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-dcd623681f109573b4cd3af7",
+  "plain_statement": {
+   "en": "Child 1: on the left half range(b^k/4) of the moving-alphabet family's lower half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：移动字母表族下半部分的左半 range(b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f83c350b272d6fa3b948bf9c",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter [3b^k/4, b^k), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：数字镜像族上半部分的右四分之一 [3b^k/4, b^k) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 97,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-16730f29cba6e328633c2c77",
+  "plain_statement": {
+   "en": "Bound all exact-rational initial sums below the modulus squared using the modulus squared as scale.",
+   "zh": "精确有理点上的短前缀界。在模数平方以下统一控制每个前缀，以模数平方作为归一化尺度。"
+  },
+  "track": "vaughan-bilinear",
+  "points": 96,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c92276259509328b35861bb8",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 96,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-da68b1d9ed99eb1d91865e0d",
+  "plain_statement": {
+   "en": "At the exact rational center, bound initial sums of length between the modulus squared and four times that scale.",
+   "zh": "精确有理点上的匹配尺度界。当前缀长度介于模数平方和四倍模数平方之间时，按实际长度控制。"
+  },
+  "track": "vaughan-bilinear",
+  "points": 96,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-523a7c8e45569a6b143fb5b3",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter [3b^k/4, b^k), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：移动字母表族上半部分的右四分之一 [3b^k/4, b^k) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 95,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5e95bdaac14a5a98b35db716",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter [b^k/2, 3b^k/4) of the moving-alphabet family's upper half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：移动字母表族上半部分的左四分之一 [b^k/2, 3b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 95,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1415adc5fe733ae54a17770b",
+  "plain_statement": {
+   "en": "Child 1: on the left half range(b^k/4) of the sparse-weight family's lower half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：稀疏权切片族下半部分的左半 range(b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1ad539828cd9b8ca9de57764",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH, find a degree from 7 through 10 for every high even N such that the weighted prime-pair sum W exceeds N/1000.",
+   "zh": "在 Dirichlet GRH 下，对每个高区偶数 N 找到 7 至 10 中的阶数 d，使素数对加权主项 W 严格超过 N/1000。"
+  },
+  "track": "linnik-all-range",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-25ad313334ec29dce0864fcd",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：稀疏权切片族下半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7e5c3a7b34fa6dc4ba8cce14",
+  "plain_statement": {
+   "en": "Child 1: on the left half range(b^k/4) of the central-Chen digit family's left half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：中心陈表示数字化族左半部分的左半 range(b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c4a9a2255b0ba79be53803bb",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：中心陈表示数字化族左半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ce0317e9fe31280c8dc633ec",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "exceptions",
+  "points": 94,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-48804fe66684d74993805d1e",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter [3b^k/4, b^k), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：中心陈表示数字化族右半部分的右四分之一 [3b^k/4, b^k) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 93,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5548fc4218fc1bb1b9ad60bf",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 93,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-93e98dcc1492e248aeac564e",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi upper bound, plus a lower-bound condition already implied by 10^10 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 上界，附加下界条件（已由 10^10 ≤ x1 蕴含）。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 93,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-bbc8d887418585a878892ae8",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter [b^k/2, 3b^k/4) of the central-Chen digit family's right half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：中心陈表示数字化族右半部分的左四分之一 [b^k/2, 3b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 93,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fba3e40ec3e7780c9ffed368",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-db82c5bbf886d16402ef771d 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-db82c5bbf886d16402ef771d"
+  },
+  "track": "frontier-type2-dyadic-matrix",
+  "points": 93,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-02e0ba76a270c1aed98cc550",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter Icc X (X+X/4) of the prescribed-residue left half, the double-Chen exception count is at most (1/4)*(X/d)^(1-1/2).",
+   "zh": "子命题①：指定剩余类族左半段的左四分之一 Icc X (X+X/4) 上，双陈例外计数 ≤ (1/4)·(X/d)^(1−1/2)。"
+  },
+  "track": "exceptions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1854f1285b4c46a58d090b85",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter Icc (X+X/4+1) (X+X/2), the same count is at most (1/4)*(X/d)^(1-1/2).",
+   "zh": "子命题②：指定剩余类族左半段的右四分之一 Icc (X+X/4+1) (X+X/2) 上，同一计数 ≤ (1/4)·(X/d)^(1−1/2)。"
+  },
+  "track": "exceptions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-21b51220780eea057e8e46f2",
+  "plain_statement": {
+   "en": "The count of coprime reflected pairs with both u and n - u cube-root-rough composites divided by the local sieve volume tends to (exp(gamma) / 3)^2 * (log 2)^2 along even targets.",
+   "zh": "中央反射窗口内双侧均为立方根粗糙合数的互素反射对计数除以局部筛体积，沿偶数趋于 (e^γ / 3)^2 * (log 2)^2。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3d3af8ebbead3118d1fe017b",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter Icc (X+3X/4+1) (2X), the same count is at most (1/4)*(X/d)^(1-1/2).",
+   "zh": "子命题②：指定剩余类族右半段的右四分之一 Icc (X+3X/4+1) (2X) 上，同一计数 ≤ (1/4)·(X/d)^(1−1/2)。"
+  },
+  "track": "exceptions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3e18317a3892185955cc9cef",
+  "plain_statement": {
+   "en": "The count of coprime prime pairs in the central reflected window divided by the local sieve volume tends to (exp(gamma) / 3)^2 along even targets.",
+   "zh": "中央反射窗口内互素双素数对的计数除以局部筛体积，沿偶数趋于 (e^γ / 3)^2。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-40db57d53714bfc070c9c235",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter Icc (X+X/2+1) (X+3X/4) of the prescribed-residue right half, the double-Chen exception count is at most (1/4)*(X/d)^(1-1/2).",
+   "zh": "子命题①：指定剩余类族右半段的左四分之一 Icc (X+X/2+1) (X+3X/4) 上，双陈例外计数 ≤ (1/4)·(X/d)^(1−1/2)。"
+  },
+  "track": "exceptions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5165102e58c0c11ef7d94e66",
+  "plain_statement": {
+   "en": "The count of coprime reflected pairs with u prime and n - u a cube-root-rough composite divided by the local sieve volume tends to (exp(gamma) / 3)^2 * log 2 along even targets.",
+   "zh": "中央反射窗口内一侧素数且另一侧为立方根粗糙合数的互素反射对计数除以局部筛体积，沿偶数趋于 (e^γ / 3)^2 * log 2。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6be8a99149fd0c495ec2ddc1",
+  "plain_statement": {
+   "en": "The error sum for small cofactors has arbitrary logarithmic saving.",
+   "zh": "小 cofactor 区间的误差和具有任意对数幂节省。"
+  },
+  "track": "frontier-grh-and-zero-chains",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-75bd9179a99a59004b59487e",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-beca9d61c71201cec1ceeb1b 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-beca9d61c71201cec1ceeb1b"
+  },
+  "track": "exceptions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-839b60102cf7d21c254214d6",
+  "plain_statement": {
+   "en": "Outside a logarithmically small exceptional set, control the total absolute discrepancy of Goldbach primes over the quadratic root classes through the seventh root of X.",
+   "zh": "除去具有任意对数节省的例外集，控制七次方根以内各模数上哥德巴赫素数在二次式根类中的绝对偏差总和。"
+  },
+  "track": "progressions",
+  "points": 91,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6ceeae9c4cdc2d772ab2396b",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH choose a degree for which the von Mangoldt weighted sum exceeds N/500.",
+   "zh": "在 Dirichlet GRH 下，对每个高区偶数找出一个阶数，使冯·曼戈尔特加权和超过 N/500。"
+  },
+  "track": "linnik-all-range",
+  "points": 90,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-670f9d4e3ff2b80ff35d23ed",
+  "plain_statement": {
+   "en": "Two-sided psi error bound on the second half [10^9, 10^10] of the high segment, matching the next decimal block of the explicit tables.",
+   "zh": "高段后半 [10^9, 10^10] 上的双侧误差界，对应下一个十进制区块。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 89,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cd71c51cdbfbdf9fba0354aa",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 89,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d0712c4ca43248f8e8510a7f",
+  "plain_statement": {
+   "en": "Two-sided psi error bound on the first half [10^8, 10^9] of the high segment, matching one decimal block of the explicit tables.",
+   "zh": "高段前半 [10^8, 10^9] 上的双侧误差界，对应 Büthe 显式表中的第一个十进制区块。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 89,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f4668fac2076ce0c1029ce04",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi upper bound, plus a strict lower-bound condition already implied by 10^8 < x1.",
+   "zh": "冻结的 Chebyshev psi 上界，附加严格下界条件（已由 10^8 < x1 蕴含）。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 89,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d7af5b9f1dffbb64412b65c4",
+  "plain_statement": {
+   "en": "Prove a log-saving upper bound for the total squared Goldbach-prime progression discrepancy over all admissible residue classes, weighted by the modulus, on a dyadic block.",
+   "zh": "在二进分块中，对所有容许剩余类上的哥德巴赫素数计数偏差平方求和，以模数加权，证明具有任意对数幂节省的总上界。"
+  },
+  "track": "progressions",
+  "points": 88,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4adc7973084458e1d3bf99cc",
+  "plain_statement": {
+   "en": "Prove the half-budget bound outside the narrow arcs at the remaining middle heights, with 10000j greater than 2601L and squared height below n to the power 1601/1000.",
+   "zh": "在窄弧外证明剩余中段的半预算估计，其中 10000j 大于 2601L，平方高度低于 n 的 1601/1000 次幂。"
+  },
+  "track": "minor-truncation",
+  "points": 87,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b3dfc685c73634dc8bff2c51",
+  "plain_statement": {
+   "en": "At some prime modulus on the square-root scale, bound only the large-gap solutions with differing residue multisets or a singular class.",
+   "zh": "在平方根尺度选一素数模数，只控制两边剩余类多重集不同或含导数奇异类的大差值碰撞。"
+  },
+  "track": "exceptions",
+  "points": 87,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2c2b9bef3d96eeb4f95bb28d",
+  "plain_statement": {
+   "en": "Same lower bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一 δ 下界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3c9a6d815cc7284f7145847d",
+  "plain_statement": {
+   "en": "The Mertens lower bound holds on 3000 <= log x <= 4500.",
+   "zh": "对数尺度前半段 (3000 ≤ log x ≤ 4500) 上，Mertens 倒数和下界成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-592a088bd055a12a970a181b",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi lower bound, plus a redundant condition already implied by 10^10 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 下界，附加已由 10^10 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-921a4043fa0d4409e060daad",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-4379276139ff6eb74dfd05fc 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-4379276139ff6eb74dfd05fc"
+  },
+  "track": "exceptions",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-937da55a61b14460db0558dc",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-e22dd774be5a51f8205056d1 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-e22dd774be5a51f8205056d1"
+  },
+  "track": "minor-truncation",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cc799f7fef0cab0c95f43369",
+  "plain_statement": {
+   "en": "The same explicit bound holds on log x >= 4500.",
+   "zh": "对数尺度后半段 (log x ≥ 4500) 上，同一显式下界成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e06ba99d923d4d969d77a699",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-e22dd774be5a51f8205056d1 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-e22dd774be5a51f8205056d1"
+  },
+  "track": "minor-truncation",
+  "points": 86,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-10b86040b7f5796cc8c8e536",
+  "plain_statement": {
+   "en": "GRH weighted lower bound U < W on the asymptotic Collatz-Wielandt tail with L = floor(log_2(101N/800)) >= 140.",
+   "zh": "渐近尾部 L = ⌊log₂(101N/800)⌋ ≥ 140（对应 Collatz-Wielandt 尾部界）在 GRH 下的加权下界 U < W。"
+  },
+  "track": "linnik-all-range",
+  "points": 85,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-136f27a2a8ad859ccda1f5de",
+  "plain_statement": {
+   "en": "The explicit bound holds on the odd prime-modulus layer.",
+   "zh": "奇素模数层（q 为素数）上，该显式上界成立。"
+  },
+  "track": "representations",
+  "points": 85,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4337f091086810f4d8f40295",
+  "plain_statement": {
+   "en": "The explicit bound holds on the odd composite-modulus layer (reducible to prime powers by CRT).",
+   "zh": "奇合数模数层上，该显式上界成立（可经 CRT 归约到素数幂）。"
+  },
+  "track": "representations",
+  "points": 85,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-627f43e777264696da357a93",
+  "plain_statement": {
+   "en": "GRH weighted lower bound U < W on the 69 finite slabs with L = floor(log_2(101N/800)) <= 139.",
+   "zh": "有限块区间 L = ⌊log₂(101N/800)⌋ ≤ 139（即上游 69 个有限块 L ∈ [71, 139]）在 GRH 下的加权下界 U < W。"
+  },
+  "track": "linnik-all-range",
+  "points": 85,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c33b0c15f65d8399b66cc97b",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "rough-fifth-parity",
+  "points": 85,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-24f96fe2b619ebde398d2004",
+  "plain_statement": {
+   "en": "Under GRH, every even N > (2^13 - 2)*2^61 + 4*10^18 in the 69 finite certificate slabs L = floor(log_2(101N/800)) <= 139 is two primes plus 12 positive powers of two.",
+   "zh": "在 GRH 下，有限块区间 L = ⌊log₂(101N/800)⌋ ≤ 139（对应 69 个零浮点证书有限块 L ∈ [71, 139]）内的每个偶数 N > (2¹³ − 2)·2⁶¹ + 4·10¹⁸ 均为两素数加 12 个正二幂之和。"
+  },
+  "track": "linnik-all-range",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-31859da965d329992f3b577e",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-937da55a61b14460db0558dc 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-937da55a61b14460db0558dc"
+  },
+  "track": "minor-truncation",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4ba52d9915a19db1ac011366",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-937da55a61b14460db0558dc 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-937da55a61b14460db0558dc"
+  },
+  "track": "minor-truncation",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-50a21f29e8915a8648815df0",
+  "plain_statement": {
+   "en": "The one-sided bound holds on the 2-adic layer where 4 divides q.",
+   "zh": "q 被 4 整除的 2-adic 层上，该单侧下界成立。"
+  },
+  "track": "representations",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-91a8ad148caf1a6b191f20ca",
+  "plain_statement": {
+   "en": "The one-sided bound holds on the layer q ≡ 2 (mod 4).",
+   "zh": "q ≡ 2 (mod 4) 的层上，该单侧下界成立。"
+  },
+  "track": "representations",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-afdbe967e0a6e67b4838c29c",
+  "plain_statement": {
+   "en": "Under GRH, every even N > (2^13 - 2)*2^61 + 4*10^18 in the Collatz-Wielandt asymptotic tail L = floor(log_2(101N/800)) >= 140 is two primes plus 12 positive powers of two.",
+   "zh": "在 GRH 下，渐近尾部 L = ⌊log₂(101N/800)⌋ ≥ 140（对应 Collatz-Wielandt 尾部界）内的每个偶数 N > (2¹³ − 2)·2⁶¹ + 4·10¹⁸ 均为两素数加 12 个正二幂之和。"
+  },
+  "track": "linnik-all-range",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cbc263c95b139c739dad10a2",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-40c3028e42775952983f6668 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-40c3028e42775952983f6668"
+  },
+  "track": "exceptions",
+  "points": 84,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-249a782c9a8b48567b856c16",
+  "plain_statement": {
+   "en": "Large range: there are constants and a threshold such that every x4 above 1000000",
+   "zh": "大范围：存在常数与阈值，使大于 1000000 的每个 x4（不小于 1 与阈值）都满足结论。"
+  },
+  "track": "exceptions",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2a53a58ba9e0bd9efbc34bc7",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-e06ba99d923d4d969d77a699 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-e06ba99d923d4d969d77a699"
+  },
+  "track": "minor-truncation",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-52be30caa355d2c5c3cf8af3",
+  "plain_statement": {
+   "en": "On the large range x > 10^14 the same excess relation holds.",
+   "zh": "大尺度段 x > 10^14 上，同一超越关系成立。"
+  },
+  "track": "exceptions",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5e533cb51e6c0f082c4e9d25",
+  "plain_statement": {
+   "en": "Large range: there is a threshold beyond which every x2 above 1000 satisfies",
+   "zh": "大范围：存在阈值，使大于 1000 的每个 x2（不小于阈值）都满足结论的其余条件。"
+  },
+  "track": "minor-truncation",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-8f8c825bd031d2338010acc5",
+  "plain_statement": {
+   "en": "The explicit Chebyshev psi upper bound on the first half (10^8, 10^9].",
+   "zh": "前段 (10^8, 10^9] 上的显式 ψ 上界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d6b397e08c2e5fdcff9d73d7",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 20, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 20 的 x1，结论的其余条件成立。"
+  },
+  "track": "finite-rfc-third",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ffbcf027af838c0e7f50ad0c",
+  "plain_statement": {
+   "en": "The same explicit Chebyshev psi upper bound on the second half (10^9, 10^10].",
+   "zh": "后段 (10^9, 10^10] 上的显式 ψ 上界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 83,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0cc34b4b99e2d649989426ee",
+  "plain_statement": {
+   "en": "On the half of the residue class with x ≡ 6 (mod 16), the six-power representation holds.",
+   "zh": "模 16 余 6 的那一半剩余类上，六幂表示成立。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-75969678c2d853fe9c315111",
+  "plain_statement": {
+   "en": "Child 2: on the right half [b^k/4, b^k/2), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：禁邻数字族下半部分的右半 [b^k/4, b^k/2) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-9bfe9a524162bba189d52e8d",
+  "plain_statement": {
+   "en": "Child 2: on the right quarter [3b^k/4, b^k), the same count is at most C*(1+|S2|)^(1-delta).",
+   "zh": "子命题②：禁邻数字族上半部分的右四分之一 [3b^k/4, b^k) 上，同一计数 ≤ C·(1+|S₂|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b5e2dc197497b5a5b495f35a",
+  "plain_statement": {
+   "en": "Child 1: on the left quarter [b^k/2, 3b^k/4) of the forbidden-neighbour family's upper half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：禁邻数字族上半部分的左四分之一 [b^k/2, 3b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c953f0ffeb2e09fe1734a5e7",
+  "plain_statement": {
+   "en": "Child 1: on the left half range(b^k/4) of the forbidden-neighbour family's lower half, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：禁邻数字族下半部分的左半 range(b^k/4) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d8a6bcb973c9aec80249f00f",
+  "plain_statement": {
+   "en": "Bound the widened squared-height band of the Vaughan sum over large prime factors on the same mask in the remaining middle heights.",
+   "zh": "在剩余的中段高度上，控制 Vaughan 大素因子部分在相同掩码内的放宽平方高度带。"
+  },
+  "track": "minor-truncation",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f93206b2b41c4c205ef25dd3",
+  "plain_statement": {
+   "en": "On the other half, x ≢ 6 (mod 16), the same representation conclusion holds.",
+   "zh": "模 16 余 14 的那一半剩余类上，同一表示结论成立。"
+  },
+  "track": "exceptions",
+  "points": 82,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-26af312ce853f0cd393d9977",
+  "plain_statement": {
+   "en": "On the half of the residue class with x ≡ 2 (mod 16), the six-power representation holds.",
+   "zh": "模 16 余 2 的那一半剩余类上，六幂表示成立。"
+  },
+  "track": "exceptions",
+  "points": 81,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2dd8a4c99baa4b8a1e816ea5",
+  "plain_statement": {
+   "en": "On the other half, x ≢ 2 (mod 16), the same representation conclusion holds.",
+   "zh": "模 16 余 10 的那一半剩余类上，同一表示结论成立。"
+  },
+  "track": "exceptions",
+  "points": 81,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b3855002b54b316a46ace1f3",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH establish the high-range lower bound for the full-circle von Mangoldt integral with the shifted polynomial.",
+   "zh": "在 Dirichlet GRH 下，以平移多项式的圆法积分建立高区偶数的冯·曼戈尔特加权下界。"
+  },
+  "track": "linnik-all-range",
+  "points": 81,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-bdf3c09c7b4bccdde1298b7c",
+  "plain_statement": {
+   "en": "Discrete integer-grid reciprocal-prime lower bound on (10^12, 10^15]: the log-log main term plus the Meissel-Mertens constant (Euler-Mascheroni constant plus the prime series) minus 2964e-9 over the log is at most the sum of the reciprocals of all primes below that integer.",
+   "zh": "整数网格 (10^12, 10^15] 上的素数倒数和离散下界：对数-对数主项加上梅塞尔-梅滕斯常数（欧拉-马歇罗尼常数加素数级数）再减去 2964e-9 除以对数，不超过小于该整数的全体素数的倒数之和。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 81,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f826b164a0676981477d6e45",
+  "plain_statement": {
+   "en": "Under GRH, the von Mangoldt weighted representation sum W_Lambda satisfies U + 1000 * sqrt(N) * log(N) < W_Lambda.",
+   "zh": "在 GRH 下，将素数权重替换为 von Mangoldt 权重 Λ 后的加权和 W_Λ 满足 U + 1000√N log N < W_Λ。"
+  },
+  "track": "linnik-all-range",
+  "points": 81,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-134d3960a07e7d447ea0145b",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "representations",
+  "points": 80,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1e01fb81a7a1de1da2153ccf",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-43eedbd602c52072bc2f63c4 的拆题前提 3/3",
+   "en": "Premise 3/3 of a cut of L-goldbach-cut-43eedbd602c52072bc2f63c4"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 80,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2401abb765b5d41068e4fa96",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-31859da965d329992f3b577e 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-31859da965d329992f3b577e"
+  },
+  "track": "minor-truncation",
+  "points": 80,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-eca2621e20738869a49810a1",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-31859da965d329992f3b577e 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-31859da965d329992f3b577e"
+  },
+  "track": "minor-truncation",
+  "points": 80,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fe8dff9a90914d5585b6033e",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-43eedbd602c52072bc2f63c4 的拆题前提 2/3",
+   "en": "Premise 2/3 of a cut of L-goldbach-cut-43eedbd602c52072bc2f63c4"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 80,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-09a984954edb2e9f10e26fef",
+  "plain_statement": {
+   "en": "On the high grid range [5*10^10, 10^12] the same deviation bound holds.",
+   "zh": "网格高段 [5·10^10, 10^12] 上，同一偏离界成立。"
+  },
+  "track": "representations",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-232952fabeb802b211232005",
+  "plain_statement": {
+   "en": "On the low grid range [8*10^9, 5*10^10] the psi deviation stays at most 2 sqrt(x).",
+   "zh": "网格低段 [8·10^9, 5·10^10] 上，ψ 的偏离不超过 2√x。"
+  },
+  "track": "representations",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-270469c5755e6dfa19ab99c8",
+  "plain_statement": {
+   "en": "Bound by a power saving the locally admissible targets without a central solution of the paired four-prime equation.",
+   "zh": "对具有局部可容许因子对的目标，证明中央三分区配对四素数方程失效的目标数有幂节省。"
+  },
+  "track": "exceptions",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-30d6167cb5bef8095cb37ba3",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-369a7ef54fc51f740f18db80",
+  "plain_statement": {
+   "en": "The one-sided Chebyshev psi error bound on the first half 10^10 <= x <= 10^15.",
+   "zh": "前半区间 10^10 ≤ x ≤ 10^15 上的单侧 ψ 误差上界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-410d327cd15be0163639520f",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-9eeac441ecf3e75635489010 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-9eeac441ecf3e75635489010"
+  },
+  "track": "exceptions",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a6b044f03f377dca4f339ede",
+  "plain_statement": {
+   "en": "The same one-sided bound on the second half 10^15 < x <= 10^19.",
+   "zh": "后半区间 10^15 < x ≤ 10^19 上的同一上界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b3b941e870d78b9f73bbe9f9",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi upper bound, plus a redundant condition already implied by 10^10 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 上界，附加已由 10^10 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 79,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-008da8e84cc39632e0dd14af",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-4ba52d9915a19db1ac011366 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-4ba52d9915a19db1ac011366"
+  },
+  "track": "minor-truncation",
+  "points": 78,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1dc9bdfadde6ea6a8820229c",
+  "plain_statement": {
+   "en": "The same deviation bound holds on the larger-moduli range 31 <= q <= 105.",
+   "zh": "较大模数段 31 ≤ q ≤ 105 上，同一偏离界成立。"
+  },
+  "track": "representations",
+  "points": 78,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fd1bfeefe576e2700cc35623",
+  "plain_statement": {
+   "en": "On the small-moduli range 3 <= q <= 30 the grid psi deviation stays at most 2 sqrt(y).",
+   "zh": "小模数段 3 ≤ q ≤ 30 上，网格剩余类的 ψ 偏离不超过 2√y（可逐个模数枚举）。"
+  },
+  "track": "representations",
+  "points": 78,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-46e430755aca4320c7b3e266",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "representations",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-62536223655d2bf8e763b0e2",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-60d73a38c5100bdb4257a489 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-60d73a38c5100bdb4257a489"
+  },
+  "track": "vaughan-bilinear",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-699d21423f2e69ec96855401",
+  "plain_statement": {
+   "en": "Adding the two half-bounds gives the parent bound on Ico X (X+H/2).",
+   "zh": "两半下界相加即得父命题在 Ico X (X+H/2) 上的 c·H 下界。"
+  },
+  "track": "exceptions",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-808f31130c35963e4b525f94",
+  "plain_statement": {
+   "en": "The same two-sided bound on the right block (3*10^9, 10^10].",
+   "zh": "右半 (3·10^9, 10^10] 上的同一双侧界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e35f9dfbba99169f375fd88b",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-2a53a58ba9e0bd9efbc34bc7 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-2a53a58ba9e0bd9efbc34bc7"
+  },
+  "track": "minor-truncation",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f3745562e4d34741ef45b5dd",
+  "plain_statement": {
+   "en": "Two-sided psi error bound on the left block [10^9, 3*10^9].",
+   "zh": "左半 [10^9, 3·10^9] 上的双侧 ψ 误差界。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fc875d4f682181da96a15d43",
+  "plain_statement": {
+   "en": "Child 1: the c*H lower bound holds on Ico X (X+H/4); likewise on Ico (X+H/4) (X+H/2).",
+   "zh": "子命题①：唯一表示短窗左半段的左半 Ico X (X+H/4) 上，c·H 下界成立；右半 Ico (X+H/4) (X+H/2) 上同样成立。"
+  },
+  "track": "exceptions",
+  "points": 77,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5c6d91980d3068a98dd5a139",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-25ad313334ec29dce0864fcd 的拆题前提 3/3",
+   "en": "Premise 3/3 of a cut of L-goldbach-cut-25ad313334ec29dce0864fcd"
+  },
+  "track": "exceptions",
+  "points": 76,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6b6e886a2444ee58da99da61",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-25ad313334ec29dce0864fcd 的拆题前提 2/3",
+   "en": "Premise 2/3 of a cut of L-goldbach-cut-25ad313334ec29dce0864fcd"
+  },
+  "track": "exceptions",
+  "points": 76,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-dd93b03bb2e9578cbc75aa19",
+  "plain_statement": {
+   "en": "Adding the two half-bounds gives the parent bound on Ico (X+H/2) (X+H).",
+   "zh": "两半下界相加即得父命题在 Ico (X+H/2) (X+H) 上的下界。"
+  },
+  "track": "exceptions",
+  "points": 76,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f840cfca75f1274f63db6d09",
+  "plain_statement": {
+   "en": "Child 1: the c*H lower bound holds on Ico (X+H/2) (X+3H/4); likewise on Ico (X+3H/4) (X+H).",
+   "zh": "子命题①：唯一表示短窗右半段的左半 Ico (X+H/2) (X+3H/4) 上，c·H 下界成立；右半 Ico (X+3H/4) (X+H) 上同样成立。"
+  },
+  "track": "exceptions",
+  "points": 76,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fdd4fb8c3aa11493adead74a",
+  "plain_statement": {
+   "en": "Under GRH, the von Mangoldt weighted representation sum W_Lambda satisfies the linear lower bound N / 500 < W_Lambda.",
+   "zh": "在 GRH 下，von Mangoldt 加权表示和 W_Λ 满足显式线性下界 N / 500 < W_Λ。"
+  },
+  "track": "linnik-all-range",
+  "points": 76,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3fbc766ff312f1372da2e782",
+  "plain_statement": {
+   "en": "Child 1: the c*X lower bound holds on Ico X (X+X/4); likewise on Ico (X+X/4) (X+X/2).",
+   "zh": "子命题①：分离指数带左半段的左半 Ico X (X+X/4) 上，c·X 下界成立；右半 Ico (X+X/4) (X+X/2) 上同样成立。"
+  },
+  "track": "exceptions",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-923776c71b1bc5546c2327da",
+  "plain_statement": {
+   "en": "On the high part of the square grid, 10^7 <= x1, the same upper bound holds.",
+   "zh": "平方网格高段 10^7 ≤ x1 上，同一上界成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-99aa157bbe91de4957f74657",
+  "plain_statement": {
+   "en": "On the low part of the square grid, x1 < 10^7, the Mertens-type upper bound holds.",
+   "zh": "平方网格低段 x1 < 10^7 上，Mertens 型上界成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a94d632967570e9e5d4aeac8",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-aaa808e462f498f26eec4fc3",
+  "plain_statement": {
+   "en": "For large even targets admitting a correction with six set bits, find a six-power representation with a marked power that shifts the first prime to another prime.",
+   "zh": "对有六个非零二进制位修正项的充分大偶数，找到一个六幂表示和一个标记幂，使首个素数加上该幂仍为素数。"
+  },
+  "track": "minor-truncation",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-eaf99cda31efb641d9a1abb4",
+  "plain_statement": {
+   "en": "The frozen absolute Chebyshev psi bound, plus a redundant condition already implied by 10^8 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 绝对值上界，附加已由 10^8 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f3fa9d48f578040be6ceff24",
+  "plain_statement": {
+   "en": "Adding the two half-bounds gives the parent bound on Ico X (X+X/2).",
+   "zh": "两半下界相加即得父命题在 Ico X (X+X/2) 上的下界。"
+  },
+  "track": "exceptions",
+  "points": 75,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6d5aa254cb1b84ecc9cf48aa",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "minor-truncation",
+  "points": 74,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-9f24f4a2a517fbf954004386",
+  "plain_statement": {
+   "en": "Small range: for every x1 at most 1, the remaining conditions hold.",
+   "zh": "小范围：对每个不超过 1 的 x1，结论的其余条件成立。"
+  },
+  "track": "minor-truncation",
+  "points": 74,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-524233631c7d227a9627652d",
+  "plain_statement": {
+   "en": "Child 1: the c*X lower bound holds on Ico (X+X/2) (X+3X/4); likewise on Ico (X+3X/4) (2X).",
+   "zh": "子命题①：分离指数带右半段的左半 Ico (X+X/2) (X+3X/4) 上，c·X 下界成立；右半 Ico (X+3X/4) (2X) 上同样成立。"
+  },
+  "track": "exceptions",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-672eb440e4e3d57856483af9",
+  "plain_statement": {
+   "en": "Adding the two half-bounds gives the parent bound on Ico (X+X/2) (2X).",
+   "zh": "两半下界相加即得父命题在 Ico (X+X/2) (2X) 上的下界。"
+  },
+  "track": "exceptions",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6ae535745680f3c423c2f33c",
+  "plain_statement": {
+   "en": "Discrete integer-grid reciprocal-prime lower bound on (10^15, 10^19]: the log-log main term plus the Meissel-Mertens constant (Euler-Mascheroni constant plus the prime series) minus 2964e-9 over the log is at most the sum of the reciprocals of all primes below that integer.",
+   "zh": "整数网格 (10^15, 10^19] 上的素数倒数和离散下界：对数-对数主项加上梅塞尔-梅滕斯常数（欧拉-马歇罗尼常数加素数级数）再减去 2964e-9 除以对数，不超过小于该整数的全体素数的倒数之和。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7c10a347ab9f2a189f5c090a",
+  "plain_statement": {
+   "en": "Adding the two bounds gives the parent bound on Icc A (A+H/2).",
+   "zh": "两段下界相加即得父命题在 Icc A (A+H/2) 上的正比例下界。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b0233d1cfe67abb5e07b27df",
+  "plain_statement": {
+   "en": "Outside an arbitrary log-saving exceptional set, multiples of six have at least X over log cubed Goldbach prime pairs, and the total remainder of the shifted-product congruence counts over squarefree moduli coprime to six up to the fourth root of X is at most total pairs over log cubed.",
+   "zh": "除去任意对数幂节省的例外，六的倍数满足 Goldbach 素数对下界 X 除以 log X 的三次幂，且在不超过 X 的四次方根、与 6 互素的无平方因子模数上二次式同余计数的总余项和不超过总素数对数的 log X 负三次幂倍。"
+  },
+  "track": "progressions",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b6ae12e39c90361601d9cbc3",
+  "plain_statement": {
+   "en": "Prove the other half of the budget on the part of the same frozen masked long-prime band outside the wider arcs.",
+   "zh": "保留同一冻结共振掩膜和长素数平方高度带，限制到宽弧外，证明另一半预算。"
+  },
+  "track": "minor-truncation",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ba46155b0148f4a7a652dea8",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "representations",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e363ea97c93171edebaac73d",
+  "plain_statement": {
+   "en": "Child 1: the positive-proportion lower bound holds on Icc A (A+H/4); likewise on Icc (A+H/4+1) (A+H/2).",
+   "zh": "子命题①：移动窗左半段的左四分之一 Icc A (A+H/4) 上，双因子陈氏表示的正比例下界成立；右四分之一 Icc (A+H/4+1) (A+H/2) 上同样成立。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fdae10a3b2c4f8bef15ac279",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "representations",
+  "points": 73,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2fa77af6afcf9414b5dbd532",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-670f9d4e3ff2b80ff35d23ed 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-670f9d4e3ff2b80ff35d23ed"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-688449931307bb674ac649ab",
+  "plain_statement": {
+   "en": "Missed-window cap (analytic input): for every sufficiently large even n, among the nonzero shifts e with 2^(2e) ≤ n, the number of shifts for which n - 2^e is not a sum of two primes in the central window, plus one, is at most the total number of such shifts.",
+   "zh": "未命中窗计数（解析输入）：对每个充分大的偶数 n，在满足 2^(2e) ≤ n 的非零移位 e 中，使 n − 2^e 不是中心窗内两素数之和的 e 的个数加一不超过移位总数。"
+  },
+  "track": "exceptions",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-747e71be98b0d6d3ee1e6e78",
+  "plain_statement": {
+   "en": "Bound failures simultaneously on a finite grid using prime pairs robust over each cell.",
+   "zh": "在有限的网格区间上寻找同一对素数，对整个区间保留取整余量，并控制失败目标数。"
+  },
+  "track": "representations",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c05e7211af2d1ce8a16775b2",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-670f9d4e3ff2b80ff35d23ed 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-670f9d4e3ff2b80ff35d23ed"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c7e3c25253c2cce33a2c27dc",
+  "plain_statement": {
+   "en": "Adding the two bounds gives the parent bound on Icc (A+H/2+1) (A+H).",
+   "zh": "两段下界相加即得父命题在 Icc (A+H/2+1) (A+H) 上的正比例下界。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c82fd8b0e28f605f71c35b03",
+  "plain_statement": {
+   "en": "Child 1: the positive-proportion lower bound holds on Icc (A+H/2+1) (A+3H/4); likewise on Icc (A+3H/4+1) (A+H).",
+   "zh": "子命题①：移动窗右半段的左四分之一 Icc (A+H/2+1) (A+3H/4) 上，双因子陈氏表示的正比例下界成立；右四分之一 Icc (A+3H/4+1) (A+H) 上同样成立。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d2e3ef75d330d30e19ef5261",
+  "plain_statement": {
+   "en": "Small exponent regime: positive exponents at most one quarter.",
+   "zh": "小指数区：正指数不超过四分之一。"
+  },
+  "track": "vaughan-bilinear",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f0990577344d009d796adca5",
+  "plain_statement": {
+   "en": "Uniform power-saving exceptional bound across admissible dyadic least-factor shells (2^k, 2^(k+1)] with 2*X < (2^k)^3 and 16*(2^k)^2 <= X, giving at least c*n/(log n)^4 representations per shell outside X^(1-delta) even targets.",
+   "zh": "对每个满足 2X < 2^(3k) 且 16·2^(2k) ≤ X 的二进因子壳 (2^k, 2^(k+1)]，两侧半素数最小素因子同落在该壳内的反射表示数达到 c·n/(log n)^4，例外偶目标数具一致幂节省 X^(1-δ)。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 72,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2ca74de9a32202abc43f0b8e",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-d0712c4ca43248f8e8510a7f 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-d0712c4ca43248f8e8510a7f"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-38737a866eebc7672d7c8289",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-d0712c4ca43248f8e8510a7f 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-d0712c4ca43248f8e8510a7f"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-732c7de4d430495dae9e7b88",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-78e841ed28bd951f92c5ae28",
+  "plain_statement": {
+   "en": "Child 2: the same holds on Ico (2b^k/3) (b^k); combining yields the parent.",
+   "zh": "子命题②：右半 Ico (2b^k/3) (b^k) 上同样成立，合并即得父命题。"
+  },
+  "track": "exceptions",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7a0b5dc602067611a2be9e5c",
+  "plain_statement": {
+   "en": "Child 1: on the left half Ico (b^k/3) (2b^k/3) of the remainder, the central-Chen exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：其余部分的左半 Ico (b^k/3) (2b^k/3) 上，中心陈例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-dc6eb751d12903f66db0d99d",
+  "plain_statement": {
+   "en": "The frozen absolute Chebyshev psi bound, plus a redundant condition already implied by 10^6 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 绝对值上界，附加已由 10^6 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ec5373998ab90738f001bf49",
+  "plain_statement": {
+   "en": "Small range: with the same leading hypotheses, for every x4 at most 1, the remaining conditions hold.",
+   "zh": "小范围：前置条件不变，对每个不超过 1 的 x4，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 71,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-226b3030f3b5d4f9e99f2f2f",
+  "plain_statement": {
+   "en": "Child 1: on the left half Ico (b^k/3) (2b^k/3) of the unbalanced family's remainder, the exception count is at most C*(1+|S1|)^(1-delta).",
+   "zh": "子命题①：不平衡族其余部分的左半 Ico (b^k/3) (2b^k/3) 上，例外计数 ≤ C·(1+|S₁|)^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 70,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6c244478ba4713d1c83341a3",
+  "plain_statement": {
+   "en": "On [10^12, 10^15] the same one-sided bound holds.",
+   "zh": "[10^12, 10^15] 上同一单侧误差界成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 70,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-de24e9a68bdd761cdbbb797f",
+  "plain_statement": {
+   "en": "Child 2: the same holds on Ico (2b^k/3) (b^k); combining yields the parent.",
+   "zh": "子命题②：右半 Ico (2b^k/3) (b^k) 上同样成立，合并即得父命题。"
+  },
+  "track": "exceptions",
+  "points": 70,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-29a8d5f040854d5918f0232a",
+  "plain_statement": {
+   "en": "On (10^17, 10^19] the same one-sided bound holds.",
+   "zh": "ψ 单侧误差在 (10^17, 10^19] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 68,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-74d80f4a3dc6aafad15e1b2b",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi upper bound, plus a redundant condition already implied by 10^12 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 上界，附加已由 10^12 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 68,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-deb9d32d046dbefdd6e85339",
+  "plain_statement": {
+   "en": "On (10^15, 10^17] the one-sided psi error stays at most 0.94 sqrt(x).",
+   "zh": "ψ 单侧误差在 (10^15, 10^17] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 68,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-eee0394c2e39efc1c2d6ab16",
+  "plain_statement": {
+   "en": "Same upper bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一上界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 68,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3e68ee284d0a81171f0e3246",
+  "plain_statement": {
+   "en": "For the even targets congruent to 34 modulo 64: some origin works so every such even at or above it is a sum of two primes and six positive powers of two.",
+   "zh": "模 64 余 34 的偶目标：存在起点，使每个不小于它的 64k+34 型偶数可表为两个素数与六个二的正整数次幂之和。"
+  },
+  "track": "exceptions",
+  "points": 67,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c167e689eb22320c937bfae5",
+  "plain_statement": {
+   "en": "Bound the explicit prime-pair difference sum for truncated two-power shifts with a fixed second-moment margin above half-density.",
+   "zh": "对奇素数和截断的两个二幂之和，证明显式素数对差分和留下足够的二阶矩余量，使支撑密度超过二分之一。"
+  },
+  "track": "exceptions",
+  "points": 67,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ebb9a168e09321ccec8c0966",
+  "plain_statement": {
+   "en": "For the even targets congruent to 2 modulo 64: some origin works so every such even at or above it is a sum of two primes and six positive powers of two.",
+   "zh": "模 64 余 2 的偶目标：存在起点，使每个不小于它的 64k+2 型偶数可表为两个素数与六个二的正整数次幂之和。"
+  },
+  "track": "exceptions",
+  "points": 67,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f35d042ffe0305daab1fa37a",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH choose a permitted degree for which the von Mangoldt integral exceeds its constant-weight integer model minus one fifth of the even target.",
+   "zh": "在狄利克雷广义黎曼假设下，选取一个允许次数，使冯·曼戈尔特全圆积分与同次数整数模型之差严格大于偶数目标的负五分之一。"
+  },
+  "track": "linnik-all-range",
+  "points": 67,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4361ff992d31bc4f4a13b8ba",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-c953f0ffeb2e09fe1734a5e7 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-c953f0ffeb2e09fe1734a5e7"
+  },
+  "track": "exceptions",
+  "points": 66,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-da86c6975c3b1771d17229bb",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-c953f0ffeb2e09fe1734a5e7 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-c953f0ffeb2e09fe1734a5e7"
+  },
+  "track": "exceptions",
+  "points": 66,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4a4e36f7301bc22117e3783f",
+  "plain_statement": {
+   "en": "Small range: with the same leading hypotheses, for every x3 at most 1, the remaining conditions hold.",
+   "zh": "小范围：前置条件不变，对每个不超过 1 的 x3，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 65,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a1248a6739ff03b25f2e5ef3",
+  "plain_statement": {
+   "en": "On [10^9, 2*10^9] the psi error stays at most 0.94 sqrt(x).",
+   "zh": "ψ 误差在 [10^9, 2·10^9] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 65,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ca9714688ff12ce532bcaf58",
+  "plain_statement": {
+   "en": "Discrete integer-grid reciprocal-prime lower bound above 10^19: given the two logarithmic threshold certificates, the log-log main term plus the Meissel-Mertens constant (Euler-Mascheroni constant plus the prime series) minus 2964e-9 over the log is at most the sum of the reciprocals of all primes below that integer.",
+   "zh": "整数网格上（大于 10^19）的素数倒数和离散下界：在两条对数阈值证书成立的前提下，对数-对数主项加上梅塞尔-梅滕斯常数（欧拉-马歇罗尼常数加素数级数）再减去 2964e-9 除以对数，不超过小于该整数的全体素数的倒数之和。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 65,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e0f92eddedbf41b203fbb733",
+  "plain_statement": {
+   "en": "On [2*10^9, 3*10^9] the same bound holds.",
+   "zh": "ψ 误差在 [2·10^9, 3·10^9] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 65,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-09cef3d71e75e20fbbb206ce",
+  "plain_statement": {
+   "en": "For x > 2 with log x at least 3000, psi(x) - x is at least -8.75e-7 x / log x (explicit PNT lower bound for psi, e.g. Platt-Trudgian 2021, Theorem 1).",
+   "zh": "当 x > 2 且 log x ≥ 3000 时，ψ(x) − x ≥ −8.75e-7·x/log x（显式素数定理的 ψ 下界，可引用 Platt–Trudgian 2021 定理 1）。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a6e50b492bf9a8829d1790f1",
+  "plain_statement": {
+   "en": "On (3*10^9, 6*10^9] the psi error stays at most 0.94 sqrt(x).",
+   "zh": "ψ 误差在 (3·10^9, 6·10^9] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b5d93e724e331801cf5f4a53",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-74d80f4a3dc6aafad15e1b2b 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-74d80f4a3dc6aafad15e1b2b"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-bf45fabd0b83a6587310b175",
+  "plain_statement": {
+   "en": "On [6*10^9, 10^10] the same bound holds.",
+   "zh": "ψ 误差在 [6·10^9, 10^10] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d93fefa9679d7e614ea9d7f6",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-74d80f4a3dc6aafad15e1b2b 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-74d80f4a3dc6aafad15e1b2b"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f5ffa86889722aca4e7fc6a4",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH, for every high even N find a degree d from 7 to 10 whose circle-method integral for the von Mangoldt exponential sum and Fejer-3 polynomial has real part strictly exceeding N over 500.",
+   "zh": "在 Dirichlet GRH 下，对每个高区偶数 N 找到 7 至 10 中的阶数 d，使 von Mangoldt 指数和与 Fejer-3 多项式的圆法积分实部严格超过 N 除以 500。"
+  },
+  "track": "linnik-all-range",
+  "points": 64,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-148636cab4296510a97f5a42",
+  "plain_statement": {
+   "en": "Small range: with the same leading hypotheses, for every x3 at most 1, the remaining conditions hold.",
+   "zh": "小范围：前置条件不变，对每个不超过 1 的 x3，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 63,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-48002c4e26b33cda70cc7bdf",
+  "plain_statement": {
+   "en": "On [10^8, 10^9] the psi error is at most 0.94 sqrt(x) and x >= 0.",
+   "zh": "[10^8, 10^9] 上 ψ 误差不超过 0.94√x 且 x ≥ 0。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 63,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a48869ceee23c3f6d0b5034a",
+  "plain_statement": {
+   "en": "The same conclusion holds on [10^9, 10^10].",
+   "zh": "[10^9, 10^10] 上同一结论成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 63,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a897910265227402b63b2351",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 63,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-08bbf2b4f52e4653f557b310",
+  "plain_statement": {
+   "en": "Bound the full-length sum at denominators that have violated the cubic logarithmic bound and are divisible by the largest initial prime product at most N to the power eta/3.",
+   "zh": "只在曾超过显式三次对数界的分母上证明满长度估计，并要求分母被不超过 N 的 η/3 次方的最大连续素数乘积整除。"
+  },
+  "track": "vaughan-bilinear",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3e3d138ed5333e89de49183e",
+  "plain_statement": {
+   "en": "Small range: with the same leading hypotheses, for every x3 at most 1, the remaining conditions hold.",
+   "zh": "小范围：前置条件不变，对每个不超过 1 的 x3，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-50afa43026d4de57423f3457",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-c14b9bc500dd29d540343781 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-c14b9bc500dd29d540343781"
+  },
+  "track": "exceptions",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-567529a09a6b61dbb8f3643e",
+  "plain_statement": {
+   "en": "Small range: with the same leading hypotheses, for every x4 at most 1, the remaining conditions hold.",
+   "zh": "小范围：前置条件不变，对每个不超过 1 的 x4，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-75a9244d2cfbb2f46f5db6b7",
+  "plain_statement": {
+   "en": "The same conclusion holds on [10^14, 10^19].",
+   "zh": "[10^14, 10^19] 上同一结论成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-8156daaade8bff544b80e442",
+  "plain_statement": {
+   "en": "On [10^10, 10^14] the one-sided lower bound for psi holds and x >= 0.",
+   "zh": "[10^10, 10^14] 上 ψ 的单侧下界成立且 x ≥ 0。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ab9189870344560559764860",
+  "plain_statement": {
+   "en": "The frozen Chebyshev psi lower bound, plus a redundant condition already implied by 10^6 ≤ x1.",
+   "zh": "冻结的 Chebyshev psi 下界，附加已由 10^6 ≤ x1 蕴含的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b3183652d68724342e7abcdc",
+  "plain_statement": {
+   "en": "Same lower bound, plus the redundant condition 0 ≤ x1.",
+   "zh": "同一下界，附加 0 ≤ x1 的冗余条件。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-ce85517f98c69c428f269c25",
+  "plain_statement": {
+   "en": "Residual range e^100 < x with log x <= 132: the same explicit lower bound log log x + B - 2964e-9/log x holds.",
+   "zh": "剩余段 e^100 < x 且 log x ≤ 132 上, 同一显式下界 log log x + B - 2964e-9/log x 成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d4dc647be1a60d5c39f7d45a",
+  "plain_statement": {
+   "en": "Analytic input: for every sufficiently large even N > 1000, the number of admissible pairs (p, a) with p prime, every exponent at most N, and N - (p + sum i, 2^(a_i+1)) prime is positive; this is the circle-method positivity of the weighted representation count.",
+   "zh": "解析输入：每个充分大的偶数 N > 1000 的可容许 (p, a) 对数（p 素、指数不超过 N、N−(p+Σ2^(a_i+1)) 为素数）为正；即圆法给出的加权表示数正性。"
+  },
+  "track": "minor-truncation",
+  "points": 62,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3e46b1db95963f6889342301",
+  "plain_statement": {
+   "en": "Obtain the paper's weighted two-Chen convolution lower bound on dyadic target intervals, retaining prime powers and the eleventh-root roughness cutoff.",
+   "zh": "将论文的陈素数加权卷积下界表成双倍区间形式，保留素数幂及至少十一分之一次幂的因子截点。"
+  },
+  "track": "exceptions",
+  "points": 61,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-8ee887b3d92e71b72a9fbd09",
+  "plain_statement": {
+   "en": "Prove the one-sided lower bound x - Chebyshev.psi x <= 0.94 * sqrt x for 10^10 <= x <= 10^12.",
+   "zh": "在 10^10 <= x <= 10^12 上证明 Chebyshev psi 误差的单侧下界：x - psi(x) <= 0.94 * sqrt(x)。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 61,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-22aed19b8753c4a56f8383c6",
+  "plain_statement": {
+   "en": "On (10^8, 5*10^8] the psi error is at most 0.94 sqrt(x) and x >= 0.",
+   "zh": "(10^8, 5·10^8] 上 ψ 误差不超过 0.94√x 且 x ≥ 0。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 60,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-26791a58b7d33dd6ff7db599",
+  "plain_statement": {
+   "en": "The same conclusion holds on [5*10^8, 10^9].",
+   "zh": "[5·10^8, 10^9] 上同一结论成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 60,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2d4f89f7c7714c9e23bdd031",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-a2a55ce928759fea1d1b2800 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-a2a55ce928759fea1d1b2800"
+  },
+  "track": "exceptions",
+  "points": 60,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-40d99a48fcac91f97e1ad6e0",
+  "plain_statement": {
+   "en": "Among those same screened candidates, the eventual count with a nonprime complement is at most (11/10)n/log² n.",
+   "zh": "在同一筛余集合中，互补数非素的候选最终至多有 (11/10)n/log² n 个。"
+  },
+  "track": "odd-character-interference",
+  "points": 60,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-707f338189c03ef34cea0b1b",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-d672419f9e282600afbd1725 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-d672419f9e282600afbd1725"
+  },
+  "track": "exceptions",
+  "points": 60,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-270e6b9b47fa19268b26ef00",
+  "plain_statement": {
+   "en": "Axler (2018, INTEGERS 18, A52, Prop. 7), right inequality (stated for x >= 46909074), specialised to x > 10^15: the sum of 1/p over p <= x is at most log log x + B + 1/(20 log^3 x) + 3/(16 log^4 x).",
+   "zh": "Axler (2018, INTEGERS 18, A52, 命题 7) 右半不等式 (原文对 x ≥ 46909074 成立) 在 x > 10^15 上的特例: 素数倒数和 (p ≤ x) 不超过 log log x + B 加上 1/(20 log^3 x) + 3/(16 log^4 x)。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 59,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-4254a37fe4d0e17c3e4053b7",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 999999, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 999999 的 x1，结论的其余条件成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 59,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6a8d082f4b2ef19ba4b06a38",
+  "plain_statement": {
+   "en": "Under Dirichlet GRH some permitted degree has full von Mangoldt integral minus its centered arc contribution strictly greater than -N/3000.",
+   "zh": "在狄利克雷广义黎曼假设下，证明某个允许次数的冯·曼戈尔特全圆积分减去中心弧贡献严格大于 −N/3000。"
+  },
+  "track": "linnik-all-range",
+  "points": 59,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b3dbd833b3b9ff4ba6387037",
+  "plain_statement": {
+   "en": "On [10^12, 10^14] the same bound holds.",
+   "zh": "ψ 误差在 [10^12, 10^14] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 59,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-f54041dccb0b9d408546aabf",
+  "plain_statement": {
+   "en": "Residual range 10^15 < x with log x <= 88: the same explicit upper bound log log x + B + 6836e-9/log x holds.",
+   "zh": "剩余段 10^15 < x 且 log x ≤ 88 上, 同一显式上界 log log x + B + 6836e-9/log x 成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 59,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0cef4a41363f1e5eb3243203",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-8ee887b3d92e71b72a9fbd09 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-8ee887b3d92e71b72a9fbd09"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 58,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7e889d869dcf05813a013ede",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-c02ebd2f4253e25057ede0af 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-c02ebd2f4253e25057ede0af"
+  },
+  "track": "exceptions",
+  "points": 58,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c27cac43f8f4bdd17e27ee6b",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-8ee887b3d92e71b72a9fbd09 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-8ee887b3d92e71b72a9fbd09"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 58,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-07cd93410c387c2be5158b25",
+  "plain_statement": {
+   "en": "Bound the long-long convolution only at cubic-log exceptional denominators divisible by the prescribed primorial, when the target width is below N to the four-fifths.",
+   "zh": "在有三次对数例外且满足素数乘积整除条件的分母上，只需控制目标宽度小于 N 的四分之五次幂时的长因子双重和。"
+  },
+  "track": "vaughan-bilinear",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-2be3cf85fa560999dc880e00",
+  "plain_statement": {
+   "en": "Bound the other half of the budget for the same masked long-prime band outside those mixed-width arcs.",
+   "zh": "保留相同的频带、高度范围和原掩膜，限制到混合宽度弧外并取得另一半预算。"
+  },
+  "track": "minor-truncation",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5921bbd0398b3a5d8a3ff7fb",
+  "plain_statement": {
+   "en": "Long window regime (x3 <= 2*x4): the window length is at least an eighth of the target, and the odd numbers of the upper quarter that are uniquely a prime plus a power of two keep a positive share.",
+   "zh": "长窗区（x3 ≤ 2·x4）：窗口长度至少为目标的八分之一，右上四分之一内被唯一表示为素数加二幂的奇数占正比例。"
+  },
+  "track": "exceptions",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-656a6caa09625d69e11d0884",
+  "plain_statement": {
+   "en": "On [10^14, 10^17] the psi error stays at most 0.94 sqrt(x).",
+   "zh": "ψ 误差在 [10^14, 10^17] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-af0d074031086752032a39c8",
+  "plain_statement": {
+   "en": "Short window regime (2*x4 < x3 <= x4^2): the window length is below an eighth of the target, and the odd numbers of the upper quarter that are uniquely a prime plus a power of two still keep a positive share.",
+   "zh": "短窗区（2·x4 < x3 ≤ x4^2）：窗口长度小于目标的八分之一，右上四分之一内被唯一表示的奇数仍占正比例。"
+  },
+  "track": "exceptions",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-b6d76c238037b44b1f695498",
+  "plain_statement": {
+   "en": "On [10^17, 10^19] the same bound holds.",
+   "zh": "ψ 误差在 [10^17, 10^19] 上不超过 0.94√x。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 57,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-19f1c98ff690e706a6948d0c",
+  "plain_statement": {
+   "en": "The real part of the sqrt-modulus extended arc-band integral is o(n): |Re J| <= e*n/2 for all even n >= N.",
+   "zh": "该平方根模数扩展弧带积分的实部是 o(n)：对每个 e>0 存在 N，使所有偶数 n≥N 满足 |Re J| ≤ e·n/2。"
+  },
+  "track": "frontier-grh-and-zero-chains",
+  "points": 56,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6",
+  "plain_statement": {
+   "en": "For every odd modulus 3 ≤ m ≤ 52 and every reduced class, the progression psi error on [10^10, 10^12] is at most 4 sqrt(x).",
+   "zh": "对奇模 3 ≤ m ≤ 52 的每个既约剩余类, 在 [10^10, 10^12] 上算术级数 psi 误差至多 4 sqrt(x)。"
+  },
+  "track": "representations",
+  "points": 56,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-39895fb7294b6d0ad3497467",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-dc6eb751d12903f66db0d99d 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-dc6eb751d12903f66db0d99d"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 56,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-a489e9bdd5f9cc9500c3ab77",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-dc6eb751d12903f66db0d99d 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-dc6eb751d12903f66db0d99d"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 56,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-bd8043d6b2aac086e6d35c03",
+  "plain_statement": {
+   "en": "The lower range: for any cut point X and every x with 10^12 ≤ x < X, the absolute overall psi error stays within x/(10080·log x).",
+   "zh": "前段区间：对任意切点 X 与 10^12 ≤ x < X 的全部 x，整体 ψ 误差绝对值不超过 x/(10080·log x)。"
+  },
+  "track": "representations",
+  "points": 56,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-3b94f6d8541dd1b6c18f38d5",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-2157a709fa0b3dc3b1657a59 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-2157a709fa0b3dc3b1657a59"
+  },
+  "track": "representations",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6f930585e7c0d5b880117fb1",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-4d8a6ad934837754ddc97001 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-4d8a6ad934837754ddc97001"
+  },
+  "track": "exceptions",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7338603303a35ca279417c7a",
+  "plain_statement": {
+   "en": "Discrete integer-grid reciprocal-prime lower bound above e to the 100 and up to the ceiling of e to the 1500: given the right-endpoint bound and the two logarithmic threshold certificates, the log-log main term plus the Meissel-Mertens constant (Euler-Mascheroni constant plus the prime series) minus 2964e-9 over the log is at most the sum of the reciprocals of all primes below that integer.",
+   "zh": "整数网格上（大于 e 的 100 次方且不超过 e 的 1500 次方的上取整）的素数倒数和离散下界：在右端点界与两条对数阈值证书成立的前提下，对数-对数主项加上梅塞尔-梅滕斯常数（欧拉-马歇罗尼常数加素数级数）再减去 2964e-9 除以对数，不超过小于该整数的全体素数的倒数之和。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-8e2288900462483d83978c86",
+  "plain_statement": {
+   "en": "On (10^9, 5*10^9] the psi error is at most 0.94 sqrt(x) and x >= 0.",
+   "zh": "(10^9, 5·10^9] 上 ψ 误差不超过 0.94√x 且 x ≥ 0。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c28af1d91279e1358a0e7865",
+  "plain_statement": {
+   "en": "For every odd modulus 3 ≤ m ≤ 52 and every reduced class, the progression psi error on [8·10^9, 10^10] is at most 4 sqrt(x).",
+   "zh": "对奇模 3 ≤ m ≤ 52 的每个既约剩余类, 在 [8·10^9, 10^10] 上算术级数 psi 误差至多 4 sqrt(x)。"
+  },
+  "track": "representations",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-d62a771143b1a1050296f08b",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-2157a709fa0b3dc3b1657a59 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-2157a709fa0b3dc3b1657a59"
+  },
+  "track": "representations",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e52d4b4893257a7012912e88",
+  "plain_statement": {
+   "en": "The same conclusion holds on [5*10^9, 10^10].",
+   "zh": "[5·10^9, 10^10] 上同一结论成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 55,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-52edcf1dca22b6c58a1ac931",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 54,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-62fe5a183103a1c9137fbcf6",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 54,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-7f7b707decf8962ddfef1773",
+  "plain_statement": {
+   "en": "Almost-sure exponential-weight decay on disjoint consecutive square blocks: at some fixed positive intensity, almost surely every sufficiently large block (k^2, (k+1)^2] has even-target sum of exp(-r) at most B*(2k+1)/(log(k^2))^3, reducing the two-parameter sliding window family to a countable disjoint block sequence suitable for Borel-Cantelli.",
+   "zh": "不相交平方块上的几乎必然指数权衰减：存在固定正强度，使几乎必然对所有充分大的 k，相邻平方数块 (k^2, (k+1)^2] 内偶目标的 exp(-r) 总和不超过常数倍 (2k+1)/(log(k^2))^3，从而将滑动双参数短窗族归约为可对单指标 k 施加 Borel-Cantelli 引理的可数不相交块序列。"
+  },
+  "track": "exceptions",
+  "points": 54,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1f7e2a1b7d8b31f2a6a70542",
+  "plain_statement": {
+   "en": "Analytic input: among the central rough candidates the part with p <= N/2 whose complement has exactly three prime factors is at most three twentieths of the actual candidate count (equivalently 20 * count <= 3 * candidate count).",
+   "zh": "解析输入：中央粗糙候选中 p <= N/2 且补数恰为三个素因子之积的那部分，至多占实际候选数的 3/20（等价地 20*计数 <= 3*候选数）。"
+  },
+  "track": "rough-fifth-parity",
+  "points": 53,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-27f36c4f22df049dac753b0b",
+  "plain_statement": {
+   "en": "Analytic input: the part of the same set with p > N/2 is at most three twentieths of the actual candidate count.",
+   "zh": "解析输入：同一集合中 p > N/2 的那部分至多占实际候选数的 3/20。"
+  },
+  "track": "rough-fifth-parity",
+  "points": 53,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-38e4606221aa5fbbf72ce52d",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 53,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-c5fbdf9fa1aecf81f6a555c8",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-ea2aa443fbc100c13158fab1 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-ea2aa443fbc100c13158fab1"
+  },
+  "track": "exceptions",
+  "points": 53,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cd315a96cb913a3f0fd857f8",
+  "plain_statement": {
+   "en": "On [10^10, 10^12], if x1 is nonnegative then x1 - psi(x1) <= 0.94 sqrt(x1).",
+   "zh": "在 [10^10, 10^12] 上，若 x1 非负，则 x1 − ψ(x1) ≤ 0.94√x1。"
+  },
+  "track": "explicit-sieve-analytic-inputs",
+  "points": 53,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0e308568b8134c2df0347e20",
+  "plain_statement": {
+   "en": "Long moving windows: when H is at least N^(697/800), the same sieve lower bound holds for every start A with 2A at most N and A+H at most N; here the window does not start at zero, so a short-interval Bombieri-Vinogradov theorem is needed.",
+   "zh": "长移动窗口：当 H ≥ N^(697/800) 时，对每个满足 2A ≤ N 且 A+H ≤ N 的起点 A，同一筛下界成立；窗口不从零开始，需要短区间型 Bombieri–Vinogradov 定理。"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-1950b22ced1402a34e435e9e",
+  "plain_statement": {
+   "en": "Large range: for every x1 above 0, the remaining conditions hold.",
+   "zh": "大范围：对每个大于 0 的 x1，结论的其余条件成立。"
+  },
+  "track": "exceptions",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-6cdb76c0b24e169b265a3cb3",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-48996f71fa6b527989d29f48 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-48996f71fa6b527989d29f48"
+  },
+  "track": "representations",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-73801ada8ad2deaa77516515",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-9e510890f78b98c699cd88c9 的拆题前提 1/2",
+   "en": "Premise 1/2 of a cut of L-goldbach-cut-9e510890f78b98c699cd88c9"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-89adcbc1abd237fddab23d1d",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-9e510890f78b98c699cd88c9 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-9e510890f78b98c699cd88c9"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-cba325a2a2a11ef92588be0d",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-48996f71fa6b527989d29f48 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-48996f71fa6b527989d29f48"
+  },
+  "track": "representations",
+  "points": 52,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-097420353020d867d3bc0bf2",
+  "plain_statement": {
+   "en": "The large-modulus range: for 31 ≤ q ≤ 105 and coprime residues, the absolute psi error on the progression stays within x/(10080·log x).",
+   "zh": "较大模数段：对 31 ≤ q ≤ 105 的互素剩余类，AP 上的 ψ 误差绝对值不超过 x/(10080·log x)。"
+  },
+  "track": "representations",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-0985a54b8ef8a3f5c27a5b0e",
+  "plain_statement": {
+   "en": "Odd index regime (x2 is not of the form 2k): then 2*x2^6 is exactly 2 modulo 4 and the remainder treatment takes the other route.",
+   "zh": "奇指标区（x2 不能写成 2k）：此时 2*x2^6 恰为 2 模 4，余项处理走另一条路线。"
+  },
+  "track": "exceptions",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-396efec22160e2071837e2fc",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-c8d70b2db725a7550a998aa7 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-c8d70b2db725a7550a998aa7"
+  },
+  "track": "farey-inverse-sieve",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-542bae00725d439490d5f9a7",
+  "plain_statement": {
+   "en": "The small-modulus range: for 3 ≤ q ≤ 30 and coprime residues, the absolute psi error on the progression stays within x/(10080·log x).",
+   "zh": "小模数段：对 3 ≤ q ≤ 30 的互素剩余类，AP 上的 ψ 误差绝对值不超过 x/(10080·log x)。"
+  },
+  "track": "representations",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5da6bbecb8909429b8c797c3",
+  "plain_statement": {
+   "en": "Child 2: the same bound holds on Icc (X+H/8+1) (X+H/4).",
+   "zh": "子命题②：其余 Icc (X+H/8+1) (X+H/4) 上同一计数 ≤ (1/8)·H^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e0263c8991518850ae2d4a45",
+  "plain_statement": {
+   "zh": "L-goldbach-cut-4a6a74cea6a44b6b11720817 的拆题前提 2/2",
+   "en": "Premise 2/2 of a cut of L-goldbach-cut-4a6a74cea6a44b6b11720817"
+  },
+  "track": "finite-rfc-third",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-e8a195ae5e658b33d155a82f",
+  "plain_statement": {
+   "en": "Child 1: on the left half Icc X (X+H/8) of the short-window left quarter, the double-Chen exception count is at most (1/8)*H^(1-delta).",
+   "zh": "子命题①：短窗左四分之一段的左半 Icc X (X+H/8) 上，双陈例外计数 ≤ (1/8)·H^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-fe21c58e76d602d603ac80b6",
+  "plain_statement": {
+   "en": "Even index regime (x2 is of the form 2k): then 2*x2^6 is divisible by 4, so the modulus structure of the sieve differs from the odd index regime and it has to be handled on its own.",
+   "zh": "偶指标区（x2 能写成 2k）：此时 2*x2^6 被 4 整除，筛法的模数结构与奇指标区不同，需要单独处理。"
+  },
+  "track": "exceptions",
+  "points": 51,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-5ac3417ecdaa0c4bd590ff83",
+  "plain_statement": {
+   "en": "Child 2: the same bound holds on Icc (X+X/8+1) (X+X/4).",
+   "zh": "子命题②：其余 Icc (X+X/8+1) (X+X/4) 上同一计数 ≤ (1/8)·X^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 50,
+  "active_claims": 0,
+  "pending_verifications": 0
+ },
+ {
+  "id": "L-goldbach-cut-851df565b283c77a90379bca",
+  "plain_statement": {
+   "en": "Child 1: on the left half Icc X (X+X/8) of the two-factor window's left quarter, the exception count is at most (1/8)*X^(1-delta).",
+   "zh": "子命题①：双因子窗左四分之一段的左半 Icc X (X+X/8) 上，例外计数 ≤ (1/8)·X^(1−δ)。"
+  },
+  "track": "exceptions",
+  "points": 50,
+  "active_claims": 0,
+  "pending_verifications": 0
+ }
+]
