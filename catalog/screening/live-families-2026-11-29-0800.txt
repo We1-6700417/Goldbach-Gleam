@@ -1,0 +1,546 @@
+tasks 1005, families 879
+
+== families with >= 2 members: size, depth range, members (numbers in the statement)
+-- family size 13  depth [2, 3, 4]  track explicit-sieve-analytic-inputs  skeleton 93 chars
+   ∀ (x1 : ℝ), (# : ℝ) ^ (# : ℕ) ≤ x1 → x1 ≤ (# : ℝ) ^ (# : ℕ) → Chebyshev.psi x1 - x1 ≤ # * √x1
+   L-goldbach-cut-a93f61f6c3eb4d1d76468480        d=2 pts=117 claims=0 live=2 takes=True nums=['10', '6', '10', '10', '0.94']
+   L-goldbach-cut-c68c5d2627c08d3935572c5c        d=2 pts=112 claims=0 live=1 takes=True nums=['10', '10', '10', '19', '0.94']
+   L-goldbach-cut-16e69cc98eb5e79078b13618        d=3 pts=106 claims=0 live=1 takes=True nums=['10', '6', '10', '8', '0.94']
+   L-goldbach-cut-2118c34df6241d5a6027e038        d=3 pts=92 claims=0 live=1 takes=True nums=['10', '10', '10', '14', '0.94']
+   L-goldbach-cut-2e9a920ef909dde91dceb5be        d=3 pts=105 claims=0 live=0 takes=True nums=['10', '14', '10', '19', '0.94']
+   L-goldbach-cut-5d44a52a20e6fe2d4746b18d        d=3 pts=102 claims=0 live=1 takes=True nums=['10', '8', '10', '9', '0.94']
+   L-goldbach-cut-62a7d6af88024a3646d5edd4        d=3 pts=102 claims=0 live=0 takes=True nums=['10', '9', '10', '10', '0.94']
+   L-goldbach-cut-a288cdcb9b13dd799c31e530        d=3 pts=92 claims=0 live=1 takes=True nums=['10', '14', '10', '17', '0.94']
+   L-goldbach-cut-fb1d3b3602e949b7d39cc64c        d=3 pts=92 claims=0 live=0 takes=True nums=['10', '17', '10', '19', '0.94']
+   L-goldbach-cut-8c02877d14fffa321b17f855        d=4 pts=77 claims=0 live=0 takes=True nums=['10', '12', '10', '14', '0.94']
+   L-goldbach-cut-e0184e7f409fd5939210ad12        d=4 pts=75 claims=0 live=0 takes=True nums=['10', '15', '10', '17', '0.94']
+   L-goldbach-cut-e4c40d6a3d36cc6570746e82        d=4 pts=75 claims=0 live=0 takes=True nums=['10', '14', '10', '15', '0.94']
+   L-goldbach-cut-fc99b64fc4d76bb790caf42c        d=4 pts=77 claims=0 live=0 takes=True nums=['10', '10', '10', '12', '0.94']
+-- family size 9  depth [1, 2, 3]  track explicit-sieve-analytic-inputs  skeleton 95 chars
+   ∀ (x1 : ℝ), (# : ℝ) ^ (# : ℕ) ≤ x1 → x1 ≤ (# : ℝ) ^ (# : ℕ) → |Chebyshev.psi x1 - x1| ≤ # * √x1
+   L-goldbach-cut-0591a6f08ab0a403450af054        d=1 pts=227 claims=0 live=2 takes=True nums=['10', '6', '10', '10', '0.94']
+   L-goldbach-cut-873df04f1331378f9cb3b435        d=1 pts=227 claims=0 live=3 takes=False nums=['10', '10', '10', '19', '0.94']
+   L-goldbach-cut-3034fd8e483ce423767f8842        d=2 pts=74 claims=0 live=0 takes=True nums=['10', '15', '10', '19', '0.94']
+   L-goldbach-cut-7297637066adea8289a754b2        d=2 pts=96 claims=0 live=0 takes=True nums=['10', '6', '10', '8', '0.94']
+   L-goldbach-cut-79e31153082f60dc62ee49b0        d=2 pts=159 claims=0 live=1 takes=True nums=['10', '10', '10', '14', '0.94']
+   L-goldbach-cut-8a0bbbc3f8f71d343d073b03        d=2 pts=71 claims=0 live=0 takes=True nums=['10', '10', '10', '15', '0.94']
+   L-goldbach-cut-8e78ac21647ba04105f97cb2        d=2 pts=96 claims=0 live=0 takes=True nums=['10', '8', '10', '10', '0.94']
+   L-goldbach-cut-b5b9f08cf196c1ca06feef33        d=2 pts=159 claims=0 live=1 takes=True nums=['10', '14', '10', '19', '0.94']
+   L-goldbach-cut-006e54c2a983d9b0016ea6f6        d=3 pts=126 claims=1 live=0 takes=True nums=['10', '10', '10', '12', '0.94']
+-- family size 6  depth [4, 6, 7]  track exceptions  skeleton 208 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → x2 % (# : ℕ) = (# : ℕ) → ∃ (x6 : ℕ) (x7 : ℕ), Nat.Prime x6 ∧ Nat.Prime x7 ∧ ∃ (x8 : Fin (# : ℕ) → ℕ), x2 = x6 + x7 + ∑ x9 : Fin (# : ℕ), (# : ℕ) ^ (x8 x9 + (# : ℕ))
+   L-goldbach-cut-9a3b5e469f7ee569693a77c2        d=4 pts=48 claims=0 live=0 takes=True nums=['4', '0', '6', '6', '2', '1']
+   L-goldbach-cut-d12cfc41af0d20716e1651ac        d=4 pts=48 claims=0 live=1 takes=True nums=['4', '2', '6', '6', '2', '1']
+   L-goldbach-cut-8e22f8057913be06456fe6e8        d=6 pts=42 claims=0 live=0 takes=True nums=['16', '10', '6', '6', '2', '1']
+   L-goldbach-cut-cb2efceaab0c6b10c9ac7c5a        d=6 pts=42 claims=0 live=1 takes=True nums=['16', '2', '6', '6', '2', '1']
+   L-goldbach-cut-51749383e6acd2aa8290d939        d=7 pts=38 claims=0 live=0 takes=True nums=['32', '2', '6', '6', '2', '1']
+   L-goldbach-cut-920fdcf058dd8e3d5e40eeab        d=7 pts=38 claims=0 live=0 takes=True nums=['32', '18', '6', '6', '2', '1']
+-- family size 4  depth [2, 3, 4]  track representations  skeleton 150 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) ^ (# : ℕ) → |∑ x4 ∈ Finset.range (x1 + (# : ℕ)), ArithmeticFunction.vonMangoldt x4 - ↑x1| ≤ (# / # : ℝ) * √↑x1
+   L-goldbach-cut-e8199691f14adfc221677f07        d=2 pts=103 claims=0 live=1 takes=True nums=['8000000000', '10', '12', '1', '94', '100']
+   L-goldbach-cut-04df4eba61dbdc71c27274b7        d=3 pts=87 claims=0 live=1 takes=True nums=['8000000000', '10', '11', '1', '94', '100']
+   L-goldbach-cut-205278aa2a17617033c3bd76        d=4 pts=71 claims=0 live=0 takes=True nums=['50000000000', '10', '11', '1', '94', '100']
+   L-goldbach-cut-2dad397333b0e307623aa420        d=4 pts=70 claims=0 live=0 takes=True nums=['500000000000', '10', '12', '1', '94', '100']
+-- family size 3  depth [1]  track minor-truncation  skeleton 1021 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-00bc78253274b8b844a9cc86        d=1 pts=45 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '4', '2', '288']
+   L-goldbach-cut-56fe4d3c93ba2d0b10e28a6b        d=1 pts=37 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '6', '4', '288']
+   L-goldbach-cut-b3621b01d2715fc74ccb236d        d=1 pts=37 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '6', '2', '288']
+-- family size 3  depth [2, 3]  track representations  skeleton 252 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → x1 ≤ (# : ℕ) → x2 < x1 → x2.Coprime x1 → (# : ℕ) ≤ x3 → ∑ x10 ∈ Finset.range (x3 + (# : ℕ)) with x10 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x10 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((# : ℝ) * Real.log ↑x3)
+   L-goldbach-cut-15e4e6eb57fe3e2ae70f23a0        d=2 pts=100 claims=0 live=1 takes=True nums=['3', '105', '30', '8000000000', '1', '840']
+   L-goldbach-cut-06dcbd3963a8741c19660af3        d=3 pts=82 claims=0 live=0 takes=True nums=['15', '105', '30', '8000000000', '1', '840']
+   L-goldbach-cut-601166c75b136066768c6290        d=3 pts=82 claims=0 live=0 takes=True nums=['3', '105', '15', '8000000000', '1', '840']
+-- family size 3  depth [2]  track exceptions  skeleton 1077 chars
+   have x1 : Finset ℕ := {(# : ℕ), (# : ℕ), (# : ℕ), (# : ℕ), (# : ℕ)}; have x2 : ℕ → ℕ := fun (x2 : ℕ) => if x2 % (# : ℕ) = (# : ℕ) then (# : ℕ) else (# : ℕ); have x3 : ℕ → ℕ := fun (x3 : ℕ) => if x3 % (# : ℕ) = (# : ℕ) then (x3 + (# : ℕ)) / (# : ℕ) else x3 + (# : ℕ); have x4 : ℕ → ℕ → Prop := fun (x4
+   L-goldbach-cut-08d3c0a11e49ee916ab5b458        d=2 pts=19 claims=0 live=0 takes=True nums=['1', '5', '11', '13', '17', '3', '1', '6', '18', '3', '1', '2', '3', '2']
+   L-goldbach-cut-86b6d799c3065a31adef4688        d=2 pts=21 claims=0 live=0 takes=True nums=['1', '5', '11', '13', '17', '3', '1', '6', '18', '3', '1', '2', '3', '2']
+   L-goldbach-cut-86e1e267226dd73312c6c7bf        d=2 pts=21 claims=0 live=0 takes=True nums=['1', '5', '11', '13', '17', '3', '1', '6', '18', '3', '1', '2', '3', '2']
+-- family size 3  depth [1, 2, 3]  track representations  skeleton 263 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → x2 < x1 → x2.Coprime x1 → (# : ℕ) ≤ x3 → x3 ≤ (# : ℕ) ^ (# : ℕ) → |∑ x10 ∈ Finset.range (x3 + (# : ℕ)) with x10 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x10 - ↑x3 / ↑x1.totient| ≤ (# : ℝ) * √↑x3 + Real.log ↑x3
+   L-goldbach-cut-10d8cb571e4f3e4c6642a706        d=1 pts=406 claims=1 live=2 takes=True nums=['3', '105', '8000000000', '10', '12', '1', '4']
+   L-goldbach-cut-6fbd0269e655c6778d9e1985        d=2 pts=349 claims=1 live=3 takes=False nums=['3', '105', '8000000000', '10', '10', '1', '4']
+   L-goldbach-cut-ae6c37084cd335336bd8e620        d=3 pts=94 claims=0 live=0 takes=True nums=['3', '105', '9000000000', '10', '10', '1', '4']
+-- family size 3  depth [1]  track farey-inverse-sieve  skeleton 797 chars
+   let x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => Finset.Icc ((x1 + (# : ℕ)) / (# : ℕ)) ((# : ℕ) * x1 / (# : ℕ)); let x2 : ℕ → ℕ := fun (x2 : ℕ) => ⌊(↑x2 : ℝ) ^ (# / # : ℝ)⌋₊; have x3 : ℕ → Finset ℕ := fun (x3 : ℕ) => Finset.filter Even (Finset.Icc x3 ((# : ℕ) * x3)); let x4 : ℕ → ℕ → Prop := fun (x4 x5 : ℕ)
+   L-goldbach-cut-1c74b0e33c1c59487fbe86f8        d=1 pts=41 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '1', '3', '2', '2', '2', '2', '2', '0', '0', '1']
+   L-goldbach-cut-a8f6d664fa037268d96c4f61        d=1 pts=41 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '1', '3', '2', '2', '2', '2', '2', '0', '0', '1']
+   L-goldbach-cut-ea17c08d27e10cfcfc13db95        d=1 pts=41 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '1', '3', '2', '2', '2', '2', '2', '0', '0', '1']
+-- family size 3  depth [1]  track minor-truncation  skeleton 1146 chars
+   have x1 : ℝ → ℂ := fun (x1 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x1) * Complex.I); have x2 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x2 : ℕ) (x3 : ℕ → ℝ) (x4 : ℝ) => ∑ x5 ∈ Finset.range (x2 + (# : ℕ)), ↑(x3 x5) * x1 (↑x5 * x4); have x3 : ℕ → ℕ := fun (x3 : ℕ) => Nat.log (# : ℕ) (x3 + (# : ℕ)) ^ (# : ℕ); ha
+   L-goldbach-cut-30afb4b4e2999f871e96f46f        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '1', '2', '2', '2', '2', '1', '1', '2']
+   L-goldbach-cut-4145a244a00f4619dd992c45        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '1', '2', '2', '2', '2', '1', '1', '2']
+   L-goldbach-cut-570f5e7be1135fd81a8a3336        d=1 pts=58 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '1', '2', '2', '2', '2', '1', '1', '2']
+-- family size 3  depth [1, 2, 3]  track explicit-sieve-analytic-inputs  skeleton 328 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (# : ℝ) ^ (# : ℕ) < x2 → x2 ≤ (# : ℝ) ^ (# : ℕ) → Real.log (Real.log x2) + x1 - 2964e-# / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.P
+   L-goldbach-cut-45d648a90cb7e15a0716df28        d=1 pts=180 claims=1 live=0 takes=True nums=['1', '1', '1', '10', '8', '10', '12', '9', '1']
+   L-goldbach-cut-afbf366ef0003b16d3e1e0e4        d=2 pts=153 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '12', '10', '15', '9', '1']
+   L-goldbach-cut-3a605e8f2acbb30061fb83c4        d=3 pts=97 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '15', '10', '19', '9', '1']
+-- family size 3  depth [1, 2]  track exceptions  skeleton 493 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.range (x1 ^ x8 / (# : ℕ)) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3} | Even x9 ∧ ¬∃ x10 ∈ Finset.range (x9 + (# : ℕ)), Nat.Prime x10 ∧ 
+   L-goldbach-cut-3bfb838dddd18027cfa60ab9        d=1 pts=79 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '3', '2', '1', '2', '1']
+   L-goldbach-cut-b2410d67fe43eb936546a70f        d=1 pts=58 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '3', '2', '1', '3', '1']
+   L-goldbach-cut-bc1b5d9a4ac7036ca0cf1ffb        d=2 pts=21 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '6', '1', '3', '2', '1', '6', '1']
+-- family size 3  depth [1]  track minor-truncation  skeleton 1500 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-480343520f85fdb7ea16c578        d=1 pts=38 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '1', '2', '2']
+   L-goldbach-cut-b850be577cd3508166a1f84f        d=1 pts=38 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '1', '2', '2']
+   L-goldbach-cut-fa6f9e6a8fc39c32f3d2b332        d=1 pts=60 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '1', '2', '2']
+-- family size 3  depth [1]  track minor-truncation  skeleton 1792 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-49222182386d39ef8dc6a06f        d=1 pts=56 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '1', '2', '2', '2', '2']
+   L-goldbach-cut-b81c690d0518b204cc13d34b        d=1 pts=33 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '1', '2', '2', '2', '2']
+   L-goldbach-cut-ebef0364d7174814abd151af        d=1 pts=33 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '1', '2', '2', '2', '2']
+-- family size 3  depth [1, 2]  track representations  skeleton 246 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → x2 < x1 → x2.Coprime x1 → (# : ℕ) ^ (# : ℕ) ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (# : ℕ)) with x9 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((# : ℝ) * Real.log ↑x3)
+   L-goldbach-cut-d429e7b28059c4a46a93e82e        d=1 pts=406 claims=1 live=3 takes=False nums=['3', '105', '10', '12', '1', '3360']
+   L-goldbach-cut-4965c3c4fedf336e1b44af7d        d=2 pts=110 claims=0 live=0 takes=True nums=['3', '30', '10', '12', '1', '3360']
+   L-goldbach-cut-e20ff8148525ea6221275622        d=2 pts=108 claims=0 live=0 takes=True nums=['31', '105', '10', '12', '1', '3360']
+-- family size 3  depth [1, 2]  track exceptions  skeleton 411 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc x4 (x4 + x4 / (# : ℕ)) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.Prime (x6 - x7) ∧ (x6 
+   L-goldbach-cut-4d5bbdb3f87eb3047bb73a46        d=1 pts=94 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '6', '4', '1', '2', '2', '2', '2', '2', '1']
+   L-goldbach-cut-934cc9cc285f18b3e60c773a        d=1 pts=62 claims=0 live=1 takes=True nums=['0', '1', '0', '3', '6', '4', '1', '2', '2', '2', '2', '2', '1']
+   L-goldbach-cut-8be98c1999ef2e915efe322b        d=2 pts=35 claims=0 live=0 takes=True nums=['0', '1', '0', '6', '6', '4', '1', '2', '2', '2', '2', '2', '1']
+-- family size 3  depth [1, 2, 3]  track minor-truncation  skeleton 1000 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-722ab0786297ac8fa4092766        d=1 pts=176 claims=0 live=1 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '10', '12', '288']
+   L-goldbach-cut-546f72845d950eebca16af53        d=2 pts=125 claims=0 live=1 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '10', '24', '288']
+   L-goldbach-cut-5849cb4f8bb999baaae4abf3        d=3 pts=88 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '10', '30', '288']
+-- family size 3  depth [1]  track representations  skeleton 225 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → x2 % (# : ℕ) = (# : ℕ) → ∃ (x6 : ℕ) (x7 : ℕ), Nat.Prime x6 ∧ Nat.Prime x7 ∧ (# : ℕ) * x6 ≤ (# : ℕ) * x2 ∧ (# : ℕ) * x2 ≤ (# : ℕ) * x6 ∧ |(↑x6 : ℤ) + (↑x7 : ℤ) - (↑x2 : ℤ)| ≤ (# : ℤ)
+   L-goldbach-cut-586f88a31fda3e961e000440        d=1 pts=217 claims=0 live=0 takes=True nums=['6', '4', '3', '2', '2', '6', '2']
+   L-goldbach-cut-95d01ddad63a110d63484440        d=1 pts=217 claims=0 live=0 takes=True nums=['6', '2', '3', '2', '2', '6', '2']
+   L-goldbach-cut-c2aabd276da2171adc65041a        d=1 pts=217 claims=0 live=0 takes=True nums=['6', '0', '3', '2', '2', '6', '2']
+-- family size 3  depth [1]  track representations  skeleton 236 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → x2 < x1 → x2.Coprime x1 → (# : ℕ) ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (# : ℕ)) with x9 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((# : ℝ) * Real.log ↑x3)
+   L-goldbach-cut-667935a6d7527be3ee921f31        d=1 pts=174 claims=0 live=0 takes=True nums=['11', '30', '8000000000', '1', '840']
+   L-goldbach-cut-b1330cef5d873641de43b34d        d=1 pts=174 claims=0 live=1 takes=True nums=['31', '105', '8000000000', '1', '840']
+   L-goldbach-cut-d388b4d4704c5d6d8f3b43da        d=1 pts=174 claims=0 live=1 takes=True nums=['3', '10', '8000000000', '1', '840']
+-- family size 3  depth [1, 2]  track exceptions  skeleton 422 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ↑{x5 ∈ Finset.Icc (# : ℕ) (x3 / (# : ℕ)) | ¬∃ x6 ∈ Finset.range ((# : ℕ) * x5 ^ (# : ℕ) + (# : ℕ)), (Nat.Prime x6 ∧ (x6 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ Nat.Prime ((# : ℕ) * x5 ^ (# : ℕ) + (# : ℕ) - x6) ∧ ((# 
+   L-goldbach-cut-69b47ee3d525aa0c06be2de4        d=1 pts=59 claims=0 live=1 takes=True nums=['0', '1', '1', '3', '6', '2', '5', '2', '2', '6', '2', '4', '6', '2']
+   L-goldbach-cut-d2e2be52919910bd7423b946        d=1 pts=82 claims=0 live=0 takes=True nums=['0', '1', '1', '2', '6', '2', '5', '2', '2', '6', '2', '4', '6', '2']
+   L-goldbach-cut-67743527ed3cf9d8816daf3d        d=2 pts=23 claims=0 live=0 takes=True nums=['0', '1', '1', '6', '6', '2', '5', '2', '2', '6', '2', '4', '6', '2']
+-- family size 3  depth [1, 2]  track exceptions  skeleton 671 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → (↑{x5 ∈ Finset.Icc x3 (x3 + x3 / (# : ℕ)) | x5 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x6 ∈ Finset.range (x5 + (# : ℕ)), Nat.Prime x6 ∧ Nat.Prime (x5 - x6) ∧ (∃ x7 ∈ Finset.range (x6 + (# : ℕ)), ∃ x8 ∈ Finset.range (x6 + (# : ℕ)), Nat.Prim
+   L-goldbach-cut-70cbc2169ce3979d90a0dc0d        d=1 pts=59 claims=0 live=0 takes=True nums=['0', '1', '3', '6', '4', '1', '3', '3', '2', '5', '2', '2', '6', '3']
+   L-goldbach-cut-9f68e955d3aefcb6024f18ae        d=1 pts=81 claims=0 live=1 takes=True nums=['0', '1', '2', '6', '4', '1', '3', '3', '2', '5', '2', '2', '6', '3']
+   L-goldbach-cut-dd1bf749587af84f721f5024        d=2 pts=17 claims=0 live=0 takes=True nums=['0', '1', '4', '6', '4', '1', '3', '3', '2', '5', '2', '2', '6', '3']
+-- family size 2  depth [1, 2]  track representations  skeleton 254 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → (# : ℕ) < x1 → x2 < x1 → x2.Coprime x1 → (# : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (# : ℕ)) with x10 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((# : ℝ) * Real.log ↑x3)
+   L-goldbach-cut-034e8e0f372f7536196a1f81        d=1 pts=214 claims=0 live=1 takes=True nums=['3', '105', '30', '8000000000', '1', '840']
+   L-goldbach-cut-2157a709fa0b3dc3b1657a59        d=2 pts=18 claims=0 live=0 takes=True nums=['3', '10', '5', '8000000000', '1', '840']
+-- family size 2  depth [1]  track exceptions  skeleton 603 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∃ (x3 : ℝ) (x4 : ℝ), (# : ℝ) < x3 ∧ x3 < (# : ℝ) ∧ (# : ℝ) < x4 ∧ ∀ (x5 x6 : ℕ), x5 ≤ (# : ℕ) * x6 → (# : ℕ) * x6 ≤ (# : ℕ) * x5 → ↑{x9 ∈ {x9 ∈ Finset.range (x1 ^ x5 / (# : ℕ)) | (∀ x10 < x5, x9 / x1 ^ x10 % x1 ≤ (# : ℕ)) ∧ {x10 ∈ Finset.range x5 | x9 / x1 ^ x10 % x1 = (# 
+   L-goldbach-cut-058069abc3d950a0de2d2c49        d=1 pts=62 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '4', '4', '3', '2', '1', '1', '1', '1', '2', '1']
+   L-goldbach-cut-9b13c28c4d96e49dc6241144        d=1 pts=46 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '4', '4', '3', '3', '1', '1', '1', '1', '3', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 434 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc x4 (x4 + x4 / (# : ℕ)) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.Prime (x6 - x7) ∧ (x6 
+   L-goldbach-cut-077956e37329beac7e64ae49        d=1 pts=83 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '6', '4', '1', '2', '2', '2', '2', '3', '2', '2']
+   L-goldbach-cut-a2d7bcd1ed4aa4785486b58c        d=1 pts=61 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '6', '4', '1', '2', '2', '2', '2', '3', '2', '2']
+-- family size 2  depth [2, 3]  track explicit-sieve-analytic-inputs  skeleton 303 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (# : ℝ) ^ (# : ℕ) < x2 → ∑ x4 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x4, (# : ℝ) / (↑x4 : ℝ) ≤ Real.log (Real.log x2) + x1 + 6836e-# / Real.log
+   L-goldbach-cut-0bd618e7ccb28ef21fdf6501        d=2 pts=133 claims=0 live=1 takes=True nums=['1', '1', '1', '10', '15', '1', '9']
+   L-goldbach-cut-4f8c7de36f7ef5230565d6f8        d=3 pts=98 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '19', '1', '9']
+-- family size 2  depth [1, 2]  track explicit-sieve-analytic-inputs  skeleton 327 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), Real.exp (# : ℝ) < x2 → x2 ≤ (# : ℝ) ^ (# : ℕ) → Real.log (Real.log x2) + x1 - 2964e-# / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.Pr
+   L-goldbach-cut-0d103f7613c56f2a65585c63        d=1 pts=176 claims=0 live=1 takes=True nums=['1', '1', '1', '10', '10', '8', '9', '1']
+   L-goldbach-cut-a2d150b759fafe53121927d1        d=2 pts=254 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '10', '12', '9', '1']
+-- family size 2  depth [2]  track exceptions  skeleton 185 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → x2 % (# : ℕ) = (# : ℕ) → (# : ℕ) < {x5 ∈ Finset.range ((# : ℕ) * x2 ^ (# : ℕ) + (# : ℕ)) | Nat.Prime x5 ∧ Nat.Prime ((# : ℕ) * x2 ^ (# : ℕ) - x5)}.card
+   L-goldbach-cut-122556f8f996d8868d45fe33        d=2 pts=29 claims=0 live=0 takes=True nums=['2', '0', '0', '2', '6', '1', '2', '6']
+   L-goldbach-cut-bb395ce07d4194ae7213d5a4        d=2 pts=29 claims=0 live=0 takes=True nums=['2', '1', '0', '2', '6', '1', '2', '6']
+-- family size 2  depth [1]  track exceptions  skeleton 509 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.Ico (x1 ^ x8 / (# : ℕ)) (x1 ^ x8) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3} | Even x9 ∧ ¬∃ x10 ∈ Finset.range (x9 + (# : ℕ)), Nat.Prim
+   L-goldbach-cut-148208828ca93b0caff9222e        d=1 pts=79 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '3', '2', '1', '2', '1']
+   L-goldbach-cut-d269d7a536124b0e1f82632e        d=1 pts=58 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '3', '2', '1', '3', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 483 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.Ico (x1 ^ x8 / (# : ℕ)) (x1 ^ x8) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3} | Even x9 ∧ ¬∃ x10 ∈ Finset.range (x9 + (# : ℕ)), Nat.Prim
+   L-goldbach-cut-186592701ef3efa699ef794e        d=1 pts=56 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '2', '1', '3', '1']
+   L-goldbach-cut-3e8fec3af7ee37ad032e7d14        d=1 pts=78 claims=0 live=2 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '2', '1', '2', '1']
+-- family size 2  depth [1]  track minor-truncation  skeleton 193 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → ∃ (x5 : ℕ) (x6 : ℕ), Nat.Prime x5 ∧ Nat.Prime x6 ∧ ∃ (x7 : Fin (# : ℕ) → ℕ), x2 = x5 + x6 + ∑ x8 : Fin (# : ℕ), (# : ℕ) ^ (x7 x8 + (# : ℕ)) ∧ x6 ≤ x5
+   L-goldbach-cut-18e1257e2e2d6413c6f218e9        d=1 pts=216 claims=0 live=3 takes=False nums=['5', '5', '2', '1']
+   L-goldbach-cut-c4f950b2042f7284b79759c8        d=1 pts=217 claims=0 live=2 takes=True nums=['6', '6', '2', '1']
+-- family size 2  depth [1]  track explicit-sieve-analytic-inputs  skeleton 424 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (# : ℝ) ^ (# : ℕ) < x2 → Real.log (Real.log x2) + x1 - 2964e-# / Real.log x2 ≤ ∑ x4 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x4, (# : ℝ) / (↑x4 :
+   L-goldbach-cut-19b04fac3280ad8fa6b00a0b        d=1 pts=172 claims=0 live=1 takes=True nums=['1', '1', '1', '10', '15', '9', '1', '1', '9']
+   L-goldbach-cut-f76b5d2597727a3b925b510d        d=1 pts=94 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '12', '9', '1', '1', '9']
+-- family size 2  depth [1]  track exceptions  skeleton 693 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → (↑{x5 ∈ Finset.Icc (x3 + x3 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x3) | x5 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x6 ∈ Finset.range (x5 + (# : ℕ)), Nat.Prime x6 ∧ Nat.Prime (x5 - x6) ∧ (∃ x7 ∈ Finset.range (x6 + (# : ℕ)), ∃ x8 ∈ Finset.range (x
+   L-goldbach-cut-1b8a135c5393594a8e2a54c0        d=1 pts=81 claims=0 live=1 takes=True nums=['0', '1', '2', '1', '2', '6', '4', '1', '3', '3', '2', '5', '2', '2']
+   L-goldbach-cut-e86457758db1fcbb2e86f899        d=1 pts=59 claims=0 live=0 takes=True nums=['0', '1', '3', '1', '2', '6', '4', '1', '3', '3', '2', '5', '2', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 467 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.range (x1 ^ x8 / (# : ℕ)) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3} | Even x9 ∧ ¬∃ x10 ∈ Finset.range (x9 + (# : ℕ)), Nat.Prime x10 ∧ 
+   L-goldbach-cut-1c9034afa050d9ef7e1fc86b        d=1 pts=75 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '2', '1', '2', '1']
+   L-goldbach-cut-95004e81628a82e6cb61988d        d=1 pts=56 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '2', '1', '3', '1']
+-- family size 2  depth [2, 3]  track exceptional-set-four-sevenths  skeleton 299 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → (# : ℕ) + ⌊(# / # : ℝ) * Real.log ↑x1 ^ (# : ℕ)⌋₊ ≤ {x3 ∈ Finset.Ioc ⌊↑x1 + (# : ℝ) * Real.log ↑x1 ^ (# : ℕ)⌋₊ ⌊↑x1 + (# : ℝ) * Real.log ↑x1 ^ (# : ℕ)⌋₊ | (# : ℕ) < {x4 ∈ Finset.range (x3 + (# : ℕ)) | Nat.Prime x4 ∧ Odd x4 ∧ Nat.Prime (x3 - x4) ∧ Odd (x3 - x4)}.card}.card
+   L-goldbach-cut-329e6db78183f8a24c264fc1        d=2 pts=63 claims=0 live=0 takes=True nums=['16384', '1', '1', '2', '2', '61', '2', '123', '2', '0', '1']
+   L-goldbach-cut-213bda27b8f6760d962c744b        d=3 pts=35 claims=0 live=0 takes=True nums=['1000000', '1', '1', '2', '2', '61', '2', '123', '2', '0', '1']
+-- family size 2  depth [3]  track exceptions  skeleton 560 chars
+   let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (# : ℕ))) (x4 : Fin x1 → Fin (x2 + (# : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (# : ℕ) ^ (↑(x4 x5) + (# : ℕ)); ∃ (x2 : ℝ), (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (# : ℕ) = (# : ℕ) → x4 % (# : ℕ) = (# : ℕ) → have x9 
+   L-goldbach-cut-238e3d427d5f922101a320bb        d=3 pts=136 claims=0 live=0 takes=True nums=['1', '1', '2', '1', '0', '4', '0', '8', '0', '0', '1', '4', '3', '2']
+   L-goldbach-cut-7b5d3d7e54266ded358496b0        d=3 pts=136 claims=0 live=0 takes=True nums=['1', '1', '2', '1', '0', '4', '0', '8', '4', '0', '1', '4', '3', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 402 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc x4 (x4 + x4 / (# : ℕ)) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ Nat.Prime (x6 - x7) ∧ (# : 
+   L-goldbach-cut-24493166608cc9fd082eccfc        d=1 pts=38 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '6', '0', '1', '2', '2', '5', '2', '2', '1']
+   L-goldbach-cut-f79421fd22c36f28d519109f        d=1 pts=114 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '6', '0', '1', '2', '2', '5', '2', '2', '1']
+-- family size 2  depth [1, 2]  track exceptions  skeleton 381 chars
+   ∀ (x1 : Polynomial ℤ), x1.natDegree = (# : ℕ) → ∀ (x3 : ℝ), (# : ℝ) < x3 → ∃ (x5 : ℝ), (# : ℝ) < x5 ∧ ∀ (x6 : ℕ), (# : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (# : ℕ) x6, have x10 : ℝ → ℂ := fun (x10 : ℝ) => ∑ x11 ∈ x8, Complex.exp ((# : ℂ) * ↑Real.pi * Complex.I * ↑(Polynomial.eval (↑x11) x1) * ↑x10); ∫ (x11 :
+   L-goldbach-cut-253ebea30a38e47ea036bc3e        d=1 pts=214 claims=0 live=1 takes=True nums=['3', '0', '0', '2', '1', '2', '0', '1', '8', '5']
+   L-goldbach-cut-5fc17fbb5f2972f384a20571        d=2 pts=64 claims=0 live=1 takes=True nums=['4', '0', '0', '2', '1', '2', '0', '1', '8', '4']
+-- family size 2  depth [1]  track minor-truncation  skeleton 1011 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-2a58334c15236041ecaedf8b        d=1 pts=45 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '4', '288']
+   L-goldbach-cut-f0d3b6650b74b79b8089bb85        d=1 pts=37 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '6', '288']
+-- family size 2  depth [2]  track minor-truncation  skeleton 193 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → ∃ (x5 : ℕ) (x6 : ℕ), Nat.Prime x5 ∧ Nat.Prime x6 ∧ x5 ≤ x6 ∧ ∃ (x7 : Fin (# : ℕ) → ℕ), x2 = x5 + x6 + ∑ x8 : Fin (# : ℕ), (# : ℕ) ^ (x7 x8 + (# : ℕ))
+   L-goldbach-cut-2d33443c4744adf05613fa33        d=2 pts=116 claims=0 live=0 takes=True nums=['5', '5', '2', '1']
+   L-goldbach-cut-6291bd64563e89d9798a8943        d=2 pts=177 claims=0 live=2 takes=True nums=['6', '6', '2', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 433 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc (x4 + x4 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x4) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.
+   L-goldbach-cut-2e0600989fd70a19a80ea6f8        d=1 pts=62 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '1', '2', '6', '4', '1', '2', '2', '2', '2', '2']
+   L-goldbach-cut-c5a12a9b18d31181905cf5c4        d=1 pts=94 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '1', '2', '6', '4', '1', '2', '2', '2', '2', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 451 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc (x4 + x4 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x4) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.
+   L-goldbach-cut-3567230f3d25dea10909628a        d=1 pts=91 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '1', '2', '6', '4', '1', '2', '2', '2', '2', '2']
+   L-goldbach-cut-8ef4106550f3a7fe5b04f112        d=1 pts=61 claims=0 live=1 takes=True nums=['0', '1', '0', '3', '1', '2', '6', '4', '1', '2', '2', '2', '2', '2']
+-- family size 2  depth [1]  track representations  skeleton 390 chars
+   ∀ (x1 : ℝ), (# : ℝ) < x1 → ∃ (x3 : ℝ) (x4 : ℝ), (# : ℝ) < x3 ∧ x3 < (# : ℝ) ∧ (# : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6 → x7 ≤ x6 → (↑x6 : ℝ) ^ ((# / # : ℝ) + x1) < (↑x7 : ℝ) → (↑{x11 ∈ Finset.Icc (x6 - x7 / (# : ℕ) + (# : ℕ)) x6 | (# : ℕ) ≤ x11 ∧ Even x11 ∧ ∀ x12 ∈ Finset.range (x11 + (# : 
+   L-goldbach-cut-35e882d896d2e6c52ab0cd70        d=1 pts=103 claims=0 live=0 takes=True nums=['0', '0', '1', '0', '7', '120', '2', '1', '4', '1', '1']
+   L-goldbach-cut-d680759345b6aef1e3e2888e        d=1 pts=37 claims=0 live=0 takes=True nums=['0', '0', '1', '0', '7', '120', '3', '1', '4', '1', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 504 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc (x4 + x4 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x4) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.
+   L-goldbach-cut-39ed11f55ca954f1bb1e72b3        d=1 pts=96 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '1', '2', '6', '4', '1', '2', '2', '2', '2', '6']
+   L-goldbach-cut-d0d984463f073f831ca6427a        d=1 pts=39 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '1', '2', '6', '4', '1', '2', '2', '2', '2', '6']
+-- family size 2  depth [1]  track exceptions  skeleton 540 chars
+   let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (# : ℕ))) (x4 : Fin x1 → Fin (x2 + (# : ℕ))), Nat.Prime (↑x3 : ℕ) ∧ x2 = (↑x3 : ℕ) + ∑ x5 : Fin x1, (# : ℕ) ^ ((↑(x4 x5) : ℕ) + (# : ℕ)); ∃ (x2 : ℝ), (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → have x7 : Finset ℕ := Finset.filter Odd 
+   L-goldbach-cut-3a9e1cb97827f31eb74b5085        d=1 pts=173 claims=0 live=1 takes=True nums=['1', '1', '2', '1', '0', '0', '1', '4', '3', '2', '4', '3', '3', '4']
+   L-goldbach-cut-cbc86ab94ab099799958268e        d=1 pts=173 claims=0 live=0 takes=True nums=['1', '1', '2', '1', '0', '0', '1', '4', '1', '2', '4', '1', '3', '4']
+-- family size 2  depth [2, 3]  track explicit-sieve-analytic-inputs  skeleton 328 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (# : ℝ) ^ (# : ℕ) < x2 → x2 ≤ (# : ℝ) ^ (# : ℕ) → ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x5, (# : ℝ) / (↑x5 : ℝ) ≤ Real.log (Real.log x2) 
+   L-goldbach-cut-6692165cc8d1578a1f18fde8        d=2 pts=153 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '12', '10', '15', '1', '9']
+   L-goldbach-cut-3b4d32ab2f171509cb772dd5        d=3 pts=98 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '15', '10', '19', '1', '9']
+-- family size 2  depth [1]  track exceptions  skeleton 591 chars
+   ∀ (x1 : ℕ), ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ∀ (x5 x6 x7 : ℕ), (# : ℕ) ≤ x5 → x5.Coprime (# : ℕ) → ↑x5 ≤ Real.log ↑x3 ^ x1 → x6 < x5 → x7 < x5 → (x6 * (x6 + (# : ℕ)) * x7 * (x7 + (# : ℕ))).Coprime x5 → ↑{x14 ∈ Finset.Icc x3 (x3 + x3 / (# : ℕ)) | x14 % (# : ℕ) = (# : ℕ) ∧ x14 % x5 = (x6 + x7) % x5 ∧
+   L-goldbach-cut-3e2feda79e16c08d1e3400a9        d=1 pts=44 claims=0 live=0 takes=True nums=['1', '6', '2', '2', '3', '6', '4', '1', '2', '2', '2', '2', '1', '2']
+   L-goldbach-cut-53a0bcfb88a26d9e7b6714c2        d=1 pts=63 claims=0 live=0 takes=True nums=['1', '6', '2', '2', '2', '6', '4', '1', '2', '2', '2', '2', '1', '2']
+-- family size 2  depth [2, 3]  track explicit-sieve-analytic-inputs  skeleton 303 chars
+   have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((# : ℝ) - (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)) + (# : ℝ) / (↑(↑x1 : ℕ) : ℝ)); ∀ (x2 : ℝ), (# : ℝ) ^ (# : ℕ) < x2 → Real.log (Real.log x2) + x1 - 2964e-# / Real.log x2 ≤ ∑ x4 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x4, (# : ℝ) / (↑x4 :
+   L-goldbach-cut-47d0aca2ea0a7c6a11464fda        d=2 pts=133 claims=0 live=1 takes=True nums=['1', '1', '1', '10', '15', '9', '1']
+   L-goldbach-cut-3ee7d2dd15f619077997f220        d=3 pts=97 claims=0 live=0 takes=True nums=['1', '1', '1', '10', '19', '9', '1']
+-- family size 2  depth [2, 3]  track exceptions  skeleton 585 chars
+   ∀ (x1 : Polynomial ℤ), (# : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (# : ℝ) < x3 → ∃ (x5 : ℝ), (# : ℝ) < x5 ∧ ∀ (x6 : ℕ), (# : ℕ) ≤ x6 → (# : ℕ) + (# : ℕ) ≤ x6 → ∀ x9 ⊆ Finset.Icc (# : ℕ) x6, have x11 : Finset (Fin (# : ℕ) → ℕ) := Fintype.piFinset fun (x11 : Fin (# : ℕ)) => x9; have x12 : (Fin (# : ℕ) → ℕ) 
+   L-goldbach-cut-3f153d6d2ee00a2de9073927        d=2 pts=168 claims=0 live=0 takes=True nums=['3', '0', '0', '2', '2', '1', '1', '4', '4', '4', '4', '4', '4', '3']
+   L-goldbach-cut-4379276139ff6eb74dfd05fc        d=3 pts=240 claims=0 live=0 takes=True nums=['3', '0', '0', '2', '2', '1', '1', '3', '3', '3', '3', '3', '3', '3']
+-- family size 2  depth [1]  track minor-truncation  skeleton 1136 chars
+   have x1 : ℝ → ℂ := fun (x1 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x1) * Complex.I); have x2 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x2 : ℕ) (x3 : ℕ → ℝ) (x4 : ℝ) => ∑ x5 ∈ Finset.range (x2 + (# : ℕ)), ↑(x3 x5) * x1 (↑x5 * x4); have x3 : ℕ → ℕ := fun (x3 : ℕ) => Nat.log (# : ℕ) (x3 + (# : ℕ)) ^ (# : ℕ); ha
+   L-goldbach-cut-3f2f51561f57b67b2ab12b17        d=1 pts=58 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '1', '2', '2', '2', '2', '1', '1', '2']
+   L-goldbach-cut-7480865088edd7b995ab2f05        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '1', '2', '2', '2', '2', '1', '1', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 580 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.Ico (x1 ^ x8 / (# : ℕ)) (x1 ^ x8) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3 ∧ x9 / x1 ^ x10 % x1 = x9 / x1 ^ (x8 - (# : ℕ) - x10) % x1}
+   L-goldbach-cut-4235678abdbd393ab8b81860        d=1 pts=77 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '1', '1', '2', '1', '1']
+   L-goldbach-cut-c4d8cb7e473331a9e98db99f        d=1 pts=55 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '1', '1', '3', '1', '1']
+-- family size 2  depth [2]  track explicit-sieve-analytic-inputs  skeleton 96 chars
+   ∀ (x1 : ℝ), (# : ℝ) ^ (# : ℕ) ≤ x1 → x1 ≤ (# : ℝ) ^ (# : ℕ) → -(# * √x1) ≤ Chebyshev.psi x1 - x1
+   L-goldbach-cut-44924341d9ed7fd5b329568d        d=2 pts=112 claims=0 live=0 takes=True nums=['10', '10', '10', '19', '0.94']
+   L-goldbach-cut-beaa3a0a527076665a66aeb0        d=2 pts=117 claims=0 live=0 takes=True nums=['10', '6', '10', '10', '0.94']
+-- family size 2  depth [1, 2]  track exceptions  skeleton 663 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ↑{x5 ∈ Finset.Icc (# : ℕ) (x3 / (# : ℕ)) | Even x5 ∧ x5 % (# : ℕ) ≠ (# : ℕ) ∧ x5 % (# : ℕ) ≠ (# : ℕ) ∧ ¬∃ x6 ∈ Finset.range (x5 + (# : ℕ)), (Nat.Prime x6 ∧ ∃ x7 ∈ Finset.range (x6.sqrt + (# : ℕ)), ∃ x8 ∈ Finset.range (x6.sqr
+   L-goldbach-cut-48adc656bb82c1bfe5b08fe4        d=1 pts=79 claims=0 live=1 takes=True nums=['0', '1', '2', '2', '9', '5', '9', '8', '1', '1', '1', '2', '2', '1']
+   L-goldbach-cut-bad971bfa9b6d1c48121c1e6        d=2 pts=15 claims=0 live=0 takes=True nums=['0', '1', '2', '4', '9', '5', '9', '8', '1', '1', '1', '2', '2', '1']
+-- family size 2  depth [1]  track minor-truncation  skeleton 1490 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-48cfb5ad58c48e339f261a0e        d=1 pts=60 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '1', '2', '2']
+   L-goldbach-cut-e684da5a734d36008895f442        d=1 pts=38 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '0', '1', '1', '2', '2']
+-- family size 2  depth [2]  track exceptions  skeleton 541 chars
+   have x1 : Polynomial ℤ → Finset ℕ → ℝ → ℂ := fun (x1 : Polynomial ℤ) (x2 : Finset ℕ) (x3 : ℝ) => ∑ x4 : ↥x2, Complex.exp ((# : ℂ) * ↑Real.pi * Complex.I * ↑(Polynomial.eval (↑↑x4) x1) * ↑x3); ∀ (x2 : Polynomial ℤ), (# : ℕ) ≤ x2.natDegree → ∀ (x4 : ℝ), (# : ℝ) < x4 → ∃ (x6 : ℝ), (# : ℝ) < x6 ∧ ∀ (x7 
+   L-goldbach-cut-4a2e87324be1f7cf48fe5737        d=2 pts=37 claims=0 live=0 takes=True nums=['2', '3', '0', '0', '2', '2', '0', '1', '0', '1', '0', '6', '2', '2']
+   L-goldbach-cut-76ed19b3641ee3ed5ca7bdbe        d=2 pts=37 claims=0 live=0 takes=True nums=['2', '3', '0', '0', '2', '2', '1', '1', '0', '1', '0', '6', '2', '2']
+-- family size 2  depth [1, 2]  track exceptions  skeleton 409 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ∀ (x5 : ℕ), x3 ≤ x5 ^ (# : ℕ) → x5 ≤ x3 → ↑{x8 ∈ Finset.Icc x3 (x3 + x5 / (# : ℕ)) | x8 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x9 ∈ Finset.range (x8 + (# : ℕ)), (Nat.Prime x9 ∧ (x9 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ Nat.Prime
+   L-goldbach-cut-5601652dc941347701e20e9d        d=1 pts=65 claims=0 live=1 takes=True nums=['0', '1', '2', '2', '6', '4', '1', '2', '2', '2', '2', '1', '2', '1']
+   L-goldbach-cut-62333f707eb31a1081077a25        d=2 pts=20 claims=0 live=0 takes=True nums=['0', '1', '2', '4', '6', '4', '1', '2', '2', '2', '2', '1', '4', '1']
+-- family size 2  depth [2]  track exceptional-set-four-sevenths  skeleton 356 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ ∀ (x2 : ℝ), (# : ℝ) ≤ x2 → have x4 : ℝ := Real.log x2 ^ (# : ℕ); have x5 : Finset ℕ := {x5 ∈ Finset.Ioc ⌊x2 / (# : ℝ)⌋₊ ⌊(x2 + (# : ℝ) * x4) / (# : ℝ)⌋₊ | Nat.Prime x5 ∧ Odd x5}; have x6 : ℝ := ↑x5.card ^ (# : ℕ); have x7 : Finset ℕ := {x7 ∈ x5 | x7.mod (# : ℕ) = (# : ℕ)};
+   L-goldbach-cut-5654cb35dab60587679ce77a        d=2 pts=111 claims=1 live=0 takes=True nums=['0', '2', '2', '2', '123', '2', '2', '3', '2', '2']
+   L-goldbach-cut-994148e06e09e69f56b0a810        d=2 pts=108 claims=0 live=1 takes=True nums=['0', '2', '2', '2', '123', '2', '2', '3', '1', '2']
+-- family size 2  depth [2, 3]  track minor-truncation  skeleton 183 chars
+   ∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2 → Even x2 → ∃ (x5 : ℕ) (x6 : ℕ), Nat.Prime x5 ∧ Nat.Prime x6 ∧ ∃ (x7 : Fin (# : ℕ) → ℕ), x2 = x5 + x6 + ∑ x8 : Fin (# : ℕ), (# : ℕ) ^ (x7 x8 + (# : ℕ))
+   L-goldbach-cut-58bd11b56d9ab16f5b0c3796        d=2 pts=129 claims=0 live=2 takes=True nums=['5', '5', '2', '1']
+   L-goldbach-cut-ba968ab79140251f77a66a24        d=3 pts=316 claims=1 live=1 takes=True nums=['6', '6', '2', '1']
+-- family size 2  depth [1]  track representations  skeleton 387 chars
+   ∀ (x1 : ℝ), (# : ℝ) < x1 → ∃ (x3 : ℝ) (x4 : ℝ), (# : ℝ) < x3 ∧ x3 < (# : ℝ) ∧ (# : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6 → x7 ≤ x6 → (↑x6 : ℝ) ^ ((# / # : ℝ) + x1) < (↑x7 : ℝ) → (↑{x11 ∈ Finset.Icc (x6 - x7) (x6 - x7 / (# : ℕ)) | (# : ℕ) ≤ x11 ∧ Even x11 ∧ ∀ x12 ∈ Finset.range (x11 + (# : ℕ))
+   L-goldbach-cut-594014aeb5554f88cc0971c8        d=1 pts=99 claims=0 live=0 takes=True nums=['0', '0', '1', '0', '7', '120', '2', '4', '1', '1']
+   L-goldbach-cut-b138c39aa38c5ea8a58073b9        d=1 pts=37 claims=0 live=0 takes=True nums=['0', '0', '1', '0', '7', '120', '3', '4', '1', '1']
+-- family size 2  depth [1]  track minor-truncation  skeleton 536 chars
+   have x1 : ℕ → ℕ := fun (x1 : ℕ) => Nat.log (# : ℕ) x1; have x2 : ℕ → ℕ → ℝ := fun (x2 x3 : ℕ) => ∑ x4 ∈ Finset.Icc (# : ℕ) (x1 x2), ∑ x5 ∈ Finset.Icc (# : ℕ) (x1 x2), ∑ x6 ∈ Finset.Icc (# : ℕ) (x1 x2), have x7 : ℕ := x3 - ((# : ℕ) ^ x4 + (# : ℕ) ^ x5 + (# : ℕ) ^ x6); if Nat.Prime x7 then Real.log ↑x
+   L-goldbach-cut-5da6a490d2a82ba2e558c9ef        d=1 pts=115 claims=0 live=0 takes=True nums=['2', '1', '1', '1', '2', '2', '2', '0', '1', '4', '3', '2', '3', '2']
+   L-goldbach-cut-f8a8a53b5e3a4cef581f9db2        d=1 pts=115 claims=0 live=0 takes=True nums=['2', '1', '1', '1', '2', '2', '2', '0', '1', '4', '1', '2', '3', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 485 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∃ (x3 : ℝ) (x4 : ℝ), (# : ℝ) < x3 ∧ x3 < (# : ℝ) ∧ (# : ℝ) < x4 ∧ ∀ (x5 : ℕ) (x6 : ℕ → Finset ℕ), (∀ x7 < x5, x6 x7 ⊆ Finset.range x1 ∧ (# : ℕ) ≤ (x6 x7).card) → ↑{x8 ∈ {x8 ∈ Finset.range (x1 ^ x5 / (# : ℕ)) | ∀ x9 < x5, x8 / x1 ^ x9 % x1 ∈ x6 x9} | Even x8 ∧ ¬∃ x9 ∈ Finse
+   L-goldbach-cut-6182acc501c7bffe9b547234        d=1 pts=47 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '2', '3', '1', '1', '3', '1']
+   L-goldbach-cut-7d3d52933c7326a0ba5b7ac7        d=1 pts=66 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '2', '2', '1', '1', '2', '1']
+-- family size 2  depth [1, 2]  track exceptions  skeleton 560 chars
+   ∀ (x1 : Polynomial ℤ), (# : ℕ) ≤ x1.natDegree → ∀ (x3 : ℝ), (# : ℝ) < x3 → ∃ (x5 : ℝ), (# : ℝ) < x5 ∧ ∀ (x6 : ℕ), (# : ℕ) ≤ x6 → ∀ x8 ⊆ Finset.Icc (# : ℕ) x6, have x10 : Finset (Fin (# : ℕ) → ℕ) := Fintype.piFinset fun (x10 : Fin (# : ℕ)) => x8; have x11 : (Fin (# : ℕ) → ℕ) → ℤ := fun (x11 : Fin (# 
+   L-goldbach-cut-fffb7eb7e6eec207cada90da        d=1 pts=401 claims=1 live=3 takes=False nums=['3', '0', '0', '2', '1', '4', '4', '4', '4', '4', '4', '3', '5', '4']
+   L-goldbach-cut-623eb52cdf1bd37a88d7d4b7        d=2 pts=270 claims=0 live=3 takes=False nums=['3', '0', '0', '2', '1', '3', '3', '3', '3', '3', '3', '3', '4', '3']
+-- family size 2  depth [1, 2]  track exceptional-set-four-sevenths  skeleton 278 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ ∀ (x2 : ℕ), (# : ℕ) ≤ x2 → (# : ℕ) + ⌊x1 * Real.log ↑x2 ^ (# : ℕ)⌋₊ ≤ {x4 ∈ Finset.Ioc x2 ⌊↑x2 + (# : ℝ) * Real.log ↑x2 ^ (# : ℕ)⌋₊ | (# : ℕ) < {x5 ∈ Finset.range (x4 + (# : ℕ)) | Nat.Prime x5 ∧ Odd x5 ∧ Nat.Prime (x4 - x5) ∧ Odd (x4 - x5)}.card}.card
+   L-goldbach-cut-88ec8160eaa4aec16456c5da        d=1 pts=410 claims=1 live=3 takes=False nums=['0', '16384', '1', '2', '123', '2', '0', '1']
+   L-goldbach-cut-6ac670cba2f0ee02c5dadb0f        d=2 pts=221 claims=0 live=1 takes=True nums=['0', '1000000', '1', '2', '123', '2', '0', '1']
+-- family size 2  depth [1]  track representations  skeleton 330 chars
+   ∀ (x1 : ℕ), ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ↑{x5 : ℕ | x5 ∈ Finset.Ioc (x3 / (# : ℕ)) x3 ∧ (Even x5 ∧ ¬∃ (x6 : ℕ) (x7 : ℕ), Nat.Prime x6 ∧ Nat.Prime x7 ∧ x6 + x7 = x5 ∧ x7 < x6 ∧ (x6 - x7) ^ (# : ℕ) ≤ x5 ∧ (x6 - x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ x5 % (# : ℕ) = (# : ℕ)}.ncard * Rea
+   L-goldbach-cut-6b8cb6259295e59fb95ab022        d=1 pts=105 claims=0 live=0 takes=True nums=['2', '2', '1', '3', '4', '2', '2']
+   L-goldbach-cut-ad6827ac172dbb9b1cb1952b        d=1 pts=105 claims=0 live=0 takes=True nums=['2', '2', '1', '3', '4', '0', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 299 chars
+   have x1 : ℕ → ℕ := fun (x1 : ℕ) => {x2 ∈ Finset.Icc (# : ℕ) (Nat.log (# : ℕ) x1) | Nat.Prime (x1 - (# : ℕ) ^ x2)}.card; ∃ (x2 : ℕ), ∀ (x3 x4 : ℕ), x2 ≤ x3 → x3 % (# : ℕ) = (# : ℕ) → x3 ≤ x4 ^ (# : ℕ) → x4 ≤ x3 → (# : ℕ) * x4 ≤ (# : ℕ) * {x9 ∈ Finset.Ico x3 (x3 + x4) | Odd x9 ∧ (# : ℕ) < x1 x9}.card
+   L-goldbach-cut-6dafc22d640b1261d5451158        d=1 pts=22 claims=0 live=0 takes=True nums=['1', '2', '2', '2', '1', '2', '13', '100', '0']
+   L-goldbach-cut-a50f0b1b950997bc62015155        d=1 pts=22 claims=0 live=0 takes=True nums=['1', '2', '2', '2', '0', '2', '13', '100', '0']
+-- family size 2  depth [1]  track exceptions  skeleton 424 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc (x4 + x4 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x4) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ Nat.P
+   L-goldbach-cut-6f25e1e872e51cd11bbb74f2        d=1 pts=38 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '1', '2', '6', '0', '1', '2', '2', '5', '2', '2']
+   L-goldbach-cut-76173d4d7b3c93cffbe5eb4e        d=1 pts=114 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '1', '2', '6', '0', '1', '2', '2', '5', '2', '2']
+-- family size 2  depth [1, 2]  track exceptions  skeleton 539 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ ∀ (x2 : ℕ), (# : ℕ) ≤ x2 → ↑{x4 ∈ Finset.Icc (# : ℕ) (x2 / (# : ℕ)) | Even x4 ∧ ¬∃ x5 ∈ Finset.range (x4 + (# : ℕ)), ((# : ℕ) < x5 ∧ Nat.Prime x5 ∧ ¬(# : ℕ) ∣ x5 + (# : ℕ) ∧ ((x5 + (# : ℕ)) / if (# : ℕ) ∣ x5 + (# : ℕ) then (# : ℕ) else (# : ℕ)).primeFactorsList.length ≤ (#
+   L-goldbach-cut-73ba2e7b574babbaab3c31cf        d=1 pts=79 claims=0 live=1 takes=True nums=['0', '2', '4', '2', '1', '3', '9', '2', '2', '3', '2', '3', '1', '2']
+   L-goldbach-cut-71b7a0f48d297e03ed875a88        d=2 pts=19 claims=0 live=0 takes=True nums=['0', '2', '4', '4', '1', '3', '9', '2', '2', '3', '2', '3', '1', '2']
+-- family size 2  depth [1, 2]  track minor-truncation  skeleton 376 chars
+   ∀ (x1 : ℝ), (# : ℝ) < x1 → ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → Even x4 → (# : ℕ) < {x7 ∈ (Finset.range (x4 + (# : ℕ))).product (Fintype.piFinset fun (x7 : Fin (# : ℕ)) => Finset.range (x4 + (# : ℕ))) | Nat.Prime x7.1 ∧ Nat.Prime (x4 - (x7.1 + ∑ x8 : Fin (# : ℕ), (# : ℕ) ^ (x7.2 x8 + (# : ℕ)))) ∧ (↑(∑ 
+   L-goldbach-cut-7ad1ddb7038655069c8644ac        d=1 pts=355 claims=0 live=1 takes=True nums=['0', '0', '1', '6', '1', '6', '2', '1', '6', '2', '1']
+   L-goldbach-cut-74a628f397f78655d9d36f91        d=2 pts=293 claims=1 live=0 takes=True nums=['1', '0', '1', '6', '1', '6', '2', '1', '6', '2', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 456 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc (x4 + x4 / (# : ℕ) + (# : ℕ)) ((# : ℕ) * x4) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.
+   L-goldbach-cut-793d60458a7fc2ddba447acb        d=1 pts=61 claims=0 live=1 takes=True nums=['0', '1', '0', '3', '1', '2', '6', '4', '1', '2', '2', '2', '2', '3']
+   L-goldbach-cut-a4aa0b90096f417aeea1dddb        d=1 pts=83 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '1', '2', '6', '4', '1', '2', '2', '2', '2', '3']
+-- family size 2  depth [1]  track exceptions  skeleton 429 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc x4 (x4 + x4 / (# : ℕ)) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.Prime (x6 - x7) ∧ (x6 
+   L-goldbach-cut-797866c4abc80e7498aee9f6        d=1 pts=94 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '6', '4', '1', '2', '2', '2', '2', '2', '2', '1']
+   L-goldbach-cut-db636259686a1b727e694ba9        d=1 pts=61 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '6', '4', '1', '2', '2', '2', '2', '2', '2', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 501 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∃ (x3 : ℝ) (x4 : ℝ), (# : ℝ) < x3 ∧ x3 < (# : ℝ) ∧ (# : ℝ) < x4 ∧ ∀ (x5 : ℕ) (x6 : ℕ → Finset ℕ), (∀ x7 < x5, x6 x7 ⊆ Finset.range x1 ∧ (# : ℕ) ≤ (x6 x7).card) → ↑{x8 ∈ {x8 ∈ Finset.Ico (x1 ^ x5 / (# : ℕ)) (x1 ^ x5) | ∀ x9 < x5, x8 / x1 ^ x9 % x1 ∈ x6 x9} | Even x8 ∧ ¬∃ x9
+   L-goldbach-cut-7cddffb3785e7bff462bd360        d=1 pts=66 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '2', '2', '1', '1', '2', '1']
+   L-goldbach-cut-9996b861ac26d831b9c6b9fc        d=1 pts=47 claims=0 live=0 takes=True nums=['2', '0', '1', '0', '2', '3', '1', '1', '3', '1']
+-- family size 2  depth [2, 3]  track exceptional-set-four-sevenths  skeleton 250 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ⌊(# / # : ℝ) * Real.log ↑x1 ^ (# : ℕ)⌋₊ ≤ {x3 ∈ Finset.Ioc x1 ⌊↑x1 + (# : ℝ) * Real.log ↑x1 ^ (# : ℕ)⌋₊ | (# : ℕ) < {x4 ∈ Finset.range (x3 + (# : ℕ)) | Nat.Prime x4 ∧ Odd x4 ∧ Nat.Prime (x3 - x4) ∧ Odd (x3 - x4)}.card}.card
+   L-goldbach-cut-7d578ffb9dbd1c0626bcf27c        d=2 pts=63 claims=0 live=0 takes=True nums=['16384', '1', '2', '2', '61', '2', '0', '1']
+   L-goldbach-cut-9e388a5c101e5f9ccc15d1a5        d=3 pts=35 claims=0 live=0 takes=True nums=['1000000', '1', '2', '2', '61', '2', '0', '1']
+-- family size 2  depth [1, 2]  track explicit-sieve-analytic-inputs  skeleton 112 chars
+   ∀ (x1 : ℝ), (# : ℝ) ^ (# : ℕ) ≤ x1 → Real.log x1 ≤ (# : ℝ) → |Chebyshev.psi x1 - x1| ≤ 875e-# * x1 / Real.log x1
+   L-goldbach-cut-8a27856cbd25c11eb711fa61        d=1 pts=227 claims=0 live=2 takes=True nums=['10', '19', '3000', '9']
+   L-goldbach-cut-9c7eadfe76b67148b8f7899f        d=2 pts=113 claims=0 live=0 takes=True nums=['10', '19', '1500', '9']
+-- family size 2  depth [1]  track exceptions  skeleton 427 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ ∃ (x2 : ℕ), ∀ (x3 : ℕ), x2 ≤ x3 → ↑{x5 ∈ Finset.Icc (x3 / (# : ℕ) + (# : ℕ)) x3 | ¬∃ x6 ∈ Finset.range ((# : ℕ) * x5 ^ (# : ℕ) + (# : ℕ)), (Nat.Prime x6 ∧ (x6 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ Nat.Prime ((# : ℕ) * x5 ^ (# : ℕ) + (# : ℕ) - x6) ∧
+   L-goldbach-cut-8e7647f1fe426d25f5c04b4c        d=1 pts=59 claims=0 live=1 takes=True nums=['0', '1', '3', '1', '6', '2', '5', '2', '2', '6', '2', '4', '6', '2']
+   L-goldbach-cut-fd20ab2a7b80c796843e25e1        d=1 pts=82 claims=0 live=0 takes=True nums=['0', '1', '2', '1', '6', '2', '5', '2', '2', '6', '2', '4', '6', '2']
+-- family size 2  depth [1]  track farey-inverse-sieve  skeleton 763 chars
+   have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => Finset.Icc ((x1 + (# : ℕ)) / (# : ℕ)) ((# : ℕ) * x1 / (# : ℕ)); have x2 : ℕ → Finset ℕ := fun (x2 : ℕ) => Finset.filter Nat.Prime (Finset.Icc (# : ℕ) x2); have x3 : ℕ → ℕ → ℝ := fun (x3 x4 : ℕ) => (↑(x1 x3).card : ℝ) * (↑x3.totient : ℝ) / (↑x3 : ℝ) * ∏ x5 ∈ 
+   L-goldbach-cut-8f40a68ff6adc92528a4a594        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '2', '1', '2', '1', '3', '1', '2', '3', '2', '0']
+   L-goldbach-cut-e43e34b9192c7154c45cd3ab        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '2', '1', '2', '1', '3', '1', '2', '3', '2', '0']
+-- family size 2  depth [1]  track minor-truncation  skeleton 1782 chars
+   have x1 : ℕ → ℝ := fun (x1 : ℕ) => if Nat.Prime x1 then Real.log ↑x1 else (# : ℝ); have x2 : ℝ → ℂ := fun (x2 : ℝ) => Complex.exp (↑((# : ℝ) * Real.pi * x2) * Complex.I); have x3 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x3 : ℕ) (x4 : ℕ → ℝ) (x5 : ℝ) => ∑ x6 ∈ Finset.range (x3 + (# : ℕ)), ↑(x4 x6) * x2 (↑x6 * x
+   L-goldbach-cut-917934868189c96a4113117a        d=1 pts=56 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '1', '2', '2', '2', '2']
+   L-goldbach-cut-aa389335d0fa4030a5630be5        d=1 pts=33 claims=0 live=0 takes=True nums=['0', '2', '1', '2', '2', '2', '1', '3', '0', '1', '2', '2', '2', '2']
+-- family size 2  depth [1, 2]  track exceptional-set-four-sevenths  skeleton 234 chars
+   ∃ (x1 : ℝ), (# : ℝ) < x1 ∧ ∀ (x2 : ℝ), (# : ℝ) ≤ x2 → have x4 : ℝ := Real.log x2 ^ (# : ℕ); have x5 : Finset ℕ := {x5 ∈ Finset.Ioc ⌊x2 / (# : ℝ)⌋₊ ⌊(x2 + (# : ℝ) * x4) / (# : ℝ)⌋₊ | Nat.Prime x5 ∧ Odd x5}; x1 * x4 ≤ ↑x5.card ^ (# : ℕ)
+   L-goldbach-cut-9c584de426167ba85b0caf59        d=1 pts=130 claims=0 live=1 takes=True nums=['0', '2', '2', '2', '123', '2', '2']
+   L-goldbach-cut-9680c33cd29069180d668570        d=2 pts=32 claims=0 live=0 takes=True nums=['0', '2', '2', '2', '61', '2', '2']
+-- family size 2  depth [1]  track exceptions  skeleton 564 chars
+   ∀ (x1 : ℕ), (# : ℕ) ≤ x1 → ∀ x3 ⊆ Finset.range x1, (# : ℕ) ≤ x3.card → ∃ (x6 : ℝ) (x7 : ℝ), (# : ℝ) < x6 ∧ x6 < (# : ℝ) ∧ (# : ℝ) < x7 ∧ ∀ (x8 : ℕ), ↑{x9 ∈ {x9 ∈ Finset.range (x1 ^ x8 / (# : ℕ)) | ∀ x10 < x8, x9 / x1 ^ x10 % x1 ∈ x3 ∧ x9 / x1 ^ x10 % x1 = x9 / x1 ^ (x8 - (# : ℕ) - x10) % x1} | Even 
+   L-goldbach-cut-9f0788b01a0acd6fbc2b42ef        d=1 pts=74 claims=0 live=1 takes=True nums=['2', '2', '0', '1', '0', '2', '1', '1', '1', '2', '1', '1']
+   L-goldbach-cut-acf1588feb7579435da83973        d=1 pts=55 claims=0 live=0 takes=True nums=['2', '2', '0', '1', '0', '3', '1', '1', '1', '3', '1', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 482 chars
+   ∃ (x1 : ℝ) (x2 : ℝ), (# : ℝ) < x1 ∧ x1 < (# : ℝ) ∧ (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4 → ↑{x6 ∈ Finset.Icc x4 (x4 + x4 / (# : ℕ)) | x6 % (# : ℕ) = (# : ℕ) ∧ ¬∃ x7 ∈ Finset.range (x6 + (# : ℕ)), (Nat.Prime x7 ∧ (x7 + (# : ℕ)).primeFactorsList.length ≤ (# : ℕ)) ∧ (Nat.Prime (x6 - x7) ∧ (x6 
+   L-goldbach-cut-a9955e3141eed44abb4a93ba        d=1 pts=39 claims=0 live=0 takes=True nums=['0', '1', '0', '3', '6', '4', '1', '2', '2', '2', '2', '6', '6', '2']
+   L-goldbach-cut-f00213935966e55b34c10284        d=1 pts=96 claims=0 live=0 takes=True nums=['0', '1', '0', '2', '6', '4', '1', '2', '2', '2', '2', '6', '6', '2']
+-- family size 2  depth [1, 2]  track representations  skeleton 254 chars
+   ∀ (x1 x2 x3 : ℕ), (# : ℕ) ≤ x1 → x1 ≤ (# : ℕ) → x1 ≤ (# : ℕ) → x2 < x1 → x2.Coprime x1 → (# : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (# : ℕ)) with x10 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((# : ℝ) * Real.log ↑x3)
+   L-goldbach-cut-bd41b4a60f50c301d8006d5b        d=1 pts=214 claims=0 live=1 takes=True nums=['3', '105', '30', '8000000000', '1', '840']
+   L-goldbach-cut-dda15d2a3c0302f0daf61302        d=2 pts=18 claims=0 live=0 takes=True nums=['3', '10', '5', '8000000000', '1', '840']
+-- family size 2  depth [1]  track farey-inverse-sieve  skeleton 926 chars
+   have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => Finset.Icc ((x1 + (# : ℕ)) / (# : ℕ)) ((# : ℕ) * x1 / (# : ℕ)); have x2 : ℕ → Finset ℕ := fun (x2 : ℕ) => Finset.filter Nat.Prime (Finset.Icc (# : ℕ) x2); have x3 : ℕ → ℕ → ℝ := fun (x3 x4 : ℕ) => (↑(x1 x3).card : ℝ) * (↑x3.totient : ℝ) / (↑x3 : ℝ) * ∏ x5 ∈ 
+   L-goldbach-cut-bdb54ea83b2454afe97cf9a0        d=1 pts=31 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '2', '1', '2', '1', '3', '1', '2', '3', '2', '0']
+   L-goldbach-cut-c390ef27b9257487a6bed950        d=1 pts=31 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '2', '1', '2', '1', '3', '1', '2', '3', '2', '0']
+-- family size 2  depth [1, 2]  track frontier-type2-dyadic-matrix  skeleton 1533 chars
+   have x1 : ℝ → ℂ := fun (x1 : ℝ) => Complex.exp ((↑((# : ℝ) * Real.pi * x1) : ℂ) * Complex.I); have x2 : ℕ → (ℕ → ℝ) → ℝ → ℂ := fun (x2 : ℕ) (x3 : ℕ → ℝ) (x4 : ℝ) => ∑ x5 ∈ Finset.range (x2 + (# : ℕ)), (↑(x3 x5) : ℂ) * x1 ((↑x5 : ℝ) * x4); have x3 : ℕ → ℕ := fun (x3 : ℕ) => Nat.log (# : ℕ) (x3 + (# :
+   L-goldbach-cut-cb05175110d0b50e62ebef22        d=1 pts=269 claims=0 live=1 takes=True nums=['2', '1', '2', '2', '2', '1', '3', '256', '1', '1', '16', '1', '4', '1']
+   L-goldbach-cut-f488507aea050735db78964c        d=2 pts=186 claims=0 live=0 takes=True nums=['2', '1', '2', '2', '2', '1', '3', '256', '1', '1', '16', '1', '3', '2']
+-- family size 2  depth [2]  track exceptions  skeleton 529 chars
+   let x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : Fin (x2 + (# : ℕ))) (x4 : Fin x1 → Fin (x2 + (# : ℕ))), Nat.Prime ↑x3 ∧ x2 = ↑x3 + ∑ x5 : Fin x1, (# : ℕ) ^ (↑(x4 x5) + (# : ℕ)); ∃ (x2 : ℝ), (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, Even x4 → x4 % (# : ℕ) = (# : ℕ) → have x8 : Finset ℕ := Finset.filt
+   L-goldbach-cut-d251c217e9e11d2465a7bac4        d=2 pts=155 claims=0 live=1 takes=True nums=['1', '1', '2', '1', '0', '4', '0', '0', '1', '4', '3', '2', '4', '3']
+   L-goldbach-cut-e59d9ae7f16cb015d03c6755        d=2 pts=155 claims=0 live=0 takes=True nums=['1', '1', '2', '1', '0', '4', '2', '0', '1', '4', '3', '2', '4', '3']
+-- family size 2  depth [1]  track farey-inverse-sieve  skeleton 788 chars
+   have x1 : ℕ → Finset ℕ := fun (x1 : ℕ) => Finset.Icc ((x1 + (# : ℕ)) / (# : ℕ)) ((# : ℕ) * x1 / (# : ℕ)); have x2 : ℕ → ℕ := fun (x2 : ℕ) => ⌊(↑x2 : ℝ) ^ (# / # : ℝ)⌋₊; have x3 : ℕ → Finset ℕ := fun (x3 : ℕ) => Finset.filter Even (Finset.Icc x3 ((# : ℕ) * x3)); let x4 : ℕ → ℕ → Prop := fun (x4 x5 : 
+   L-goldbach-cut-d70e5cc9cbff971d313e2ff0        d=1 pts=32 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '1', '3', '2', '2', '2', '2', '2', '0', '0', '1']
+   L-goldbach-cut-dbf63b8f832950eb36ba6952        d=1 pts=32 claims=0 live=0 takes=True nums=['2', '3', '2', '3', '1', '3', '2', '2', '2', '2', '2', '0', '0', '1']
+-- family size 2  depth [1]  track exceptions  skeleton 460 chars
+   have x1 : ℕ → ℕ → Prop := fun (x1 x2 : ℕ) => ∃ (x3 : ℕ) (x4 : Fin x1 → ℕ), Nat.Prime x3 ∧ x2 = x3 + ∑ x5 : Fin x1, (# : ℕ) ^ (x4 x5 + (# : ℕ)); ∃ (x2 : ℝ), (# : ℝ) < x2 ∧ ∃ (x3 : ℕ), ∀ x4 ≥ x3, x4 % (# : ℕ) = (# : ℕ) → ∀ [x7 : DecidablePred (x1 (# : ℕ))] [x8 : DecidablePred (x1 (# : ℕ))], have x9 : 
+   L-goldbach-cut-db5f9a83e6d14c99b9384fdd        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '1', '0', '4', '2', '2', '3', '0', '1', '2', '3']
+   L-goldbach-cut-de614c0f0b586c81ac25fadb        d=1 pts=36 claims=0 live=0 takes=True nums=['2', '1', '0', '4', '0', '2', '3', '0', '1', '2', '3']
+-- family size 2  depth [0]  track minor-truncation  skeleton 131 chars
+   ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → Even N → ∃ p q : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ ∃ a : Fin # → ℕ, N = p + q + ∑ i : Fin #, # ^ (a i + #)
+   L-goldbach-linnik-five-unconditional           d=0 pts=384 claims=0 live=3 takes=False nums=['5', '5', '2', '1']
+   L-goldbach-linnik-six-unconditional            d=0 pts=426 claims=3 live=3 takes=False nums=['6', '6', '2', '1']
+
+== hierarchy: route_parent -> open children (depth), live cuts on the parent
+<root>                                             open children 120  depths [(0, 120)]  takes_cuts=True cut_reason=None
+L-goldbach-mertens-tail-js32                       open children  62  depths [(1, 9), (2, 23), (3, 19), (4, 11)]  takes_cuts=True cut_reason=None
+L-goldbach-fixed-ap-bmor-psi                       open children  54  depths [(1, 7), (2, 18), (3, 15), (4, 14)]  takes_cuts=True cut_reason=None
+L-goldbach-polynomial-eighth-moment-support        open children  49  depths [(1, 5), (2, 8), (3, 9), (4, 8), (5, 5), (6, 8), (7, 4), (8, 2)]  takes_cuts=False cut_reason=cut_limit
+L-goldbach-mangoldt-denominator-decay              open children  22  depths [(1, 4), (2, 9), (3, 5), (4, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-log-square-window-density               open children  21  depths [(1, 4), (2, 14), (3, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-gm-unsmooth-psi-ap                      open children  18  depths [(1, 4), (2, 6), (3, 7), (4, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-polynomial-triple-collisions            open children  17  depths [(1, 3), (2, 9), (3, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-first-hit-late                    open children  16  depths [(1, 4), (2, 7), (3, 3), (4, 1), (5, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-fixed-shift-sextic-goldbach             open children  16  depths [(1, 4), (2, 10), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-linnik-five-unconditional               open children  16  depths [(1, 4), (2, 7), (3, 3), (4, 2)]  takes_cuts=False cut_reason=cut_limit
+L-goldbach-frontier-type2-b1-b3                    open children  14  depths [(1, 5), (2, 6), (3, 2), (4, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-forced-three                       open children  14  depths [(1, 5), (2, 9)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-bv-three-fifths-level          open children  13  depths [(1, 5), (2, 8)]  takes_cuts=True cut_reason=None
+L-goldbach-beaumont-three-target-window            open children  12  depths [(1, 6), (2, 3), (3, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-romanov-short-window-density            open children  11  depths [(1, 6), (2, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-linnik-six-subpower-shift               open children  10  depths [(1, 5), (2, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-central-representations         open children  10  depths [(1, 5), (2, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-prime-square-denominator-cancellation   open children  10  depths [(1, 3), (2, 1), (3, 2), (4, 2), (5, 1), (6, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-bulk-fixed-288                          open children   9  depths [(1, 7), (2, 1), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-two-gaussian-norm-prime-exceptions      open children   9  depths [(1, 3), (2, 5), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-digit-set-intrinsic-square-root         open children   9  depths [(1, 3), (2, 4), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-mertens-mid-range-bjv16                 open children   9  depths [(1, 3), (2, 4), (3, 1), (4, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-two-factor-windows                 open children   9  depths [(1, 5), (2, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-linnik-asymmetric-support-surplus       open children   9  depths [(1, 5), (2, 2), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-type2-b3-b3-parity             open children   9  depths [(1, 4), (2, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-square-targets                     open children   9  depths [(1, 5), (2, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-short-target-window                open children   9  depths [(1, 5), (2, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-unbalanced-prime                open children   8  depths [(1, 6), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-wide-signed-unconditional               open children   8  depths [(1, 5), (2, 2), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-capped-signed-floor              open children   8  depths [(1, 5), (2, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-cross-band-overlap         open children   8  depths [(1, 4), (2, 2), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-central-hit                open children   7  depths [(1, 3), (2, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-central-rough-chen-mass                 open children   7  depths [(1, 6), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-moving-asymmetric-band             open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-dyadic-central-prime-mass               open children   7  depths [(1, 3), (2, 2), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-dyadic-cell-reflected-cancellation      open children   7  depths [(1, 4), (2, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-selberg-theta-single-log                open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-matched-semiprime-cofactors       open children   7  depths [(1, 7)]  takes_cuts=True cut_reason=None
+L-goldbach-rough-fifth-liouville                   open children   7  depths [(1, 4), (2, 2), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-twin-on-one-side                   open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-dyadic-band-mass           open children   7  depths [(1, 3), (2, 1), (3, 1), (4, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-coprime-shift-products             open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-shared-exponent            open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-mirror-exceptions               open children   7  depths [(1, 5), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-thirteen                   open children   7  depths [(3, 1), (4, 2), (6, 2), (7, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-mertens-premise-assembly                open children   6  depths [(1, 5), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-type2-b2-b2                    open children   6  depths [(1, 3), (2, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-window-power-exception                  open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-centered-triangle-log-saving            open children   6  depths [(1, 4), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-exception-four-sevenths-unconditional   open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-sqrt-modulus-arc-band          open children   6  depths [(1, 3), (2, 1), (3, 1), (4, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-linnik-six-unconditional                open children   6  depths [(1, 3), (2, 2), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-bulk-binary-packet                      open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-binary-shift-simultaneous-richness      open children   6  depths [(1, 2), (2, 2), (3, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-window-admissible-prime-classes         open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-mangoldt-resonant-energy         open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-moving-window-two-factor-chen           open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-short-window-power-exceptions           open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-window-shared-prime-offset              open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-deep-spike-energy                open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-balanced-three-factor-gap               open children   6  depths [(1, 6)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-deep-late-levels                 open children   5  depths [(1, 2), (2, 1), (3, 1), (4, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-cubic-balanced-goldbach-values          open children   5  depths [(1, 3), (2, 1), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-antispike-shift-transfer       open children   5  depths [(1, 3), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-window-moving-prime-center              open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-romanov-local-unique                    open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-common-prime-two-targets           open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-deep-weak-levels                 open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-resonant-prime-energy            open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-bulk-off-coherence                      open children   5  depths [(1, 4), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-opposite-shifts                    open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-grimmelt-log-endpoint                   open children   5  depths [(1, 3), (2, 1), (3, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-dyadic-exception-little-o-sqrt          open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-short-window-rough-variance       open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-romanov-separated-band-support          open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-bulk-binary-defect                      open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-finite-minor-fixed-105-dstar            open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-moving-alphabets                open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-sparse-cubic-targets               open children   5  depths [(1, 5)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-sparse-weight-slices            open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-prescribed-residues-square-root-moduli  open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-digital-forbidden-neighbors             open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-thin-prime-reservoir                    open children   4  depths [(1, 3), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-type2-b2-b3                    open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-seven-factor-product-shift              open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-balanced-chen-prime-pairs               open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-mixed-piatetski-shapiro-asymptotic      open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-adaptive-minor-negative-tail            open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-prescribed-progressions            open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-wheel-two-shift-floor                   open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-linnik-triple-centered-energy           open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-window-one-eighteenth                   open children   4  depths [(1, 4)]  takes_cuts=True cut_reason=None
+L-goldbach-balanced-linear-square-root             open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-finite-weighted-sieve-two-factor-dstar  open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-quadratic-values-many-prime-pairs       open children   3  depths [(1, 2), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-quartic-progression-goldbach-values     open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-pair-admissible-shifts             open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-skirt-medium-moduli            open children   3  depths [(1, 2), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-packet-long-wheel-excess                open children   3  depths [(1, 1), (2, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-worst-numerator-quadratic-mean          open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-buchstab-reflected-limit          open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-deep-three-quarters-saving     open children   3  depths [(1, 3)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-type2-b1-b1                    open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-wide-remainder-outer-floor              open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-wide-remainder-inner-floor              open children   2  depths [(1, 1), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-late-positive-excess              open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-first-hit-middle-lower            open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-farey-first-hit-middle                  open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-window-thin-basis                       open children   2  depths [(1, 1), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-shifted-prime-pair-sieve-566            open children   2  depths [(1, 2)]  takes_cuts=True cut_reason=None
+L-goldbach-rough-fifth-triples                     open children   2  depths [(1, 1), (2, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-beatty-common-exceptions                open children   1  depths [(1, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-chen-cubic-residue-summands             open children   1  depths [(1, 1)]  takes_cuts=True cut_reason=None
+L-goldbach-frontier-type2-b1-b2                    open children   1  depths [(1, 1)]  takes_cuts=True cut_reason=None
+
+== children named in live cuts of open tasks, with their availability
+distinct children referenced by live cuts of open tasks: 1284; available among them: 877; not available (proved/closed/unknown): 407
+-- parents with a live cut where every child is available (the reduction already exists; what is left is the children)
+   L-goldbach-adaptive-minor-negative-tail  children ['L-goldbach-cut-7dc1be85f7402789f0f59e4d', 'L-goldbach-cut-26431696e1c27a34f0cf0fca']
+   L-goldbach-adaptive-minor-negative-tail  children ['L-goldbach-cut-be47bb62674068b97583b699', 'L-goldbach-cut-53a593aea8e3db47b51822c4']
+   L-goldbach-balanced-chen-prime-pairs  children ['L-goldbach-cut-a74a5f42dcb470a86f9d4c61', 'L-goldbach-cut-dd027e79452c1b2684e08edd']
+   L-goldbach-balanced-three-factor-gap  children ['L-goldbach-cut-6459a3547bc33995a8019f62', 'L-goldbach-cut-adafb302d62541a1bc9c5fb5']
+   L-goldbach-balanced-three-factor-gap  children ['L-goldbach-cut-5bef34b3e9e4a8f15cf20c4e', 'L-goldbach-cut-5a382c25337a231b4007bbb7']
+   L-goldbach-balanced-three-factor-gap  children ['L-goldbach-cut-ad6827ac172dbb9b1cb1952b', 'L-goldbach-cut-6b8cb6259295e59fb95ab022']
+   L-goldbach-beaumont-three-target-window  children ['L-goldbach-cut-c2aabd276da2171adc65041a', 'L-goldbach-cut-95d01ddad63a110d63484440', 'L-goldbach-cut-586f88a31fda3e961e000440']
+   L-goldbach-beaumont-three-target-window  children ['L-goldbach-cut-639c76531a2efc7245017b6c', 'L-goldbach-cut-52a45f6635fa4bbab467b512']
+   L-goldbach-binary-shift-central-hit  children ['L-goldbach-cut-3417d6ef5826135d54e9f53a', 'L-goldbach-cut-cfaea52227b74adf9a50171d']
+   L-goldbach-binary-shift-cross-band-overlap  children ['L-goldbach-cut-657b2c9ed8353c9e3bdd4b87', 'L-goldbach-cut-876aa99ac7f1cce3eb556125']
+   L-goldbach-binary-shift-shared-exponent  children ['L-goldbach-cut-7e07b37901f8cfb12fa6bb45', 'L-goldbach-cut-de91ed182d22bbc7baa19e0a']
+   L-goldbach-binary-shift-shared-exponent  children ['L-goldbach-cut-72ee823cfe2a2e4bf6664048', 'L-goldbach-cut-3d3cc56932e2fad48139c9cc']
+   L-goldbach-bulk-binary-defect  children ['L-goldbach-cut-48cfb5ad58c48e339f261a0e', 'L-goldbach-cut-fa6f9e6a8fc39c32f3d2b332']
+   L-goldbach-bulk-binary-defect  children ['L-goldbach-cut-e684da5a734d36008895f442', 'L-goldbach-cut-480343520f85fdb7ea16c578', 'L-goldbach-cut-b850be577cd3508166a1f84f']
+   L-goldbach-bulk-binary-packet  children ['L-goldbach-cut-13b3d3b4b95ca79b453fa5b1', 'L-goldbach-cut-ffe39d6552aa46af22f63be1']
+   L-goldbach-bulk-binary-packet  children ['L-goldbach-cut-333a86dc2c79f487e8a11f98', 'L-goldbach-cut-beda52a0aa0bc4a732605a8a']
+   L-goldbach-bulk-binary-packet  children ['L-goldbach-cut-ff1d37b8a5b6d523f0b89178', 'L-goldbach-cut-9a669349a5a2ab371ac291d4']
+   L-goldbach-bulk-fixed-288  children ['L-goldbach-cut-bb1e1975807a7f3c6eca6d22', 'L-goldbach-cut-722ab0786297ac8fa4092766']
+   L-goldbach-bulk-fixed-288  children ['L-goldbach-cut-2a58334c15236041ecaedf8b', 'L-goldbach-cut-00bc78253274b8b844a9cc86']
+   L-goldbach-bulk-fixed-288  children ['L-goldbach-cut-f0d3b6650b74b79b8089bb85', 'L-goldbach-cut-b3621b01d2715fc74ccb236d', 'L-goldbach-cut-56fe4d3c93ba2d0b10e28a6b']
+   L-goldbach-centered-triangle-log-saving  children ['L-goldbach-cut-7bf5d6a4a15fbb32e6ccbab3', 'L-goldbach-cut-c9633939e320379822103498']
+   L-goldbach-central-rough-chen-mass  children ['L-goldbach-cut-23f45784cd5bd1d5849dceef', 'L-goldbach-cut-5cc021679356f45c4050e429']
+   L-goldbach-central-rough-chen-mass  children ['L-goldbach-cut-9ef8731225d944f621f2d871', 'L-goldbach-cut-a87b01bc447ef75e28a0e8b3']
+   L-goldbach-central-rough-chen-mass  children ['L-goldbach-cut-3b328ce00fe74dc728f17d63', 'L-goldbach-cut-9bf9e19d1eeade0994ffbc73']
+   L-goldbach-chen-common-prime-two-targets  children ['L-goldbach-cut-f00213935966e55b34c10284', 'L-goldbach-cut-39ed11f55ca954f1bb1e72b3']
+   L-goldbach-chen-common-prime-two-targets  children ['L-goldbach-cut-a9955e3141eed44abb4a93ba', 'L-goldbach-cut-d0d984463f073f831ca6427a']
+   L-goldbach-chen-coprime-shift-products  children ['L-goldbach-cut-797866c4abc80e7498aee9f6', 'L-goldbach-cut-3567230f3d25dea10909628a']
+   L-goldbach-chen-coprime-shift-products  children ['L-goldbach-cut-db636259686a1b727e694ba9', 'L-goldbach-cut-8ef4106550f3a7fe5b04f112']
+   L-goldbach-chen-forced-three  children ['L-goldbach-cut-73ba2e7b574babbaab3c31cf', 'L-goldbach-cut-dae3f4581b89277b153768f8']
+   L-goldbach-chen-forced-three  children ['L-goldbach-cut-898fa028eaebe0acd1c341cd', 'L-goldbach-cut-5bfcd5be3b060149f0340fd4']
+   L-goldbach-chen-moving-asymmetric-band  children ['L-goldbach-cut-077956e37329beac7e64ae49', 'L-goldbach-cut-a4aa0b90096f417aeea1dddb']
+   L-goldbach-chen-moving-asymmetric-band  children ['L-goldbach-cut-a2d7bcd1ed4aa4785486b58c', 'L-goldbach-cut-793d60458a7fc2ddba447acb']
+   L-goldbach-chen-opposite-shifts  children ['L-goldbach-cut-f79421fd22c36f28d519109f', 'L-goldbach-cut-76173d4d7b3c93cffbe5eb4e']
+   L-goldbach-chen-opposite-shifts  children ['L-goldbach-cut-24493166608cc9fd082eccfc', 'L-goldbach-cut-6f25e1e872e51cd11bbb74f2']
+   L-goldbach-chen-prescribed-progressions  children ['L-goldbach-cut-53a0bcfb88a26d9e7b6714c2', 'L-goldbach-cut-266de9ba1ba8325259de9778']
+   L-goldbach-chen-short-target-window  children ['L-goldbach-cut-5601652dc941347701e20e9d', 'L-goldbach-cut-d3e734e8fd3a0edd50292ec1']
+   L-goldbach-chen-short-target-window  children ['L-goldbach-cut-afead159beeb1193cbaf92f1', 'L-goldbach-cut-a2c25362f33d5334b70aa902']
+   L-goldbach-chen-sparse-cubic-targets  children ['L-goldbach-cut-dbfd06898d9ab56581f0c08f', 'L-goldbach-cut-7e4bafe6432c6ad53089379d']
+   L-goldbach-chen-sparse-cubic-targets  children ['L-goldbach-cut-ac06917b2adf0fb81b56f1ad', 'L-goldbach-cut-c0e03b8cb74ae89c20e8e7da']
+   L-goldbach-chen-square-targets  children ['L-goldbach-cut-d2e2be52919910bd7423b946', 'L-goldbach-cut-fd20ab2a7b80c796843e25e1']
+   total 260

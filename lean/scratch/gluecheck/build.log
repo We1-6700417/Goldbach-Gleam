@@ -1,0 +1,11 @@
+⚠ [18252/18253] Built Conjectures.Cuts.GlueCheckTmp (28s)
+warning: Conjectures\Cuts\GlueCheckTmp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures/Cuts/GlueCheckTmp.lean:66:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Conjectures/Cuts/GlueCheckTmp.lean:66:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18253/18253] Ran Conjectures.Cuts.GlueCheckTmp:irArts
+warning: Conjectures\Cuts\GlueCheckTmp.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18253 jobs).

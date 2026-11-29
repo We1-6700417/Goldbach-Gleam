@@ -1,0 +1,223 @@
+145 explicit short tasks
+L-goldba d=0 pts= 403 cl=1 takes=False live=3 :: let z := fun n : ℕ => L n - (1 : ℝ); RiemannHypothesis → ∃ C : ℝ, 0 < C ∧ ∀ N : ℕ, 2 ≤ N → |∑ a ∈ Finset.Icc 1 N, ∑ b ∈ Finset.Icc 1 (N-a), z a * z b| ≤ C*(N : ℝ)*(Real.log (N : ℝ))^2
+        -> ['7bf5d6a4', 'c9633939'] by yaheya12138-cmyk
+        -> ['0c047739', '94ff3067'] by wan-zixin
+        -> ['5100bc7e', 'cc757ec7'] by p60src
+L-goldba d=0 pts=1173 cl=4 takes=False live=3 :: ∀ (q a n : ℕ), 3 ≤ q → q ≤ 105 → a < q → Nat.Coprime a q → 8000000000 ≤ n → |(∑ k ∈ (Finset.range (n+1)).filter (fun k => k % q = a % q), L k) - (n:ℝ)/Nat.totient q| ≤ (n:ℝ)/(840 * Real.log (n:ℝ))
+        -> ['10d8cb57', 'd429e7b2'] by lyl7780
+        -> ['bd41b4a6', '034e8e0f'] by nailaxi
+        -> ['d388b4d4', '667935a6', 'b1330cef'] by waterknife666
+L-goldba d=0 pts=1656 cl=0 takes=False live=3 :: ∀ A : ℝ, 0 < A → ∃ (C : ℝ) (X₀ : ℕ), 0 < C ∧ ∀ X : ℕ, X₀ ≤ X → ∃ B : ℕ → ℝ, (∀ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (3 / 5 : ℝ)⌋₊, ∀ a : ℕ, Nat.Coprime a q → |(∑ k ∈ (Finset.Icc 1 X).filter (fun k => k % q = a % q), L k) - (X : ℝ) / (Nat.totient q : ℝ)| ≤ B q) ∧ (∑ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (3 / 5 : ℝ)⌋₊, 
+        -> ['b5766574', 'ed80da70'] by jstzwj
+        -> ['41abc430', 'dec92ba6'] by lixiang90
+        -> ['25237e74', 'c84933de'] by yaheya12138-cmyk
+L-goldba d=0 pts= 421 cl=1 takes=False live=3 :: let S := fun (N : ℕ) (x : ℝ) => ∑ m ∈ Finset.range N, ((L m : ℝ) : ℂ) * Complex.exp (((2*Real.pi*(m : ℝ)*x : ℝ) : ℂ)*Complex.I); ∀ η : ℝ, 0 < η → ∃ N₀ : ℕ, ∀ N q : ℕ, N₀ ≤ N → 2 ≤ N → ∀ a : ℤ, ∀ x : ℝ, 0 < q → q^2 ≤ N → Nat.Coprime a.natAbs q → let e := |x - (a : ℝ)/(q : ℝ)|; e ≤ 1/((q : ℝ)*Real.sqr
+        -> ['2ba004c9', '88b61f69'] by lyofficial
+        -> ['6868986e', '62365a78'] by carinanebula18131
+        -> ['6bda6019', '75027eaa', 'c7e4f3fa'] by 1285687szc-beep
+L-goldba d=0 pts= 271 cl=1 takes=True live=2 :: let M0 : ℝ := Real.eulerMascheroniConstant + ∑' p : Nat.Primes, (Real.log (1 - 1 / (p.1 : ℝ)) + 1 / (p.1 : ℝ)); ∀ x : ℝ, Real.exp 10 < x → x ≤ (10 : ℝ) ^ 12 → Real.log (Real.log x) + M0 - (2.964e-6 : ℝ) / Real.log x ≤ (∑ p ∈ (Finset.range (Nat.ceil x)).filter Nat.Prime, (1 : ℝ) / (p : ℝ)) ∧ (∑ p ∈ (
+        -> ['a2d150b7', 'f5982222'] by lichenguang6
+        -> ['0d103f76', 'a1a3ec15', '45d648a9', '759a0ee7'] by waterknife666
+L-goldba d=0 pts= 271 cl=1 takes=False live=3 :: let M0 : ℝ := Real.eulerMascheroniConstant + ∑' p : Nat.Primes, (Real.log (1 - 1 / (p.1 : ℝ)) + 1 / (p.1 : ℝ)); ∀ x : ℝ, (10 : ℝ) ^ 12 < x → Real.log (Real.log x) + M0 - (2.964e-6 : ℝ) / Real.log x ≤ (∑ p ∈ (Finset.range (Nat.ceil x)).filter Nat.Prime, (1 : ℝ) / (p : ℝ)) ∧ (∑ p ∈ (Finset.range (Nat.
+        -> ['0591a6f0', '873df04f', '8a27856c', '09b054c4'] by skayla2007
+        -> ['f8cbe73a', '7e2611df', 'db37fed1'] by wan-zixin
+        -> ['000cdd76', '19b04fac'] by waterknife666
+L-goldba d=0 pts= 390 cl=1 takes=True live=2 :: let S := fun (N : ℕ) (x : ℝ) => ∑ m ∈ Finset.range N, ((L m : ℝ) : ℂ) * Complex.exp (((2*Real.pi*(m : ℝ)*x : ℝ) : ℂ)*Complex.I); ∀ η : ℝ, 0 < η → ∃ N₀ : ℕ, ∀ N p : ℕ, N₀ ≤ N → 2 ≤ N → Nat.Prime p → let q := p^2; q^2 ≤ N → N ≤ 4*q^2 → ∀ a : ℤ, Nat.Coprime a.natAbs q → ∀ e : ℝ, |e| ≤ 1/((q : ℝ)*Real.s
+        -> ['785caaca', 'a315e3c3', 'edf57c34'] by shuosachiko
+        -> ['ffa0c492', '5a863f24', 'cab19b21'] by canglongjun
+L-goldba d=0 pts= 396 cl=1 takes=True live=2 :: let S := fun (N : ℕ) (x : ℝ) => ∑ m ∈ Finset.range N, ((L m : ℝ) : ℂ) * Complex.exp (((2*Real.pi*(m : ℝ)*x : ℝ) : ℂ)*Complex.I); ∀ η : ℝ, 0 < η → ∃ N₀ : ℕ, ∀ N : ℕ, N₀ ≤ N → 2 ≤ N → ∀ a : ℕ → ℕ, (∀ q : ℕ, Nat.Prime q → a q < q ∧ Nat.Coprime (a q) q) → (∑ q ∈ (Finset.Icc 2 N.sqrt).filter (fun q => Na
+        -> ['4251c7d2', '537846ad', '4b8929eb'] by moriass
+        -> ['17c98b0d', 'acf50401'] by heiheimofeng-beep
+0c047739 d=1 pts= 156 cl=1 takes=True live=0 :: have x1 : ℕ → ℝ := fun (x1 : ℕ) => L x1 - (1 : ℝ); RiemannHypothesis → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∀ (x5 : ℕ), (2 : ℕ) ≤ x5 → |∑ x7 ∈ Finset.Icc (1 : ℕ) x5, ∑ x8 ∈ Finset.Icc (1 : ℕ) (x5 - x7), x1 x7 * x1 x8| ≤ x3 * ↑x5 * Real.log ↑x5 ^ (2 : ℕ)
+7bf5d6a4 d=1 pts= 153 cl=0 takes=True live=1 :: have x1 : ℕ → ℝ := fun (x1 : ℕ) => L x1 - (1 : ℝ); have x2 : ℕ → ℝ := fun (x2 : ℕ) => ∑ x3 ∈ Finset.Icc (1 : ℕ) x2, ∑ x4 ∈ Finset.Icc (1 : ℕ) (x2 - x3), x1 x3 * x1 x4; RiemannHypothesis → ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∀ (x5 : ℕ), (1 : ℕ) ≤ x5 → |x2 ((2 : ℕ) ^ x5)| ≤ x4 * ↑((2 : ℕ) ^ x5) * Real.log ↑((2
+        -> ['64e3ef98', 'e44d56f0'] by mochi-wang
+c9633939 d=1 pts= 153 cl=0 takes=True live=1 :: have x1 : ℕ → ℝ := fun (x1 : ℕ) => L x1 - (1 : ℝ); have x2 : ℕ → ℝ := fun (x2 : ℕ) => ∑ x3 ∈ Finset.Icc (1 : ℕ) x2, ∑ x4 ∈ Finset.Icc (1 : ℕ) (x2 - x3), x1 x3 * x1 x4; RiemannHypothesis → ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∀ (x5 x6 : ℕ), (1 : ℕ) ≤ x5 → (2 : ℕ) ^ x5 ≤ x6 → x6 < (2 : ℕ) ^ (x5 + (1 : ℕ)) → |x2
+        -> ['ed47bc43', '7a6d4089'] by haoran-yao
+e44d56f0 d=2 pts=  92 cl=0 takes=True live=0 :: RiemannHypothesis → ∃ x, (0 : ℝ) < x2 ∧ ∀ (x3 : ℕ), (1 : ℕ) ≤ x3 → |∑ x5 ∈ Finset.Icc (1 : ℕ) ((2 : ℕ) ^ x3), ∑ x6 ∈ Finset.Icc (1 : ℕ) ((2 : ℕ) ^ x3 - x5) with x6 ≠ x5, (L x5 - (1 : ℝ)) * (L x6 - (1 : ℝ))| ≤ x2 * ↑((2 : ℕ) ^ x3) * Real.log ↑((2 : ℕ) ^ x3) ^ (2 : ℕ)
+b664f921 d=2 pts= 222 cl=1 takes=True live=0 :: ∃ (x1 : ℕ),   ∀ x2 ≥ x1,     have x4 : ℕ := (2 : ℕ) ^ x2;     have x5 : ℕ := (2 : ℕ) ^ (x2 - x2 / (4 : ℕ));     have x6 : ℕ := (2 : ℕ) ^ (x2 / (4 : ℕ) - (3 : ℕ));     have x7 : ℕ → ℕ → ℕ := fun (x7 x8 : ℕ) => x4 / (2 : ℕ) + x7 * x5 + x8;     (8951 : ℝ) * ↑x4 / (80000 : ℝ) + ↑x4 / (1000 : ℝ) ≤ ∑ x8 ∈
+f6bb4c8d d=1 pts= 114 cl=0 takes=True live=0 :: ∀ x, (0 : ℝ) < x1 → ∀ (x3 : ℝ), (0 : ℝ) < x3 → ∃ (x5 : ℕ), ∀ x6 ≥ x5, ↑{x8 : ℕ | x8 ∈ Finset.Ioc x6 ((2 : ℕ) * x6) ∧ Even x8 ∧ ∑ x9 ∈ Finset.range (x8 + (1 : ℕ)), L x9 * L (x8 - x9) ≤ x1 * √↑x8 * Real.log ↑x8}.ncard ≤ x3 * √↑x6
+034e8e0f d=1 pts= 214 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → (30 : ℕ) < x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+        -> ['403fef03', '2597ca98'] by qxingyshu
+04df4eba d=3 pts=  87 cl=0 takes=True live=1 :: ∀ (x1 : ℕ), (8000000000 : ℕ) ≤ x1 → x1 ≤ 10^11 → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+        -> ['845e4537', '205278aa'] by ranxu10
+06dcbd39 d=3 pts=  82 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (15 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+09d6deb0 d=3 pts=  94 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (9000000000 : ℕ) → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['526004f1', 'a39e4a8c'] by asueropoe
+0e40b955 d=3 pts= 290 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['3674f293', '7fbdc393'] by ranxu10
+10d8cb57 d=1 pts= 406 cl=1 takes=True live=2 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['6fbd0269', 'f8f016fc'] by lyl7780
+        -> ['e8199691', '5d4520f6'] by olivershould
+1456d31e d=2 pts= 104 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (31 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → ∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+15e4e6eb d=2 pts= 100 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+        -> ['601166c7', '06dcbd39'] by asueropoe
+205278aa d=4 pts=  71 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), (50000000000 : ℕ) ≤ x1 → x1 ≤ 10^11 → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+2157a709 d=2 pts=  18 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (10 : ℕ) → (5 : ℕ) < x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+23b8b816 d=4 pts=  63 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), (8000000000 : ℕ) ≤ x1 → x1 ≤ 10^12 → (1024 : ℕ) ∣ x1 - (8000000000 : ℕ) → |∑ x5 ∈ Finset.range (x1 + (1 : ℕ)), L x5 - ↑x1| ≤ (2 : ℝ) * √↑x1
+2597ca98 d=2 pts=  95 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → (30 : ℕ) < x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → -(↑x3 / ((840 : ℝ) * Real.log ↑x3)) ≤ ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient
+28c28816 d=4 pts=  83 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → ¬(4 : ℕ) ∣ x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+2dad3973 d=4 pts=  70 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), (500000000000 : ℕ) ≤ x1 → x1 ≤ 10^12 → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+3205ff2d d=3 pts= 296 cl=1 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+3585934a d=2 pts= 104 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (31 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → -(↑x3 / ((840 : ℝ) * Real.log ↑x3)) ≤ ∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient
+3674f293 d=4 pts=  82 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → Nat.Prime x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+388db3aa d=4 pts=  83 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → (4 : ℕ) ∣ x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+403fef03 d=2 pts=  95 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → (30 : ℕ) < x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+44a9020b d=2 pts=  80 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - (∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9.Coprime x1, L x9) / ↑x1.totient| ≤ ↑x3 / ((10080 : ℝ) * Real.log ↑x3)
+47ef845d d=4 pts=  85 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → ¬(4 : ℕ) ∣ x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+48996f71 d=2 pts= 294 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+        -> ['cb0cf2fd', '6e0f1bf5'] by ranxu10
+4965c3c4 d=2 pts= 110 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+525253c7 d=4 pts=  70 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), 10^11 ≤ x1 → x1 ≤ (500000000000 : ℕ) → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+526004f1 d=4 pts=  81 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (15 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (9000000000 : ℕ) → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+5d4520f6 d=2 pts= 103 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - (∑ x10 ∈ Finset.range (x3 + (1 : ℕ)), L x10) / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3 - (94 / 100 : ℝ) * √↑x3 /
+        -> ['eb9d168c', 'af958692'] by shangshanzichuanyue
+601166c7 d=3 pts=  82 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (15 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+667935a6 d=1 pts= 174 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (11 : ℕ) ≤ x1 → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+6e0f1bf5 d=3 pts=  81 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → ¬Nat.Prime x1 → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+6fbd0269 d=2 pts= 349 cl=1 takes=False live=3 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['3205ff2d', '96d2f5bb'] by zhongguojwj
+        -> ['e902bc0f', 'c9e7e688'] by esythium
+        -> ['09d6deb0', 'ae6c3708'] by dolphin899
+7fbdc393 d=4 pts=  82 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → ¬Nat.Prime x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+845e4537 d=4 pts=  71 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), (8000000000 : ℕ) ≤ x1 → x1 ≤ (50000000000 : ℕ) → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+847f14d5 d=2 pts=  80 cl=0 takes=True live=0 :: ∀ (x1 : ℕ), 10^12 ≤ x1 → |∑ x3 ∈ Finset.range (x1 + (1 : ℕ)), L x3 - ↑x1| ≤ ↑x1 / ((10080 : ℝ) * log(x))
+92a44ec3 d=2 pts= 294 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+96d2f5bb d=3 pts= 291 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['c1e9ee5b', '47ef845d'] by ranxu10
+9713908c d=2 pts= 100 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → -(↑x3 / ((840 : ℝ) * Real.log ↑x3)) ≤ ∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient
+9735a555 d=3 pts=  87 cl=0 takes=True live=1 :: ∀ (x1 : ℕ), 10^11 ≤ x1 → x1 ≤ 10^12 → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+        -> ['525253c7', '2dad3973'] by ranxu10
+a39e4a8c d=4 pts=  78 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → (15 : ℕ) ≤ x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (9000000000 : ℕ) → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+ae6c3708 d=3 pts=  94 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (9000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+b1330cef d=1 pts= 174 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (31 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+        -> ['1456d31e', '3585934a'] by qxingyshu
+b2874018 d=3 pts= 289 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['388db3aa', '28c28816'] by ranxu10
+bd41b4a6 d=1 pts= 214 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x1 ≤ (30 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+        -> ['15e4e6eb', '9713908c'] by qxingyshu
+c1e9ee5b d=4 pts=  85 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Even x1 → (4 : ℕ) ∣ x1 → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ (10 : ℕ) ^ (10 : ℕ) → |∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, L x12 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+c9e7e688 d=3 pts= 255 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ),   (3 : ℕ) ≤ x1 →     x1 ≤ (105 : ℕ) →       x2 < x1 →         x2.Coprime x1 →           have x8 : ℕ := Min.min ((10 : ℕ) ^ (10 : ℕ)) ((8000000000 : ℕ) + (175000 : ℕ) * x1.totient * x3);           ↑x8 / ↑x1.totient - ∑ x9 ∈ Finset.range (x8 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 ≤ 
+cb0cf2fd d=3 pts=  81 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → Odd x1 → Nat.Prime x1 → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+d388b4d4 d=1 pts= 174 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (10 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+        -> ['dda15d2a', '2157a709'] by c0d805e15c550432
+d429e7b2 d=1 pts= 406 cl=1 takes=False live=3 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+        -> ['48996f71', '92a44ec3'] by zhongguojwj
+        -> ['4965c3c4', 'e20ff814'] by ranxu10
+        -> ['4b6310b7', '528a1611', '847f14d5', '44a9020b'] by ly1498210563
+dda15d2a d=2 pts=  18 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (10 : ℕ) → x1 ≤ (5 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((840 : ℝ) * Real.log ↑x3)
+e20ff814 d=2 pts= 108 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (31 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → 10^12 ≤ x3 → |∑ x9 ∈ Finset.range (x3 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)
+e8199691 d=2 pts= 103 cl=0 takes=True live=1 :: ∀ (x1 : ℕ), (8000000000 : ℕ) ≤ x1 → x1 ≤ 10^12 → |SumLambda - ↑x1| ≤ (94 / 100 : ℝ) * √↑x1
+        -> ['04df4eba', '9735a555'] by asueropoe
+e902bc0f d=3 pts= 260 cl=1 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ),   (3 : ℕ) ≤ x1 →     x1 ≤ (105 : ℕ) →       x2 < x1 →         x2.Coprime x1 →           have x8 : ℕ := Min.min ((10 : ℕ) ^ (10 : ℕ)) ((8000000000 : ℕ) + (175000 : ℕ) * x1.totient * x3);           ∑ x9 ∈ Finset.range (x8 + (1 : ℕ)) with x9 % x1 = x2 % x1, L x9 - ↑x8 / ↑x1.totient ≤ 
+ea7100b1 d=4 pts=  63 cl=0 takes=True live=0 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (8000000000 : ℕ) ≤ x3 → x3 ≤ 10^12 → (1024 : ℕ) ∣ x3 - (8000000000 : ℕ) → |∑ x11 ∈ Finset.range (x3 + (1 : ℕ)) with x11 % x1 = x2 % x1, L x11 - ↑x3 / ↑x1.totient| ≤ (2 : ℝ) * √↑x3
+f8f016fc d=2 pts= 344 cl=0 takes=True live=1 :: ∀ (x1 x2 x3 : ℕ), (3 : ℕ) ≤ x1 → x1 ≤ (105 : ℕ) → x2 < x1 → x2.Coprime x1 → (10 : ℕ) ^ (10 : ℕ) ≤ x3 → x3 ≤ 10^12 → |∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, L x10 - ↑x3 / ↑x1.totient| ≤ (4 : ℝ) * √↑x3 + Real.log ↑x3
+        -> ['0e40b955', 'b2874018'] by zhongguojwj
+b5766574 d=1 pts= 274 cl=1 takes=True live=1 :: ∀ x, (0 : ℝ) < x1 → ∃ (x3 : ℝ) (x4 : ℕ), (0 : ℝ) < x3 ∧ ∀ (x5 : ℕ), x4 ≤ x5 → ∃ (x7 : ℕ → ℝ), (∀ x8 ∈ Finset.Icc (1 : ℕ) ⌊(↑x5 : ℝ) ^ (1 / 2 : ℝ)⌋₊, ∀ (x10 : ℕ), x10.Coprime x8 → |∑ x12 ∈ Finset.Icc (1 : ℕ) x5 with x12 % x8 = x10 % x8, (L : ℕ → ℝ) x12 - (↑x5 : ℝ) / (↑x8.totient : ℝ)| ≤ x7 x8) ∧ ∑ x8
+        -> ['b9dbb5de', '4c0b2a79'] by pillow0705
+3fd4a05b d=2 pts=  65 cl=0 takes=True live=0 :: ∀ x (x2 : ℕ) [x3 : NeZero x2] (x4 : DirichletCharacter ℂ x2), 73.2 ≤ x1 → (3 : ℕ) ≤ x2 → x4 ≠ (1 : DirichletCharacter ℂ x2) → ‖∑ x8 ∈ Finset.Icc (1 : ℕ) ⌊x1⌋₊, ↑(L x8) * x4 ↑x8‖ ≤ √x1 * (log(x) ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x2 * log(x) / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * log(x) + (1 
+c4ac75d8 d=2 pts=  74 cl=1 takes=True live=0 :: ∀ x (x2 : ℕ) [x3 : NeZero x2], 73.2 ≤ x1 → ‖∑ x5 ∈ Finset.Icc (1 : ℕ) ⌊x1⌋₊, ↑(L x5) * (1 : DirichletCharacter ℂ x2) ↑x5 - ↑x1‖ ≤ √x1 * (log(x) ^ (2 : ℕ) / ((8 : ℝ) * Real.pi)) + ↑x2.primeFactors.card * log(x)
+82309841 d=2 pts=  24 cl=0 takes=True live=0 :: ∀ x, (0 : ℝ) < x1 → ∃ (x3 : ℕ), ∀ x4 ≥ x3, (2 : ℕ) ≤ x4 → ∀ (x7 : ℚ), ∀ x8 ≤ x4, ↑x4 / √↑x7.den + √(↑x4 * ↑x7.den) < ↑x8 ^ (4 / 5 : ℝ) → ‖∑ x11 ∈ Finset.range x8, ↑(L x11) * Complex.exp (↑((2 : ℝ) * Real.pi * ↑x11 * ↑x7) * Complex.I)‖ ≤ ↑x4 ^ x1 * (↑x4 / √↑x7.den + √(↑x4 * ↑x7.den))
+c7e4f3fa d=1 pts= 107 cl=1 takes=True live=1 :: ∀ x, (0 : ℝ) < x1 → ∃ (x3 : ℕ), ∀ x4 ≥ x3, (2 : ℕ) ≤ x4 → ∀ (x7 : ℚ), ∀ x8 ≤ x4, ‖∑ x10 ∈ Finset.range x8, ↑(L x10) * Complex.exp (↑((2 : ℝ) * Real.pi * ↑x10 * ↑x7) * Complex.I)‖ ≤ ↑x4 ^ x1 * (↑x4 / √↑x7.den + √(↑x4 * ↑x7.den))
+        -> ['339ef1fa', '82309841'] by ly1498210563
+0d103f76 d=1 pts= 176 cl=0 takes=True live=1 :: [M0]; ∀ x, Real.exp (10 : ℝ) < x2 → x2 ≤ 10^8 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+        -> ['68e1f261', 'ca7fe7b3'] by cappuchira
+45d648a9 d=1 pts= 180 cl=1 takes=True live=0 :: [M0]; ∀ x, 10^8 < x2 → x2 ≤ 10^12 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+759a0ee7 d=1 pts= 175 cl=0 takes=True live=1 :: [M0]; ∀ x, 10^8 < x2 → x2 ≤ 10^12 → Sum1/p ≤ loglog+M0 + (2 : ℝ) / (√x2 * Real.log x2)
+        -> ['2c7def84', 'dcc4816f'] by tinuviel-47
+a2d150b7 d=2 pts= 254 cl=0 takes=True live=0 :: [M0]; ∀ x, Real.exp (10 : ℝ) < x2 → x2 ≤ 10^12 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+f5982222 d=2 pts= 254 cl=0 takes=True live=1 :: [M0]; ∀ x, Real.exp (10 : ℝ) < x2 → x2 ≤ 10^12 → Sum1/p ≤ loglog+M0 + (2 : ℝ) / (√x2 * Real.log x2)
+        -> ['298ca154', 'af2b1075'] by lichenguang6
+00d8203e d=1 pts= 235 cl=0 takes=True live=1 :: [M0]; ∀ x, Real.exp (10 : ℝ) < x2 → x2 ≤ 10^12 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p ∧ Sum1/p ≤ loglog+M0 + (2 : ℝ) / (√x2 * Real.log x2)
+        -> ['a2d150b7', 'f5982222'] by qxingyshu
+751981d2 d=1 pts= 235 cl=0 takes=True live=0 :: [M0]; ∀ (x2 : ℕ), 10^12 ≤ x2 → ∑ x4 ∈ Finset.range (x2 + (1 : ℕ)) with Nat.Prime x4, (1 : ℝ) / (↑x4 : ℝ) ≤ Real.log (Real.log (↑x2 : ℝ)) + x1 + 6836e-9 / Real.log (↑x2 : ℝ)
+8a362d9d d=1 pts= 235 cl=0 takes=True live=0 :: [M0]; ∀ (x2 : ℕ), 10^12 < x2 → Real.log (Real.log (↑x2 : ℝ)) + x1 - 2964e-9 / Real.log (↑x2 : ℝ) ≤ ∑ x4 ∈ Finset.range x2 with Nat.Prime x4, (1 : ℝ) / (↑x4 : ℝ)
+f76b5d25 d=1 pts=  94 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^12 < x2 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p ∧ Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+000cdd76 d=1 pts= 168 cl=0 takes=True live=1 :: [M0]; ∀ x, 10^12 < x2 → x2 ≤ 10^15 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p ∧ Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+        -> ['afbf366e', '6692165c'] by qxingyshu
+006e54c2 d=3 pts= 126 cl=1 takes=True live=0 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^12 → |psi x1 - x1| ≤ 0.94 * √x1
+00ccd645 d=2 pts= 116 cl=0 takes=True live=0 :: ∀ x, 10^19 ≤ x1 → log(x) ≤ (3000 : ℝ) → psi x1 - x1 ≤ 875e-9 * x1 / log(x)
+0591a6f0 d=1 pts= 227 cl=0 takes=True live=2 :: ∀ x, 10^6 ≤ x1 → x1 ≤ 10^10 → |psi x1 - x1| ≤ 0.94 * √x1
+        -> ['a93f61f6', 'beaa3a0a'] by qxingyshu
+        -> ['72976370', '8e78ac21'] by dolphin899
+09370bd9 d=4 pts=  16 cl=0 takes=True live=0 :: ∀ x, 10^8 ≤ x1 → x1 ≤ 10^9 → (5 : ℝ) * 10^8 < x1 → psi x1 - x1 ≤ 0.94 * √x1
+09b054c4 d=1 pts= 231 cl=1 takes=True live=1 :: ∀ x1 > (2 : ℝ), (3000 : ℝ) ≤ log(x) → |theta x1 - x1| ≤ 9e-7 * x1 / log(x)
+        -> ['75a92d36', '76de8de1'] by qxingyshu
+0a0425c6 d=2 pts= 216 cl=0 takes=True live=1 :: ∀ x, Real.exp (100 : ℝ) < x1 → ∑ x3 ∈ Finset.range ⌈x1⌉₊ with Nat.Prime x3, (1 : ℝ) / (↑x3 : ℝ) ≤ Real.log (log(x)) + (Real.eulerMascheroniConstant + ∑' (x3 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ))) + 6836e-9 / log(x)
+        -> ['e6435687', '87169808'] by qxingyshu
+0bd618e7 d=2 pts= 133 cl=0 takes=True live=1 :: [M0]; ∀ x, 10^15 < x2 → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+        -> ['3b4d32ab', '4f8c7de3'] by qxingyshu
+16e69cc9 d=3 pts= 106 cl=0 takes=True live=1 :: ∀ x, 10^6 ≤ x1 → x1 ≤ 10^8 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['92f50977', '3627ce5a', '91daeb7e', '38cf5717'] by waltt1213
+19b04fac d=1 pts= 172 cl=0 takes=True live=1 :: [M0]; ∀ x, 10^15 < x2 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p ∧ Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+        -> ['47d0aca2', '0bd618e7'] by qxingyshu
+1a1dc874 d=3 pts=  89 cl=0 takes=True live=0 :: [M0]; ∀ x, Real.exp (100 : ℝ) < x2 → (3000 : ℝ) ≤ Real.log x2 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+200a38c5 d=2 pts=  16 cl=0 takes=True live=0 :: ∀ x, Real.exp (100 : ℝ) < x1 → |theta x1 - x1| ≤ (1 / 1000000 : ℝ) * x1 / log(x)
+2118c34d d=3 pts=  92 cl=0 takes=True live=1 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^14 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['fc99b64f', '8c02877d'] by ranxu10
+2e9a920e d=3 pts= 105 cl=0 takes=True live=0 :: ∀ x, 10^14 ≤ x1 → x1 ≤ 10^19 → psi x1 - x1 ≤ 0.94 * √x1
+3034fd8e d=2 pts=  74 cl=0 takes=True live=0 :: ∀ x, 10^15 ≤ x1 → x1 ≤ 10^19 → |psi x1 - x1| ≤ 0.94 * √x1
+3627ce5a d=4 pts=  38 cl=0 takes=True live=0 :: theta (67108864 : ℝ) - theta (33554432 : ℝ) ≤ (67100616 : ℝ) - (33550426 : ℝ) ∧ ∀ x, (33554432 : ℝ) ≤ x1 → x1 ≤ (67108864 : ℝ) → theta x1 - theta (33554432 : ℝ) ≤ x1 - 0.23 * √x1 - (33550426 : ℝ)
+3a605e8f d=3 pts=  97 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^15 < x2 → x2 ≤ 10^19 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+3b4d32ab d=3 pts=  98 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^15 < x2 → x2 ≤ 10^19 → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+3ee7d2dd d=3 pts=  97 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^19 < x2 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+44924341 d=2 pts= 112 cl=0 takes=True live=0 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^19 → -(0.94 * √x1) ≤ psi x1 - x1
+47d0aca2 d=2 pts= 133 cl=0 takes=True live=1 :: [M0]; ∀ x, 10^15 < x2 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+        -> ['3a605e8f', '3ee7d2dd'] by qxingyshu
+4e83d4ee d=2 pts= 116 cl=0 takes=True live=0 :: ∀ x, 10^19 ≤ x1 → log(x) ≤ (3000 : ℝ) → -(875e-9 * x1 / log(x)) ≤ psi x1 - x1
+4f8c7de3 d=3 pts=  98 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^19 < x2 → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+5d44a52a d=3 pts= 102 cl=0 takes=True live=1 :: ∀ x, 10^8 ≤ x1 → x1 ≤ 10^9 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['b628c706', '09370bd9'] by c0d805e15c550432
+62a7d6af d=3 pts= 102 cl=0 takes=True live=0 :: ∀ x, 10^9 ≤ x1 → x1 ≤ 10^10 → psi x1 - x1 ≤ 0.94 * √x1
+644146d1 d=3 pts= 122 cl=0 takes=True live=0 :: ∀ x, 10^12 < x1 → x1 ≤ 10^14 → |psi x1 - x1| ≤ 0.94 * √x1
+6692165c d=2 pts= 153 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^12 < x2 → x2 ≤ 10^15 → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+6aedbdd9 d=3 pts=  98 cl=0 takes=True live=0 :: ∀ x, 10^8 < x1 → x1 ≤ 10^10 → psi x1 - x1 ≤ 0.94 * √x1
+6e4dfbb5 d=3 pts=  89 cl=0 takes=True live=1 :: [M0]; ∀ x, Real.exp (100 : ℝ) < x2 → Real.log x2 ≤ (3000 : ℝ) → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+        -> ['fc9b09c3', 'b93db93f'] by ranxu10
+72976370 d=2 pts=  96 cl=0 takes=True live=0 :: ∀ x, 10^6 ≤ x1 → x1 ≤ 10^8 → |psi x1 - x1| ≤ 0.94 * √x1
+75a92d36 d=2 pts= 115 cl=0 takes=True live=0 :: ∀ x, (2 : ℝ) < x1 → (3000 : ℝ) ≤ log(x) → theta x1 - x1 ≤ 9e-7 * x1 / log(x)
+76de8de1 d=2 pts= 115 cl=0 takes=True live=0 :: ∀ x, (2 : ℝ) < x1 → (3000 : ℝ) ≤ log(x) → -(9e-7 * x1 / log(x)) ≤ theta x1 - x1
+79e31153 d=2 pts= 159 cl=0 takes=True live=1 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^14 → |psi x1 - x1| ≤ 0.94 * √x1
+        -> ['006e54c2', '644146d1'] by sghhhh
+7e2611df d=1 pts= 219 cl=0 takes=True live=0 :: ∀ x, 10^12 < x1 → x1 ≤ Real.exp (100 : ℝ) → ∑ x4 ∈ Finset.range ⌈x1⌉₊ with Nat.Prime x4, (1 : ℝ) / (↑x4 : ℝ) ≤ Real.log (log(x)) + (Real.eulerMascheroniConstant + ∑' (x4 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x4 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x4 : ℕ) : ℝ))) + 6836e-9 / log(x)
+862b4e02 d=2 pts= 216 cl=0 takes=True live=1 :: ∀ x, Real.exp (100 : ℝ) < x1 → Real.log (log(x)) + (Real.eulerMascheroniConstant + ∑' (x3 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x3 : ℕ) : ℝ))) - 2964e-9 / log(x) ≤ ∑ x3 ∈ Finset.range ⌈x1⌉₊ with Nat.Prime x3, (1 : ℝ) / (↑x3 : ℝ)
+        -> ['6e4dfbb5', '1a1dc874'] by qxingyshu
+87169808 d=3 pts=  87 cl=0 takes=True live=0 :: [M0]; ∀ x, Real.exp (100 : ℝ) < x2 → (3000 : ℝ) ≤ Real.log x2 → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+873df04f d=1 pts= 227 cl=0 takes=False live=3 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^19 → |psi x1 - x1| ≤ 0.94 * √x1
+        -> ['79e31153', 'b5b9f08c'] by huler-cloud
+        -> ['c68c5d26', '44924341'] by qxingyshu
+        -> ['8a0bbbc3', '3034fd8e'] by ranxu10
+8a0bbbc3 d=2 pts=  71 cl=0 takes=True live=0 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^15 → |psi x1 - x1| ≤ 0.94 * √x1
+8a27856c d=1 pts= 227 cl=0 takes=True live=2 :: ∀ x, 10^19 ≤ x1 → log(x) ≤ (3000 : ℝ) → |psi x1 - x1| ≤ 875e-9 * x1 / log(x)
+        -> ['00ccd645', '4e83d4ee'] by qxingyshu
+        -> ['9c7eadfe', 'ccdbfd8e'] by ranxu10
+8c02877d d=4 pts=  77 cl=0 takes=True live=0 :: ∀ x, 10^12 ≤ x1 → x1 ≤ 10^14 → psi x1 - x1 ≤ 0.94 * √x1
+8e78ac21 d=2 pts=  96 cl=0 takes=True live=0 :: ∀ x, 10^8 ≤ x1 → x1 ≤ 10^10 → |psi x1 - x1| ≤ 0.94 * √x1
+91daeb7e d=4 pts=  38 cl=0 takes=True live=0 :: ∀ x, (67108864 : ℝ) ≤ x1 → x1 ≤ (100000000 : ℝ) → theta x1 - theta (67108864 : ℝ) ≤ x1 - 0.23 * √x1 - (67100616 : ℝ)
+92f50977 d=4 pts=  43 cl=1 takes=True live=0 :: theta (33554432 : ℝ) ≤ (33550426 : ℝ) ∧ ∀ x, (1000000 : ℝ) ≤ x1 → x1 ≤ (33554432 : ℝ) → theta x1 ≤ x1 - 0.23 * √x1
+9c7eadfe d=2 pts= 113 cl=0 takes=True live=0 :: ∀ x, 10^19 ≤ x1 → log(x) ≤ (1500 : ℝ) → |psi x1 - x1| ≤ 875e-9 * x1 / log(x)
+a288cdcb d=3 pts=  92 cl=0 takes=True live=1 :: ∀ x, 10^14 ≤ x1 → x1 ≤ 10^17 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['e4c40d6a', 'e0184e7f'] by ranxu10
+a93f61f6 d=2 pts= 117 cl=0 takes=True live=2 :: ∀ x, 10^6 ≤ x1 → x1 ≤ 10^10 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['16e69cc9', '5d44a52a', '62a7d6af'] by asueropoe
+        -> ['16e69cc9', '6aedbdd9'] by xiaoyiqiuya
+afbf366e d=2 pts= 153 cl=0 takes=True live=0 :: [M0]; ∀ x, 10^12 < x2 → x2 ≤ 10^15 → loglog+M0 - 2964e-9 / Real.log x2 ≤ Sum1/p
+b5b9f08c d=2 pts= 159 cl=0 takes=True live=1 :: ∀ x, 10^14 ≤ x1 → x1 ≤ 10^19 → |psi x1 - x1| ≤ 0.94 * √x1
+        -> ['2e9a920e', 'f6cbb030'] by kankhause
+b628c706 d=4 pts=  16 cl=0 takes=True live=0 :: ∀ x, 10^8 ≤ x1 → x1 ≤ 10^9 → x1 ≤ (5 : ℝ) * 10^8 → psi x1 - x1 ≤ 0.94 * √x1
+b93db93f d=4 pts=  72 cl=0 takes=True live=0 :: have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / ↑↑x1) + (1 : ℝ) / ↑↑x1); ∀ x, Real.exp (100 : ℝ) < x2 → (1500 : ℝ) ≤ Real.log x2 → Real.log x2 ≤ (3000 : ℝ) → loglog+M0 - 2964e-9 / Real.log x2 ≤ ∑ x6 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x6, (1 : ℝ) / 
+beaa3a0a d=2 pts= 117 cl=0 takes=True live=0 :: ∀ x, 10^6 ≤ x1 → x1 ≤ 10^10 → -(0.94 * √x1) ≤ psi x1 - x1
+c68c5d26 d=2 pts= 112 cl=0 takes=True live=1 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^19 → psi x1 - x1 ≤ 0.94 * √x1
+        -> ['2118c34d', 'a288cdcb', 'fb1d3b36'] by asueropoe
+ccdbfd8e d=2 pts= 114 cl=1 takes=True live=0 :: ∀ x, 10^19 ≤ x1 → (1500 : ℝ) ≤ log(x) → log(x) ≤ (3000 : ℝ) → |psi x1 - x1| ≤ 875e-9 * x1 / log(x)
+e0184e7f d=4 pts=  75 cl=0 takes=True live=0 :: ∀ x, 10^15 ≤ x1 → x1 ≤ 10^17 → psi x1 - x1 ≤ 0.94 * √x1
+e4c40d6a d=4 pts=  75 cl=0 takes=True live=0 :: ∀ x, 10^14 ≤ x1 → x1 ≤ 10^15 → psi x1 - x1 ≤ 0.94 * √x1
+e6435687 d=3 pts=  87 cl=0 takes=True live=0 :: [M0]; ∀ x, Real.exp (100 : ℝ) < x2 → Real.log x2 ≤ (3000 : ℝ) → Sum1/p ≤ loglog+M0 + 6836e-9 / Real.log x2
+f6cbb030 d=3 pts= 109 cl=0 takes=True live=0 :: ∀ x, 10^14 ≤ x1 → x1 ≤ 10^19 → x1 - psi x1 ≤ 0.94 * √x1
+f8cbe73a d=1 pts= 223 cl=1 takes=True live=0 :: ∀ x, 10^12 < x1 → x1 ≤ Real.exp (100 : ℝ) → Real.log (log(x)) + (Real.eulerMascheroniConstant + ∑' (x4 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / (↑(↑x4 : ℕ) : ℝ)) + (1 : ℝ) / (↑(↑x4 : ℕ) : ℝ))) - 2964e-9 / log(x) ≤ ∑ x4 ∈ Finset.range ⌈x1⌉₊ with Nat.Prime x4, (1 : ℝ) / (↑x4 : ℝ)
+fb1d3b36 d=3 pts=  92 cl=0 takes=True live=0 :: ∀ x, 10^17 ≤ x1 → x1 ≤ 10^19 → psi x1 - x1 ≤ 0.94 * √x1
+fc99b64f d=4 pts=  77 cl=0 takes=True live=0 :: ∀ x, 10^10 ≤ x1 → x1 ≤ 10^12 → psi x1 - x1 ≤ 0.94 * √x1
+fc9b09c3 d=4 pts=  72 cl=0 takes=True live=0 :: have x1 : ℝ := Real.eulerMascheroniConstant + ∑' (x1 : Nat.Primes), (Real.log ((1 : ℝ) - (1 : ℝ) / ↑↑x1) + (1 : ℝ) / ↑↑x1); ∀ x, Real.exp (100 : ℝ) < x2 → Real.log x2 ≤ (1500 : ℝ) → loglog+M0 - 2964e-9 / Real.log x2 ≤ ∑ x5 ∈ Finset.range ⌈x2⌉₊ with Nat.Prime x5, (1 : ℝ) / ↑x5
+68d1ccf7 d=2 pts=  86 cl=0 takes=True live=0 :: RiemannHypothesis → ∀ (x2 x3 : ℝ), (10 : ℝ) ^ (13 : ℕ) ≤ x2 → 10^19 ≤ x2 → (0 : ℝ) < x3 → x3 ≤ (1 : ℝ) / (10 : ℝ) ^ (13 : ℕ) → (1 : ℝ) < x3 * x2 → ∫ (x9 : ℝ) in (1 : ℝ)..x2, (theta (((1 : ℝ) + x3) * x9) - theta x9 - x3 * x9) ^ (2 : ℕ) ≤ (25571 / 10000 : ℝ) * x3 * Real.log ((20001 / 10000 : ℝ) / x3) 
+c1e72977 d=1 pts= 229 cl=0 takes=True live=1 :: RiemannHypothesis → ∀ (x2 x3 : ℝ), (10 : ℝ) ^ (13 : ℕ) ≤ x2 → (0 : ℝ) < x3 → x3 ≤ (1 : ℝ) / (10 : ℝ) ^ (13 : ℕ) → (1 : ℝ) < x3 * x2 → ∫ (x8 : ℝ) in (1 : ℝ)..x2, (theta (((1 : ℝ) + x3) * x8) - theta x8 - x3 * x8) ^ (2 : ℕ) ≤ (25571 / 10000 : ℝ) * x3 * Real.log ((20001 / 10000 : ℝ) / x3) * x2 ^ (2 : ℕ
+        -> ['dcf35a60', '68d1ccf7'] by qxingyshu
+dcf35a60 d=2 pts=  88 cl=0 takes=True live=0 :: RiemannHypothesis → ∀ (x2 x3 : ℝ), (10 : ℝ) ^ (13 : ℕ) ≤ x2 → x2 ≤ 10^19 → (0 : ℝ) < x3 → x3 ≤ (1 : ℝ) / (10 : ℝ) ^ (13 : ℕ) → (1 : ℝ) < x3 * x2 → ∫ (x9 : ℝ) in (1 : ℝ)..x2, (theta (((1 : ℝ) + x3) * x9) - theta x9 - x3 * x9) ^ (2 : ℕ) ≤ (25571 / 10000 : ℝ) * x3 * Real.log ((20001 / 10000 : ℝ) / x3) 

@@ -6,8 +6,11 @@ lean/scratch/_build/
 # raw downloads and bulky snapshots (re-creatable from scripts/fetch/)
 papers/*/*.pdf
 papers/*/*.tar.gz
+papers/pdf/
 catalog/snapshots/task_details/
 catalog/snapshots/records/
+catalog/snapshots/live-*/task_details/
+lean/scratch/autoscan/
 
 # logs
 logs/*
