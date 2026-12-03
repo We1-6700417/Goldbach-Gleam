@@ -1,0 +1,228 @@
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.Data.Nat.Log
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+
+namespace MertensFixedLog
+
+open Finset
+
+def scale : ℕ := 2 ^ 50
+
+structure Interval where
+  lo : ℕ
+  hi : ℕ
+
+def Interval.encloses (i : Interval) (x : ℝ) : Prop :=
+  (i.lo : ℝ) ≤ (scale : ℝ) * x ∧ (scale : ℝ) * x ≤ (i.hi : ℝ)
+
+private def ceilDiv (n d : ℕ) : ℕ := (n + d - 1) / d
+
+private theorem div_floor_le (n : ℕ) {d : ℕ} (hd : 0 < d) :
+    ((n / d : ℕ) : ℝ) ≤ (n : ℝ) / (d : ℝ) := by
+  apply (le_div_iff₀ (by exact_mod_cast hd)).2
+  exact_mod_cast Nat.div_mul_le_self n d
+
+private theorem div_le_ceil (n : ℕ) {d : ℕ} (hd : 0 < d) :
+    (n : ℝ) / (d : ℝ) ≤ (ceilDiv n d : ℝ) := by
+  apply (div_le_iff₀ (by exact_mod_cast hd)).2
+  have h := (Nat.div_lt_iff_lt_mul hd).1 (Nat.lt_succ_self (ceilDiv n d))
+  change n + d - 1 < (ceilDiv n d + 1) * d at h
+  rw [Nat.add_mul, Nat.one_mul] at h
+  exact_mod_cast (show n ≤ ceilDiv n d * d by omega)
+
+private def Interval.mul (a b : Interval) : Interval :=
+  ⟨a.lo * b.lo / scale, ceilDiv (a.hi * b.hi) scale⟩
+
+private def Interval.twiceDiv (a : Interval) (d : ℕ) : Interval :=
+  ⟨2 * a.lo / d, ceilDiv (2 * a.hi) d⟩
+
+private def Interval.add (a b : Interval) : Interval := ⟨a.lo + b.lo, a.hi + b.hi⟩
+
+private theorem mul_encloses {a b : Interval} {x y : ℝ}
+    (hx : 0 ≤ x) (hy : 0 ≤ y) (ha : a.encloses x) (hb : b.encloses y) :
+    (a.mul b).encloses (x * y) := by
+  have hScale : 0 < (scale : ℝ) := by norm_num [scale]
+  obtain ⟨haL, haU⟩ := ha
+  obtain ⟨hbL, hbU⟩ := hb
+  have hLow := div_floor_le (a.lo * b.lo) (show 0 < scale by norm_num [scale])
+  have hUp := div_le_ceil (a.hi * b.hi) (show 0 < scale by norm_num [scale])
+  have hProdL := mul_le_mul haL hbL (Nat.cast_nonneg _) (mul_nonneg hScale.le hx)
+  have hProdU := mul_le_mul haU hbU (mul_nonneg hScale.le hy) (Nat.cast_nonneg _)
+  simp only [Nat.cast_mul] at hLow hUp
+  unfold Interval.encloses Interval.mul
+  constructor
+  · refine hLow.trans ((div_le_iff₀ hScale).2 ?_)
+    convert hProdL using 1
+    ring
+  · refine ((le_div_iff₀ hScale).2 ?_).trans hUp
+    convert hProdU using 1
+    ring
+
+private theorem twiceDiv_encloses {a : Interval} {x : ℝ}
+    (ha : a.encloses x) {d : ℕ} (hd : 0 < d) :
+    (a.twiceDiv d).encloses (2 * x / (d : ℝ)) := by
+  have hdR : 0 < (d : ℝ) := by exact_mod_cast hd
+  obtain ⟨haL, haU⟩ := ha
+  have hLow := div_floor_le (2 * a.lo) hd
+  have hUp := div_le_ceil (2 * a.hi) hd
+  simp only [Nat.cast_mul, Nat.cast_ofNat] at hLow hUp
+  unfold Interval.encloses Interval.twiceDiv
+  constructor
+  · refine hLow.trans ((div_le_iff₀ hdR).2 ?_)
+    have h := mul_le_mul_of_nonneg_left haL (by norm_num : (0 : ℝ) ≤ 2)
+    convert h using 1
+    field_simp
+  · refine ((le_div_iff₀ hdR).2 ?_).trans hUp
+    have h := mul_le_mul_of_nonneg_left haU (by norm_num : (0 : ℝ) ≤ 2)
+    convert h using 1
+    field_simp
+
+private theorem add_encloses {a b : Interval} {x y : ℝ}
+    (ha : a.encloses x) (hb : b.encloses y) : (a.add b).encloses (x + y) := by
+  obtain ⟨haL, haU⟩ := ha
+  obtain ⟨hbL, hbU⟩ := hb
+  unfold Interval.encloses Interval.add
+  push_cast
+  rw [mul_add]
+  exact ⟨add_le_add haL hbL, add_le_add haU hbU⟩
+
+private def series (sq power : Interval) (j : ℕ) : ℕ → Interval
+  | 0 => ⟨0, 0⟩
+  | steps + 1 => (power.twiceDiv (2 * j + 1)).add (series sq (power.mul sq) (j + 1) steps)
+
+private theorem series_encloses {sq power : Interval} {y z : ℝ}
+    (hz : 0 ≤ z) (hSq : sq.encloses (y ^ 2)) (hPower : power.encloses z)
+    (j steps : ℕ) : (series sq power j steps).encloses
+      (∑ k ∈ range steps, 2 * (z * (y ^ 2) ^ k) / (2 * ((j + k : ℕ) : ℝ) + 1)) := by
+  induction steps generalizing power z j with
+  | zero => simp [series, Interval.encloses]
+  | succ steps ih =>
+    rw [series, sum_range_succ']
+    have hNext := mul_encloses hz (sq_nonneg y) hPower hSq
+    have hRest := ih (mul_nonneg hz (sq_nonneg y)) hNext (j + 1)
+    have hFirst := twiceDiv_encloses hPower (show 0 < 2 * j + 1 by positivity)
+    have hRestEq : (∑ k ∈ range steps, 2 * (z * (y ^ 2) ^ (k + 1)) /
+        (2 * ((j + (k + 1) : ℕ) : ℝ) + 1)) =
+      ∑ k ∈ range steps, 2 * (z * y ^ 2 * (y ^ 2) ^ k) /
+        (2 * ((j + 1 + k : ℕ) : ℝ) + 1) := by
+      refine sum_congr rfl fun k _ => ?_
+      rw [show j + (k + 1) = j + 1 + k by omega, pow_succ]
+      ring
+    rw [hRestEq]
+    simpa only [Nat.add_zero, pow_zero, mul_one, Nat.cast_add, Nat.cast_mul, Nat.cast_one,
+      Nat.cast_ofNat, add_comm] using add_encloses hFirst hRest
+
+private def Interval.bumpUpper (i : Interval) : Interval := ⟨i.lo, i.hi + 1⟩
+
+private theorem bumpUpper_encloses {i : Interval} {p l t : ℝ}
+    (hi : i.encloses (2 * p)) (hl : p ≤ 1 / 2 * l)
+    (hu : 1 / 2 * l ≤ p + t) (ht : 2 * (scale : ℝ) * t ≤ 1) :
+    i.bumpUpper.encloses l := by
+  have hScale : 0 ≤ (scale : ℝ) := Nat.cast_nonneg _
+  obtain ⟨hFinL, hFinU⟩ := hi
+  constructor
+  · exact hFinL.trans (mul_le_mul_of_nonneg_left (by linarith only [hl]) hScale)
+  · change _ ≤ ((i.hi + 1 : ℕ) : ℝ)
+    push_cast
+    have h := mul_le_mul_of_nonneg_left hu hScale
+    linarith only [hFinU, ht, h]
+
+private theorem series_tail_bound {y : ℝ} (hy : 0 ≤ y) (hyThird : y ≤ 1 / 3) :
+    2 * (scale : ℝ) * (y ^ 41 / (1 - y ^ 2)) ≤ 1 := by
+  have hPow := pow_le_pow_left₀ hy hyThird 41
+  have hSq := pow_le_pow_left₀ hy hyThird 2
+  have hDenPos : 0 < 1 - y ^ 2 := by linarith only [hSq]
+  rw [← mul_div_assoc, div_le_iff₀ hDenPos, one_mul]
+  norm_num [scale] at hPow hSq ⊢
+  linarith only [hPow, hSq]
+
+def logUnit (u v : ℕ) : Interval :=
+  let num := scale * (u - v)
+  let den := u + v
+  let argument : Interval := ⟨num / den, ceilDiv num den⟩
+  let finite := series (argument.mul argument) argument 0 20
+  finite.bumpUpper
+
+/-- Directed integer intervals for the logarithm of a ratio between 1 and 2. -/
+theorem logUnit_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) (huv : u ≤ 2 * v) :
+    (logUnit u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+  have hvR : 0 < (v : ℝ) := by exact_mod_cast hv
+  have hvuR : (v : ℝ) ≤ u := by exact_mod_cast hvu
+  have huvR : (u : ℝ) ≤ 2 * (v : ℝ) := by exact_mod_cast huv
+  have hDen : 0 < (u : ℝ) + v := by positivity
+  let y : ℝ := ((u : ℝ) - v) / ((u : ℝ) + v)
+  have hy : 0 ≤ y := div_nonneg (sub_nonneg.mpr hvuR) hDen.le
+  have hyThird : y ≤ 1 / 3 := (div_le_iff₀ hDen).2 (by linarith only [huvR])
+  have hyOne : y < 1 := hyThird.trans_lt (by norm_num)
+  have hRatio : (1 + y) / (1 - y) = (u : ℝ) / v := by
+    apply (div_eq_div_iff (sub_ne_zero.mpr hyOne.ne') hvR.ne').2
+    dsimp [y]
+    field_simp
+    ring
+  let argument : Interval := ⟨scale * (u - v) / (u + v), ceilDiv (scale * (u - v)) (u + v)⟩
+  have hArg : argument.encloses y := by
+    have hn : 0 < u + v := by omega
+    have hLow := div_floor_le (scale * (u - v)) hn
+    have hUp := div_le_ceil (scale * (u - v)) hn
+    simp only [Nat.cast_mul, Nat.cast_sub hvu, Nat.cast_add] at hLow hUp
+    exact ⟨by simpa [argument, y, mul_div_assoc] using hLow,
+      by simpa [argument, y, mul_div_assoc] using hUp⟩
+  have hMul := mul_encloses hy hy hArg hArg
+  rw [← sq] at hMul
+  let p : ℝ := ∑ k ∈ range 20, y ^ (2 * k + 1) / (2 * (k : ℝ) + 1)
+  have hSum : (∑ k ∈ range 20, 2 * (y * (y ^ 2) ^ k) / (2 * (k : ℝ) + 1)) = 2 * p := by
+    unfold p
+    rw [mul_sum]
+    refine sum_congr rfl fun k _ => ?_
+    have hPow : y ^ (2 * k + 1) = (y ^ 2) ^ k * y := calc
+      _ = y ^ (2 * k) * y := pow_succ y _
+      _ = _ := by rw [pow_mul]
+    rw [hPow]
+    ring
+  have hFinite := series_encloses hy hMul hArg 0 20
+  simp only [Nat.zero_add, hSum] at hFinite
+  have hLow := Real.sum_range_le_log_div hy hyOne 20
+  have hUp := Real.log_div_le_sum_range_add hy hyOne 20
+  rw [hRatio] at hLow hUp
+  exact bumpUpper_encloses hFinite hLow hUp (series_tail_bound hy hyThird)
+
+private def Interval.scaleBy (i : Interval) (k : ℕ) : Interval := ⟨k * i.lo, k * i.hi⟩
+
+private theorem scaleBy_encloses {i : Interval} {x : ℝ} (h : i.encloses x) (k : ℕ) :
+    (i.scaleBy k).encloses ((k : ℝ) * x) := by
+  obtain ⟨hlo, hhi⟩ := h
+  unfold Interval.encloses Interval.scaleBy
+  push_cast
+  rw [mul_left_comm (scale : ℝ) (k : ℝ)]
+  exact ⟨mul_le_mul_of_nonneg_left hlo (Nat.cast_nonneg k),
+    mul_le_mul_of_nonneg_left hhi (Nat.cast_nonneg k)⟩
+
+def logRatio (u v : ℕ) : Interval :=
+  let k := Nat.log 2 (u / v)
+  ((logUnit 2 1).scaleBy k).add (logUnit u (v * 2 ^ k))
+
+/-- The directed computation reduces an arbitrary ratio to the interval `[1, 2]`. -/
+theorem logRatio_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) :
+    (logRatio u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+  let k := Nat.log 2 (u / v)
+  have hquot : 0 < u / v := (Nat.le_div_iff_mul_le hv).2 (by simpa using hvu)
+  have hlo : v * 2 ^ k ≤ u := by
+    simpa [k, Nat.mul_comm] using (Nat.le_div_iff_mul_le hv).1
+      (Nat.pow_log_le_self 2 hquot.ne')
+  have hhi : u ≤ 2 * (v * 2 ^ k) := by
+    have h := (Nat.div_lt_iff_lt_mul hv).1
+      (Nat.lt_pow_succ_log_self (by decide : 1 < 2) (u / v))
+    simpa [k, pow_succ, Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm] using h.le
+  have hvR : 0 < (v : ℝ) := by exact_mod_cast hv
+  have huR : 0 < (u : ℝ) := by exact_mod_cast hv.trans_le hvu
+  have hFactor : (u : ℝ) / (v : ℝ) = (2 : ℝ) ^ k * ((u : ℝ) / ((v * 2 ^ k : ℕ) : ℝ)) := by
+    push_cast
+    field_simp
+  rw [hFactor, Real.log_mul (by positivity) (by positivity), Real.log_pow]
+  have hBase : (logUnit 2 1).encloses (Real.log 2) := by
+    simpa only [Nat.cast_ofNat, Nat.cast_one, div_one] using
+      logUnit_encloses (u := 2) (v := 1) (by decide) (by decide) (by decide)
+  exact add_encloses (scaleBy_encloses hBase k) (logUnit_encloses (by positivity) hlo hhi)
+
+end MertensFixedLog
