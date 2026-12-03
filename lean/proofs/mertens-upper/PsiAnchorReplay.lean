@@ -4,9 +4,10 @@ import PsiScaledFactorial
 namespace MertensPsiFactorial
 
 open Finset MertensFixedLog
+open scoped ArithmeticFunction.Moebius
 
 private def weightedUpper (w : ℤ) (q : ℕ) : ℤ :=
-  if q ≤ 1 then 0
+  if q ≤ 1 ∨ w = 0 then 0
   else if 0 ≤ w then w * (logFactorial q).2
   else w * (logFactorial q).1
 
@@ -15,45 +16,69 @@ private theorem le_weightedUpper (w : ℤ) (q : ℕ) :
   by_cases hq : q ≤ 1
   · have h : q = 0 ∨ q = 1 := by omega
     rcases h with rfl | rfl <;> norm_num [weightedUpper]
-  · have h := logFactorial_encloses (show 0 < q by omega)
-    by_cases hw : 0 ≤ w
-    · simp only [weightedUpper, ite_eq_right hq, ite_eq_left hw, Int.cast_mul]
-      exact mul_le_mul_of_nonneg_left h.2 (by exact_mod_cast hw)
-    · simp only [weightedUpper, ite_eq_right hq, ite_eq_right hw, Int.cast_mul]
-      exact mul_le_mul_of_nonpos_left h.1 (by exact_mod_cast (le_of_not_ge hw))
+  · by_cases hw0 : w = 0
+    · subst w
+      simp [weightedUpper]
+    · have h := logFactorial_encloses (show 0 < q by omega)
+      have hSkip : ¬(q ≤ 1 ∨ w = 0) := fun h => h.elim hq hw0
+      by_cases hw : 0 ≤ w
+      · simp only [weightedUpper, ite_eq_right hSkip, ite_eq_left hw, Int.cast_mul]
+        exact mul_le_mul_of_nonneg_left h.2 (by exact_mod_cast hw)
+      · simp only [weightedUpper, ite_eq_right hSkip, ite_eq_right hw, Int.cast_mul]
+        exact mul_le_mul_of_nonpos_left h.1 (by exact_mod_cast (le_of_not_ge hw))
 
 private def anchorTerm (N : ℕ) (m : ℕ → ℤ) (q : ℕ) : ℤ :=
   weightedUpper (m (N / q) - m (N / (q + 1))) q
 
+/-- For large quotients each divisor index contributes one Möbius value. -/
+def anchorUpperLargeBlock (N lo hi : ℕ) : ℤ :=
+  ∑ d ∈ Ioc lo hi, weightedUpper (μ d) (N / d)
+
+theorem anchorUpperLargeBlock_join (N : ℕ) {a b c : ℕ} (hab : a ≤ b) (hbc : b ≤ c) :
+    anchorUpperLargeBlock N a b + anchorUpperLargeBlock N b c = anchorUpperLargeBlock N a c :=
+  sum_Ioc_consecutive (fun d => weightedUpper (μ d) (N / d)) hab hbc
+
+theorem largeBlock_scaled_le (N lo hi : ℕ) :
+    (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * Real.log ((N / d).factorial : ℝ)) ≤
+      (anchorUpperLargeBlock N lo hi : ℝ) := by
+  rw [anchorUpperLargeBlock, Int.cast_sum, mul_sum]
+  refine sum_le_sum fun d _ => ?_
+  rw [mul_left_comm]
+  exact le_weightedUpper _ _
+
+private theorem large_anchorWeight {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
+    mertensSum (N / (N / d)) - mertensSum (N / (N / d + 1)) = μ d := by
+  obtain ⟨hHi, hLo⟩ := large_quotient_endpoints hd hk
+  have hStep := mertensSum_succ (d - 1)
+  rw [Nat.sub_add_cancel (by omega : 1 ≤ d)] at hStep
+  rw [hHi, hLo]
+  omega
+
 /-- The integer upper sum with an input table of cumulative Möbius values. -/
 def anchorUpper (N : ℕ) (m : ℕ → ℤ) : ℤ :=
   (∑ q ∈ Ioc 0 N.sqrt, anchorTerm N m q) +
-    ∑ d ∈ Ioc 0 (N / (N.sqrt + 1)), anchorTerm N m (N / d)
+    anchorUpperLargeBlock N 0 (N / (N.sqrt + 1))
 
 /-- A correct table on the required quotient endpoints suffices to check the anchor. -/
 theorem psi_scaled_le_anchorUpper (N : ℕ) (m : ℕ → ℤ)
-    (hm : ∀ d : ℕ, 0 < d → d ≤ N + 1 → m (N / d) = mertensSum (N / d)) :
+    (hm : ∀ d : ℕ, 0 < d → d ≤ N.sqrt + 1 → m (N / d) = mertensSum (N / d)) :
     (scale : ℝ) * Chebyshev.psi (N : ℝ) ≤ (anchorUpper N m : ℝ) := by
-  let qs := (Ioc 0 N).image (fun d => N / d)
-  rw [psi_eq_grouped_log_factorial, mul_sum]
-  have h : (∑ q ∈ qs, (scale : ℝ) *
-        (((mertensSum (N / q) - mertensSum (N / (q + 1)) : ℤ) : ℝ) *
-          Real.log (q.factorial : ℝ))) ≤ ∑ q ∈ qs, (anchorTerm N m q : ℝ) := by
-    apply sum_le_sum
-    intro q hq
-    obtain ⟨d, hd, rfl⟩ := mem_image.1 hq
-    obtain ⟨hd0, hdN⟩ := mem_Ioc.1 hd
-    have hq0 := Nat.div_pos hdN hd0
-    have hqN : N / d ≤ N := Nat.div_le_self ..
+  rw [psi_eq_grouped_log_factorial, mul_sum, sum_distinct_quotients N]
+  simp only [anchorUpper, anchorUpperLargeBlock, Int.cast_add, Int.cast_sum]
+  apply add_le_add
+  · refine sum_le_sum fun q hq => ?_
+    obtain ⟨hq0, hqs⟩ := mem_Ioc.1 hq
     unfold anchorTerm
-    rw [hm (N / d) hq0 (by omega), hm (N / d + 1) (by omega) (by omega)]
+    rw [hm q hq0 (by omega), hm (q + 1) (by omega) (by omega)]
     rw [mul_left_comm]
     exact le_weightedUpper _ _
-  rw [sum_distinct_quotients N (fun q => (anchorTerm N m q : ℝ))] at h
-  simpa only [anchorUpper, Int.cast_add, Int.cast_sum] using h
+  · refine sum_le_sum fun d hd => ?_
+    obtain ⟨hd0, hdk⟩ := mem_Ioc.1 hd
+    rw [large_anchorWeight hd0 hdk, mul_left_comm]
+    exact le_weightedUpper _ _
 
 theorem psi_sub_le_of_anchorUpper (N allowance : ℕ) (m : ℕ → ℤ)
-    (hm : ∀ d : ℕ, 0 < d → d ≤ N + 1 → m (N / d) = mertensSum (N / d))
+    (hm : ∀ d : ℕ, 0 < d → d ≤ N.sqrt + 1 → m (N / d) = mertensSum (N / d))
     (h : anchorUpper N m ≤ (scale * (N + allowance) : ℕ)) :
     Chebyshev.psi (N : ℝ) - (N : ℝ) ≤ (allowance : ℝ) := by
   have hScale : (0 : ℝ) < scale := by norm_num [scale]

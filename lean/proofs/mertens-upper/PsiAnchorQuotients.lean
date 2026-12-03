@@ -20,6 +20,35 @@ private theorem reciprocal_quotient {N d : ℕ} (hd : 0 < d) (h : d ≤ N / d) :
   · apply (Nat.le_div_iff_mul_le hQ).2
     omega
 
+/-- A quotient above `sqrt N` is attained at a single divisor index. -/
+theorem large_quotient_endpoints {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
+    N / (N / d) = d ∧ N / (N / d + 1) = d - 1 := by
+  let q := N / d
+  have hk' : N / (N.sqrt + 1) ≤ N.sqrt := Nat.le_of_lt_succ
+    ((Nat.div_lt_iff_lt_mul (Nat.succ_pos N.sqrt)).2 (Nat.lt_succ_sqrt N))
+  have hq : N.sqrt + 1 ≤ q := by
+    apply (Nat.le_div_iff_mul_le hd).2
+    rw [Nat.mul_comm]
+    exact (Nat.le_div_iff_mul_le (Nat.succ_pos N.sqrt)).1 hk
+  have hdq : d ≤ q := hk.trans (hk'.trans (Nat.le_of_succ_le hq))
+  refine ⟨reciprocal_quotient hd hdq, ?_⟩
+  change N / (q + 1) = d - 1
+  apply le_antisymm
+  · have hlt : N / (q + 1) < d := by
+      apply (Nat.div_lt_iff_lt_mul (Nat.succ_pos q)).2
+      rw [Nat.mul_comm]
+      exact (Nat.div_lt_iff_lt_mul hd).1 (Nat.lt_succ_self q)
+    omega
+  · apply (Nat.le_div_iff_mul_le (Nat.succ_pos q)).2
+    calc
+      (d - 1) * (q + 1) = (d - 1) * q + (d - 1) := by rw [Nat.mul_add, Nat.mul_one]
+      _ ≤ (d - 1) * q + q := Nat.add_le_add_left ((Nat.sub_le ..).trans hdq) _
+      _ = d * q := by
+        rw [← Nat.succ_mul]
+        congr 1
+        omega
+      _ ≤ N := by simpa only [Nat.mul_comm] using Nat.div_mul_le_self N d
+
 /-- Enumerate the distinct quotients using two disjoint ranges of length at
 most `sqrt N`. This avoids constructing a finset with `N` entries. -/
 theorem sum_distinct_quotients {R : Type*} [AddCommMonoid R] (N : ℕ) (f : ℕ → R) :

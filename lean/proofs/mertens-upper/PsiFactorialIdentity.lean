@@ -56,6 +56,11 @@ theorem psi_eq_moebius_log_factorial (N : ℕ) :
 /-- The summatory Möbius function at a natural endpoint. -/
 def mertensSum (N : ℕ) : ℤ := ∑ a ∈ Ioc 0 N, μ a
 
+theorem mertensSum_succ (n : ℕ) : mertensSum (n + 1) = mertensSum n + μ (n + 1) := by
+  simp only [mertensSum]
+  rw [← sum_Ioc_consecutive (fun d => μ d) (Nat.zero_le n) (Nat.le_succ n),
+    Nat.Ioc_succ_singleton, sum_singleton]
+
 /-- Summing the smaller quotient values gives a recurrence for the anchor. -/
 theorem mertensSum_eq_one_sub_sum (N : ℕ) (hN : 0 < N) :
     mertensSum N = 1 - ∑ d ∈ Ioc 1 N, mertensSum (N / d) := by

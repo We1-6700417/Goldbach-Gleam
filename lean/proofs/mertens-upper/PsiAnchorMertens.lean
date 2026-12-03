@@ -119,8 +119,6 @@ theorem base_correct_of_check (cutoff : ℕ) (table : ℕ → ℤ)
     have hStep : table (n + 1) = table n + μ (n + 1) := by
       simpa only [Nat.add_sub_cancel] using (beq_iff_eq.mp (List.all_eq_true.mp hChecks _ hMem) :
         table (n + 1) = table ((n + 1) - 1) + μ (n + 1))
-    rw [hStep, ih (Nat.le_of_succ_le hnc), mertensSum, mertensSum]
-    rw [← sum_Ioc_consecutive (fun d => μ d) (Nat.zero_le n) (Nat.le_succ n),
-      Nat.Ioc_succ_singleton, sum_singleton]
+    rw [hStep, ih (Nat.le_of_succ_le hnc), mertensSum_succ]
 
 end MertensPsiFactorial

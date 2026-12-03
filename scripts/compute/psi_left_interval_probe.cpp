@@ -266,6 +266,18 @@ bool self_test() {
     return true;
 }
 
+Wide large_quotient_upper(I n, I lo, I hi) {
+    MertensTable table(hi, hi);
+    Wide total = 0;
+    for (I d = lo + 1; d <= hi; ++d) {
+        const I weight = table.sum(d) - table.sum(d - 1);
+        if (weight == 0) continue;
+        const Bounds term = log_factorial_scaled(n / d);
+        total += weight * (weight > 0 ? term.hi : term.lo);
+    }
+    return total;
+}
+
 int main(int argc, char** argv) {
     if (argc == 2 && std::string(argv[1]) == "--self-test") {
         return self_test() ? EXIT_SUCCESS : EXIT_FAILURE;
@@ -274,6 +286,15 @@ int main(int argc, char** argv) {
         const Wide upper = interval_probe(1000000000000, 1010000000000, 4000000, 50000000);
         if (upper > Wide{1716000} * scale) return EXIT_FAILURE;
         std::cerr << "Every endpoint upper error is at most 1,716,000.\n";
+        return EXIT_SUCCESS;
+    }
+    if (argc == 5 && std::string(argv[1]) == "--large-block") {
+        const I n = std::stoll(argv[2]);
+        const I lo = std::stoll(argv[3]);
+        const I hi = std::stoll(argv[4]);
+        if (n < 2 || n > 10000000000000 || lo < 0 || hi < 1 || lo > hi ||
+            hi > n / (I{1} + floor_sqrt(n))) return EXIT_FAILURE;
+        std::cout << integer_to_string(large_quotient_upper(n, lo, hi)) << '\n';
         return EXIT_SUCCESS;
     }
     if (argc != 5) return EXIT_FAILURE;
