@@ -38,6 +38,8 @@ Lean 4.36.0 核验了 Möbius 商分组、Mertens 函数递推、Stirling 有效
 
 Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10^6,10^{12}$ 三处，Lean 内核给出的上下端点与独立整数程序逐项一致。起点的完整重放仍需校验 Mertens 递推的数值，并检查 Möbius 加权总和。[定点阶乘对数证明](../../lean/proofs/mertens-upper/PsiScaledFactorial.lean)
 
+起点重放现在用两个长度不超过 $\sqrt N$ 的不交区间枚举不同的商，避免构造含 $N$ 项的集合。小值表用相邻前缀差核验，大值表用分组递推核验。随后按 Möbius 系数的正负选择阶乘对数的上下端点。Lean 内核在 $N=10^4$ 上实际核验了整个流程，得出 $\psi(10^4)-10^4\le15$。其中整数上界与独立 C++ 程序完全一致，本机复算约用 18 秒。目标起点 $10^{12}$ 的相同重放仍待完成。[商的枚举](../../lean/proofs/mertens-upper/PsiAnchorQuotients.lean) · [Mertens 表核验](../../lean/proofs/mertens-upper/PsiAnchorMertens.lean) · [完整内核实例](../../lean/proofs/mertens-upper/PsiAnchorReplayExample.lean)
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)

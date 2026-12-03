@@ -79,7 +79,7 @@ theorem mertensSum_eq_one_sub_sum (N : ℕ) (hN : 0 < N) :
   simp at hAll
   omega
 
-private theorem quotient_fiber {N q : ℕ} (hq : 0 < q) :
+theorem quotient_fiber {N q : ℕ} (hq : 0 < q) :
     (Ioc 0 N).filter (fun d => N / d = q) = Ioc (N / (q + 1)) (N / q) := by
   ext d
   simp only [mem_filter, mem_Ioc]
