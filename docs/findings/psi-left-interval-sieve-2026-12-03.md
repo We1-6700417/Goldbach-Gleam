@@ -44,6 +44,8 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 快版将 $[1,2)$ 分成 1,024 格，Lean 核验了全部格点对数包围，并证明格内余量的两项级数只需加一个定点单位。单独查表时，同一批 16,384 项约用 84 秒。再改用单次扫描有序素因子表的 Möbius 求值后，约用 56 秒。快版的加权上界为 `1090819189513582882434557740`，与独立 Python 复算逐位一致。对全体大商使用快版、保留原小商上界的整数试算给出总起点误差上界小于 $52{,}949$，低于 $53{,}000$ 的预算。该全量结果仍需内核复算。[查表及级数证明](../../lean/proofs/mertens-upper/PsiFixedLog.lean) · [内核实测](../../lean/proofs/mertens-upper/PsiAnchorTrillionBucketedBlock.lean) · [独立复算程序](../../scripts/compute/mertens_bucketed_large_probe.py)
 
+尾块 $983{,}615<d\le999{,}999$ 已由 Lean 内核核验。利用已验证的素数位表，在分解过程中识别素数商并提前结束，耗时约从 226 秒降到 146 秒，$D$ 倍贡献的上界保持为 `899675647869713489901297`。分块合并已进行内核测试。全体 999,999 个大商项可用同一生成器产生 62 个分块及合并定理。[尾块核验](../../lean/proofs/mertens-upper/PsiAnchorTrillionFlaggedTail.lean) · [分块复算生成器](../../scripts/compute/generate_mertens_large_replay.py)
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)

@@ -56,25 +56,40 @@ theorem largeBlock_scaled_le (N lo hi : ℕ) :
   rw [mul_left_comm]
   exact le_weightedUpper _ _
 
+def anchorUpperLargeBlockWithWeights (table : ℕ → Interval) (weight : ℕ → ℤ) (N lo hi : ℕ) : ℤ :=
+  ∑ d ∈ Ioc lo hi, weightedUpperWith (logFactorialBucketed table) (weight d) (N / d)
+
+theorem anchorUpperLargeBlockWithWeights_join (table : ℕ → Interval) (weight : ℕ → ℤ)
+    (N : ℕ) {a b c : ℕ} (hab : a ≤ b) (hbc : b ≤ c) :
+    anchorUpperLargeBlockWithWeights table weight N a b +
+      anchorUpperLargeBlockWithWeights table weight N b c =
+        anchorUpperLargeBlockWithWeights table weight N a c :=
+  sum_Ioc_consecutive (fun d => weightedUpperWith (logFactorialBucketed table) (weight d) (N / d)) hab hbc
+
 def anchorUpperLargeBlockBucketed (table : ℕ → Interval) (N lo hi : ℕ) : ℤ :=
-  ∑ d ∈ Ioc lo hi, weightedUpperWith (logFactorialBucketed table) (moebiusReplay d) (N / d)
+  anchorUpperLargeBlockWithWeights table moebiusReplay N lo hi
 
 theorem anchorUpperLargeBlockBucketed_join (table : ℕ → Interval) (N : ℕ) {a b c : ℕ}
     (hab : a ≤ b) (hbc : b ≤ c) :
     anchorUpperLargeBlockBucketed table N a b + anchorUpperLargeBlockBucketed table N b c =
       anchorUpperLargeBlockBucketed table N a c :=
-  sum_Ioc_consecutive
-    (fun d => weightedUpperWith (logFactorialBucketed table) (moebiusReplay d) (N / d)) hab hbc
+  anchorUpperLargeBlockWithWeights_join table moebiusReplay N hab hbc
+
+theorem largeBlock_scaled_le_withWeights (table : ℕ → Interval) (hCheck : checkLogBuckets table = true)
+    (weight : ℕ → ℤ) (N lo hi : ℕ) (hWeight : ∀ d ∈ Ioc lo hi, weight d = μ d) :
+    (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * Real.log ((N / d).factorial : ℝ)) ≤
+      (anchorUpperLargeBlockWithWeights table weight N lo hi : ℝ) := by
+  rw [anchorUpperLargeBlockWithWeights, Int.cast_sum, mul_sum]
+  refine sum_le_sum fun d hd => ?_
+  rw [mul_left_comm, hWeight d hd]
+  exact le_weightedUpperWith (logFactorialBucketed table)
+    (fun _ => logFactorialBucketed_encloses table hCheck) _ _
 
 theorem largeBlock_scaled_le_bucketed (table : ℕ → Interval) (hCheck : checkLogBuckets table = true)
     (N lo hi : ℕ) :
     (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * Real.log ((N / d).factorial : ℝ)) ≤
-      (anchorUpperLargeBlockBucketed table N lo hi : ℝ) := by
-  rw [anchorUpperLargeBlockBucketed, Int.cast_sum, mul_sum]
-  refine sum_le_sum fun d _ => ?_
-  rw [mul_left_comm, moebiusReplay_eq]
-  exact le_weightedUpperWith (logFactorialBucketed table)
-    (fun _ => logFactorialBucketed_encloses table hCheck) _ _
+      (anchorUpperLargeBlockBucketed table N lo hi : ℝ) :=
+  largeBlock_scaled_le_withWeights table hCheck moebiusReplay N lo hi (fun d _ => moebiusReplay_eq d)
 
 private theorem large_anchorWeight {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
     mertensSum (N / (N / d)) - mertensSum (N / (N / d + 1)) = μ d := by

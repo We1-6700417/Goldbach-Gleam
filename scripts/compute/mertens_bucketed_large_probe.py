@@ -1,6 +1,7 @@
 """Recompute the integer upper numerator of a cached large-quotient block."""
 
 import argparse
+from collections.abc import Iterator
 from math import isqrt
 
 from generate_mertens_log_buckets import BUCKETS, SCALE, ceil_div, log_unit_bounds
@@ -26,17 +27,17 @@ def mobius_table(limit: int) -> list[int]:
     return values
 
 
-def large_block_upper(anchor: int, lower: int, upper: int) -> int:
+def large_block_terms(anchor: int, lower: int, upper: int) -> Iterator[int]:
     table = mobius_table(upper)
     cached = [log_unit_bounds(b, BUCKETS) for b in range(BUCKETS, 2 * BUCKETS)]
     two_lo, two_hi = log_unit_bounds(2, 1)
     # These are the same rational bounds for log(2π) as in PsiScaledFactorial.
     pi_lo = 2069265598652670 // 2
     pi_hi = ceil_div(2069265634491249, 2)
-    total = 0
     for divisor in range(lower + 1, upper + 1):
         weight = table[divisor]
         if weight == 0:
+            yield 0
             continue
         quotient = anchor // divisor
         power = quotient.bit_length() - 1
@@ -53,8 +54,11 @@ def large_block_upper(anchor: int, lower: int, upper: int) -> int:
             term = coefficient * main_lo // 2 + pi_lo
         else:
             term = ceil_div(coefficient * main_hi, 2) + pi_hi + ceil_div(SCALE, 12 * quotient)
-        total += weight * (term - SCALE * quotient)
-    return total
+        yield weight * (term - SCALE * quotient)
+
+
+def large_block_upper(anchor: int, lower: int, upper: int) -> int:
+    return sum(large_block_terms(anchor, lower, upper))
 
 
 def main() -> None:
