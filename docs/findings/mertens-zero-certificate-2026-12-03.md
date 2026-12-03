@@ -28,3 +28,5 @@ Lean 中的质量上界来自公开证书中的整数表。记零点中心为 $q
 把相邻题使用的素数幂比较降到 $x\ge10^{12}$。Schoenfeld 估计控制平方根处的 $\psi$，再分别估计立方和更高奇次幂，得到 $0.992\sqrt{x}\le\psi(x)-\theta(x)\le1.03\sqrt{x}$。分部求和中，素数幂积分贡献至多 $2.06/(\sqrt{x}\log x)$，端点的素数幂贡献至少抵扣 $0.992/(\sqrt{x}\log x)$。已公开的平滑积分界再给出 $0.048/(\sqrt{x}\log x)$。因此用 $1.12/(\sqrt{x}\log x)$ 可以覆盖总修正。Lean 4.36.0 已核验这条转移界。[Schoenfeld 估计的 Lean 证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/e55f64b25c0c67ffaa128397db985d1e37bb21a8/lean/Conjectures/Goldbach/RhSchoenfeldPsi.lean#L14969) · [平滑积分界的 Lean 证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/e55f64b25c0c67ffaa128397db985d1e37bb21a8/lean/Conjectures/Cuts/Taskde67ca17a3701bf360224c4c.lean#L398)
 
 剩下的点值估计是 $(\psi(x)-x)/\sqrt{x}\le6.836\times10^{-6}\sqrt{x}-1.12$。在左端 $x=10^{12}$ 时，右侧为 $5.716$。因此，一个足以覆盖整段的统一估计是 $\psi(x)-x\le5.716\sqrt{x}$，也可以直接证明随 $x$ 放宽的点值界。
+
+已在 Lean 4.36.0 中接通公开的 Schoenfeld 估计、平滑积分界和这条转移界，并核验了从含端点的和到题目严格端点 $\sum_{p<x}1/p$ 的比较。所得定理明确以 RH 和上述点值界为假设，公理审计只列出 `propext`、`Classical.choice` 和 `Quot.sound`。点值界仍待证明。
