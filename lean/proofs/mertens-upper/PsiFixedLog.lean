@@ -16,14 +16,14 @@ structure Interval where
 def Interval.encloses (i : Interval) (x : ℝ) : Prop :=
   (i.lo : ℝ) ≤ (scale : ℝ) * x ∧ (scale : ℝ) * x ≤ (i.hi : ℝ)
 
-private def ceilDiv (n d : ℕ) : ℕ := (n + d - 1) / d
+def ceilDiv (n d : ℕ) : ℕ := (n + d - 1) / d
 
-private theorem div_floor_le (n : ℕ) {d : ℕ} (hd : 0 < d) :
+theorem div_floor_le (n : ℕ) {d : ℕ} (hd : 0 < d) :
     ((n / d : ℕ) : ℝ) ≤ (n : ℝ) / (d : ℝ) := by
   apply (le_div_iff₀ (by exact_mod_cast hd)).2
   exact_mod_cast Nat.div_mul_le_self n d
 
-private theorem div_le_ceil (n : ℕ) {d : ℕ} (hd : 0 < d) :
+theorem div_le_ceil (n : ℕ) {d : ℕ} (hd : 0 < d) :
     (n : ℝ) / (d : ℝ) ≤ (ceilDiv n d : ℝ) := by
   apply (div_le_iff₀ (by exact_mod_cast hd)).2
   have h := (Nat.div_lt_iff_lt_mul hd).1 (Nat.lt_succ_self (ceilDiv n d))
