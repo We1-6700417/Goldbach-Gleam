@@ -22,3 +22,9 @@ Lean 中的质量上界来自公开证书中的整数表。记零点中心为 $q
 | $1.00000\times10^{13}$ | 9,601 | 9,536.21 |
 
 数据使用 SageMath 的 `database_odlyzko_zeta-20061209.tar.bz2` 镜像，校验发布方的 SHA-256 后从中提取 `zeros6`。脚本也接受作者发布的纯文本或 gzip 版本。按旧证书每个中心 44 位的十六进制编码，仅左端稀疏样本的中心就需要约 6.27 MB 文本，还要另行核验零点和连续区间覆盖。继续用同一编码直接扩大零点表会超过研究台的单文件上限。[SageMath 版本与来源](https://doc.sagemath.org/html/en/reference/spkg/database_odlyzko_zeta.html) · [SageMath 校验文件](https://github.com/sagemath/sage/blob/develop/build/pkgs/database_odlyzko_zeta/checksums.ini) · [研究台参与指南](https://www.movan.tech/goldbach/join-zh.txt) · [参考文献](../../papers/mertens-zero-certificate-2026-12-03.bib)
+
+## 足以闭合证明的单侧端点界
+
+把相邻题使用的素数幂比较降到 $x\ge10^{12}$。Schoenfeld 估计控制平方根处的 $\psi$，再分别估计立方和更高奇次幂，得到 $0.992\sqrt{x}\le\psi(x)-\theta(x)\le1.03\sqrt{x}$。分部求和中，素数幂积分贡献至多 $2.06/(\sqrt{x}\log x)$，端点的素数幂贡献至少抵扣 $0.992/(\sqrt{x}\log x)$。已公开的平滑积分界再给出 $0.048/(\sqrt{x}\log x)$。因此用 $1.12/(\sqrt{x}\log x)$ 可以覆盖总修正。Lean 4.36.0 已核验这条转移界。[Schoenfeld 估计的 Lean 证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/e55f64b25c0c67ffaa128397db985d1e37bb21a8/lean/Conjectures/Goldbach/RhSchoenfeldPsi.lean#L14969) · [平滑积分界的 Lean 证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/e55f64b25c0c67ffaa128397db985d1e37bb21a8/lean/Conjectures/Cuts/Taskde67ca17a3701bf360224c4c.lean#L398)
+
+剩下的点值估计是 $(\psi(x)-x)/\sqrt{x}\le6.836\times10^{-6}\sqrt{x}-1.12$。在左端 $x=10^{12}$ 时，右侧为 $5.716$。因此，一个足以覆盖整段的统一估计是 $\psi(x)-x\le5.716\sqrt{x}$，也可以直接证明随 $x$ 放宽的点值界。
