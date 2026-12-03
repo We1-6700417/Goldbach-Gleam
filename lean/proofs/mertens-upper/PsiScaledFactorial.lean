@@ -41,16 +41,16 @@ private theorem stirlingBounds_enclose {n : ℕ} (hn : 0 < n) {main : Interval}
   · linarith only [hMainL, hMainScaledL, hConstL, hLo, hFactL]
   · linarith only [hMainU, hMainScaledU, hConstU, hHi, hRemScaled, hFactU]
 
-def logFactorial (n : ℕ) : ℤ × ℤ :=
-  stirlingBounds n (logRatio n 1)
-    (logRatio 62831852 10000000).lo (logRatio 62831854 10000000).hi
+private def stirlingConstLo : ℕ := 2069265598652670
+private def stirlingConstHi : ℕ := 2069265634491249
 
-/-- Directed integer bounds for the scaled log factorial used in the Möbius sum. -/
-theorem logFactorial_encloses {n : ℕ} (hn : 0 < n) :
-    ((logFactorial n).1 : ℝ) ≤ (scale : ℝ) * log (n.factorial : ℝ) ∧
-      (scale : ℝ) * log (n.factorial : ℝ) ≤ ((logFactorial n).2 : ℝ) := by
-  have hMain : (logRatio n 1).encloses (log (n : ℝ)) := by
-    simpa only [Nat.cast_one, div_one] using logRatio_encloses (by decide) hn
+private def logFactorialOfLog (n : ℕ) (main : Interval) : ℤ × ℤ :=
+  stirlingBounds n main stirlingConstLo stirlingConstHi
+
+private theorem logFactorialOfLog_encloses {n : ℕ} (hn : 0 < n) {main : Interval}
+    (hMain : main.encloses (log (n : ℝ))) :
+    ((logFactorialOfLog n main).1 : ℝ) ≤ (scale : ℝ) * log (n.factorial : ℝ) ∧
+      (scale : ℝ) * log (n.factorial : ℝ) ≤ ((logFactorialOfLog n main).2 : ℝ) := by
   have hPiLo : log ((62831852 : ℝ) / 10000000) ≤ log (2 * π) :=
     log_le_log (by norm_num) (by linarith only [Real.pi_gt_d20])
   have hPiHi : log (2 * π) ≤ log ((62831854 : ℝ) / 10000000) :=
@@ -58,8 +58,29 @@ theorem logFactorial_encloses {n : ℕ} (hn : 0 < n) :
   have hScale : 0 ≤ (scale : ℝ) := Nat.cast_nonneg _
   have hLo := (logRatio_encloses (u := 62831852) (v := 10000000) (by decide) (by decide)).1
   have hHi := (logRatio_encloses (u := 62831854) (v := 10000000) (by decide) (by decide)).2
+  rw [← show stirlingConstLo = (logRatio 62831852 10000000).lo by decide] at hLo
+  rw [← show stirlingConstHi = (logRatio 62831854 10000000).hi by decide] at hHi
   exact stirlingBounds_enclose hn hMain
     (hLo.trans (mul_le_mul_of_nonneg_left hPiLo hScale))
     ((mul_le_mul_of_nonneg_left hPiHi hScale).trans hHi)
+
+def logFactorial (n : ℕ) : ℤ × ℤ := logFactorialOfLog n (logRatio n 1)
+
+/-- Directed integer bounds for the scaled log factorial used in the Möbius sum. -/
+theorem logFactorial_encloses {n : ℕ} (hn : 0 < n) :
+    ((logFactorial n).1 : ℝ) ≤ (scale : ℝ) * log (n.factorial : ℝ) ∧
+      (scale : ℝ) * log (n.factorial : ℝ) ≤ ((logFactorial n).2 : ℝ) := by
+  apply logFactorialOfLog_encloses hn
+  simpa only [Nat.cast_one, div_one] using logRatio_encloses (by decide) hn
+
+def logFactorialBucketed (table : ℕ → Interval) (n : ℕ) : ℤ × ℤ :=
+  logFactorialOfLog n (logRatioBucketed table n 1)
+
+theorem logFactorialBucketed_encloses (table : ℕ → Interval) (hCheck : checkLogBuckets table = true)
+    {n : ℕ} (hn : 0 < n) :
+    ((logFactorialBucketed table n).1 : ℝ) ≤ (scale : ℝ) * log (n.factorial : ℝ) ∧
+      (scale : ℝ) * log (n.factorial : ℝ) ≤ ((logFactorialBucketed table n).2 : ℝ) := by
+  apply logFactorialOfLog_encloses hn
+  simpa only [Nat.cast_one, div_one] using logRatioBucketed_encloses table hCheck (by decide) hn
 
 end MertensFixedLog

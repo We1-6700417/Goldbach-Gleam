@@ -12,6 +12,7 @@ def scale : ℕ := 2 ^ 50
 structure Interval where
   lo : ℕ
   hi : ℕ
+  deriving DecidableEq
 
 def Interval.encloses (i : Interval) (x : ℝ) : Prop :=
   (i.lo : ℝ) ≤ (scale : ℝ) * x ∧ (scale : ℝ) * x ≤ (i.hi : ℝ)
@@ -128,36 +129,38 @@ private theorem bumpUpper_encloses {i : Interval} {p l t : ℝ}
     have h := mul_le_mul_of_nonneg_left hu hScale
     linarith only [hFinU, ht, h]
 
-private theorem series_tail_bound {y : ℝ} (hy : 0 ≤ y) (hyThird : y ≤ 1 / 3) :
-    2 * (scale : ℝ) * (y ^ 41 / (1 - y ^ 2)) ≤ 1 := by
-  have hPow := pow_le_pow_left₀ hy hyThird 41
-  have hSq := pow_le_pow_left₀ hy hyThird 2
-  have hDenPos : 0 < 1 - y ^ 2 := by linarith only [hSq]
+private theorem series_tail_bound {y b : ℝ} (steps : ℕ) (hy : 0 ≤ y) (hyb : y ≤ b)
+    (hb : b < 1) (hBudget : 2 * (scale : ℝ) * b ^ (2 * steps + 1) ≤ 1 - b ^ 2) :
+    2 * (scale : ℝ) * (y ^ (2 * steps + 1) / (1 - y ^ 2)) ≤ 1 := by
+  have hPow := pow_le_pow_left₀ hy hyb (2 * steps + 1)
+  have hSq := pow_le_pow_left₀ hy hyb 2
+  have hDenPos : 0 < 1 - y ^ 2 := sub_pos.mpr (pow_lt_one₀ hy (hyb.trans_lt hb) two_ne_zero)
   rw [← mul_div_assoc, div_le_iff₀ hDenPos, one_mul]
-  norm_num [scale] at hPow hSq ⊢
-  linarith only [hPow, hSq]
+  exact (mul_le_mul_of_nonneg_left hPow (by positivity)).trans
+    (hBudget.trans (sub_le_sub_left hSq 1))
 
-def logUnit (u v : ℕ) : Interval :=
+private def logUnitWith (steps u v : ℕ) : Interval :=
   let num := scale * (u - v)
   let den := u + v
   let argument : Interval := ⟨num / den, ceilDiv num den⟩
-  let finite := series (argument.mul argument) argument 0 20
+  let finite := series (argument.mul argument) argument 0 steps
   finite.bumpUpper
 
-/-- Directed integer intervals for the logarithm of a ratio between 1 and 2. -/
-theorem logUnit_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) (huv : u ≤ 2 * v) :
-    (logUnit u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+private noncomputable def logArgument (u v : ℕ) : ℝ := ((u : ℝ) - v) / ((u : ℝ) + v)
+
+private theorem logUnitWith_encloses (steps : ℕ) {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u)
+    (hTail : 2 * (scale : ℝ) * (logArgument u v ^ (2 * steps + 1) /
+      (1 - logArgument u v ^ 2)) ≤ 1) :
+    (logUnitWith steps u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
   have hvR : 0 < (v : ℝ) := by exact_mod_cast hv
   have hvuR : (v : ℝ) ≤ u := by exact_mod_cast hvu
-  have huvR : (u : ℝ) ≤ 2 * (v : ℝ) := by exact_mod_cast huv
   have hDen : 0 < (u : ℝ) + v := by positivity
-  let y : ℝ := ((u : ℝ) - v) / ((u : ℝ) + v)
+  let y := logArgument u v
   have hy : 0 ≤ y := div_nonneg (sub_nonneg.mpr hvuR) hDen.le
-  have hyThird : y ≤ 1 / 3 := (div_le_iff₀ hDen).2 (by linarith only [huvR])
-  have hyOne : y < 1 := hyThird.trans_lt (by norm_num)
+  have hyOne : y < 1 := (div_lt_one hDen).2 (by linarith only [hvR])
   have hRatio : (1 + y) / (1 - y) = (u : ℝ) / v := by
     apply (div_eq_div_iff (sub_ne_zero.mpr hyOne.ne') hvR.ne').2
-    dsimp [y]
+    dsimp [y, logArgument]
     field_simp
     ring
   let argument : Interval := ⟨scale * (u - v) / (u + v), ceilDiv (scale * (u - v)) (u + v)⟩
@@ -166,12 +169,12 @@ theorem logUnit_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) (huv : u ≤ 2
     have hLow := div_floor_le (scale * (u - v)) hn
     have hUp := div_le_ceil (scale * (u - v)) hn
     simp only [Nat.cast_mul, Nat.cast_sub hvu, Nat.cast_add] at hLow hUp
-    exact ⟨by simpa [argument, y, mul_div_assoc] using hLow,
-      by simpa [argument, y, mul_div_assoc] using hUp⟩
+    exact ⟨by simpa [argument, y, logArgument, mul_div_assoc] using hLow,
+      by simpa [argument, y, logArgument, mul_div_assoc] using hUp⟩
   have hMul := mul_encloses hy hy hArg hArg
   rw [← sq] at hMul
-  let p : ℝ := ∑ k ∈ range 20, y ^ (2 * k + 1) / (2 * (k : ℝ) + 1)
-  have hSum : (∑ k ∈ range 20, 2 * (y * (y ^ 2) ^ k) / (2 * (k : ℝ) + 1)) = 2 * p := by
+  let p : ℝ := ∑ k ∈ range steps, y ^ (2 * k + 1) / (2 * (k : ℝ) + 1)
+  have hSum : (∑ k ∈ range steps, 2 * (y * (y ^ 2) ^ k) / (2 * (k : ℝ) + 1)) = 2 * p := by
     unfold p
     rw [mul_sum]
     refine sum_congr rfl fun k _ => ?_
@@ -180,12 +183,26 @@ theorem logUnit_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) (huv : u ≤ 2
       _ = _ := by rw [pow_mul]
     rw [hPow]
     ring
-  have hFinite := series_encloses hy hMul hArg 0 20
+  have hFinite := series_encloses hy hMul hArg 0 steps
   simp only [Nat.zero_add, hSum] at hFinite
-  have hLow := Real.sum_range_le_log_div hy hyOne 20
-  have hUp := Real.log_div_le_sum_range_add hy hyOne 20
+  have hLow := Real.sum_range_le_log_div hy hyOne steps
+  have hUp := Real.log_div_le_sum_range_add hy hyOne steps
   rw [hRatio] at hLow hUp
-  exact bumpUpper_encloses hFinite hLow hUp (series_tail_bound hy hyThird)
+  exact bumpUpper_encloses hFinite hLow hUp hTail
+
+def logUnit (u v : ℕ) : Interval := logUnitWith 20 u v
+
+/-- Directed integer intervals for the logarithm of a ratio between 1 and 2. -/
+theorem logUnit_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) (huv : u ≤ 2 * v) :
+    (logUnit u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+  have hvuR : (v : ℝ) ≤ u := by exact_mod_cast hvu
+  have huvR : (u : ℝ) ≤ 2 * (v : ℝ) := by exact_mod_cast huv
+  apply logUnitWith_encloses 20 hv hvu
+  apply series_tail_bound 20 (b := 1 / 3)
+  · exact div_nonneg (sub_nonneg.mpr hvuR) (by positivity)
+  · exact (div_le_iff₀ (by positivity)).2 (by linarith only [huvR])
+  · norm_num
+  · norm_num [scale]
 
 private def Interval.scaleBy (i : Interval) (k : ℕ) : Interval := ⟨k * i.lo, k * i.hi⟩
 
@@ -224,5 +241,85 @@ theorem logRatio_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) :
     simpa only [Nat.cast_ofNat, Nat.cast_one, div_one] using
       logUnit_encloses (u := 2) (v := 1) (by decide) (by decide) (by decide)
   exact add_encloses (scaleBy_encloses hBase k) (logUnit_encloses (by positivity) hlo hhi)
+
+private theorem shortLog_encloses {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u)
+    (hNear : 1024 * u ≤ 1025 * v) :
+    (logUnitWith 2 u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+  have hvuR : (v : ℝ) ≤ u := by exact_mod_cast hvu
+  have hNearR : 1024 * (u : ℝ) ≤ 1025 * (v : ℝ) := by exact_mod_cast hNear
+  apply logUnitWith_encloses 2 hv hvu
+  apply series_tail_bound 2 (b := 1 / 2048)
+  · exact div_nonneg (sub_nonneg.mpr hvuR) (by positivity)
+  · exact (div_le_iff₀ (by positivity)).2 (by linarith only [hvuR, hNearR])
+  · norm_num
+  · norm_num [scale]
+
+private def logTwoCached : Interval := ⟨780414346020661, 780414346020685⟩
+
+private theorem logTwoCached_encloses : logTwoCached.encloses (Real.log 2) := by
+  rw [show logTwoCached = logUnit 2 1 by decide]
+  simpa only [Nat.cast_ofNat, Nat.cast_one, div_one] using
+    logUnit_encloses (u := 2) (v := 1) (by decide) (by decide) (by decide)
+
+/-- Check each of the 1024 cached base ratios against the long-series evaluator. -/
+def checkLogBuckets (table : ℕ → Interval) : Bool :=
+  (List.range' 1024 1024).all fun b => decide (table b = logUnit b 1024)
+
+/-- Use a cached base ratio and two series terms for its small residual. -/
+def logRatioBucketed (table : ℕ → Interval) (u v : ℕ) : Interval :=
+  let k := Nat.log 2 (u / v)
+  let w := v * 2 ^ k
+  let b := 1024 * u / w
+  (((logTwoCached.scaleBy k).add (table b)).add (logUnitWith 2 (1024 * u) (b * w)))
+
+theorem logRatioBucketed_encloses (table : ℕ → Interval) (hCheck : checkLogBuckets table = true)
+    {u v : ℕ} (hv : 0 < v) (hvu : v ≤ u) :
+    (logRatioBucketed table u v).encloses (Real.log ((u : ℝ) / (v : ℝ))) := by
+  let k := Nat.log 2 (u / v)
+  let w := v * 2 ^ k
+  let b := 1024 * u / w
+  have hw : 0 < w := by dsimp [w]; positivity
+  have hquot : 0 < u / v := (Nat.le_div_iff_mul_le hv).2 (by simpa using hvu)
+  have hlu : w ≤ u := by
+    simpa [w, k, Nat.mul_comm] using (Nat.le_div_iff_mul_le hv).1
+      (Nat.pow_log_le_self 2 hquot.ne')
+  have huu : u < 2 * w := by
+    have h := (Nat.div_lt_iff_lt_mul hv).1
+      (Nat.lt_pow_succ_log_self (by decide : 1 < 2) (u / v))
+    simpa [w, k, pow_succ, Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm] using h
+  have hbl : 1024 ≤ b := (Nat.le_div_iff_mul_le hw).2 (Nat.mul_le_mul_left _ hlu)
+  have hbu : b < 2048 := by
+    apply (Nat.div_lt_iff_lt_mul hw).2
+    simpa only [← Nat.mul_assoc, show (1024 : ℕ) * 2 = 2048 by decide] using
+      Nat.mul_lt_mul_of_pos_left huu (by decide : 0 < (1024 : ℕ))
+  have hbpos : 0 < b := by omega
+  have hDen : 0 < b * w := Nat.mul_pos hbpos hw
+  have hLow : b * w ≤ 1024 * u := Nat.div_mul_le_self _ _
+  have hHi : 1024 * u < (b + 1) * w := (Nat.div_lt_iff_lt_mul hw).1 (Nat.lt_succ_self b)
+  rw [Nat.add_mul, Nat.one_mul] at hHi
+  have hNear : 1024 * (1024 * u) ≤ 1025 * (b * w) := by
+    have hDiv := Nat.mul_le_mul_right w hbl
+    omega
+  have hMem : b ∈ List.range' 1024 1024 := by
+    rw [List.mem_range']
+    exact ⟨b - 1024, by omega, by simp; omega⟩
+  have hTable : table b = logUnit b 1024 := of_decide_eq_true (List.all_eq_true.mp hCheck b hMem)
+  have hBucket : (table b).encloses (Real.log ((b : ℝ) / 1024)) := by
+    rw [hTable]
+    exact logUnit_encloses (by decide) hbl (by omega)
+  have hvR : 0 < (v : ℝ) := by exact_mod_cast hv
+  have hbR : 0 < (b : ℝ) := by exact_mod_cast hbpos
+  have huR : 0 < (u : ℝ) := by exact_mod_cast hv.trans_le hvu
+  have hDenR : 0 < ((b * w : ℕ) : ℝ) := by exact_mod_cast hDen
+  have hNumR : 0 < ((1024 * u : ℕ) : ℝ) := by push_cast; positivity
+  have hFactor : (u : ℝ) / (v : ℝ) = (2 : ℝ) ^ k * ((b : ℝ) / 1024) *
+      (((1024 * u : ℕ) : ℝ) / ((b * w : ℕ) : ℝ)) := by
+    dsimp [w]
+    push_cast
+    field_simp
+  rw [hFactor, Real.log_mul (by positivity) (div_pos hNumR hDenR).ne',
+    Real.log_mul (by positivity) (by positivity), Real.log_pow]
+  exact add_encloses (add_encloses (scaleBy_encloses logTwoCached_encloses k) hBucket)
+    (shortLog_encloses hDen hLow hNear)
 
 end MertensFixedLog

@@ -1,31 +1,41 @@
 import PsiAnchorMertens
 import PsiScaledFactorial
+import PsiMobiusReplay
 
 namespace MertensPsiFactorial
 
 open Finset MertensFixedLog
 open scoped ArithmeticFunction.Moebius
 
-private def weightedUpper (w : ℤ) (q : ℕ) : ℤ :=
+private def weightedUpperWith (encloseFactorial : ℕ → ℤ × ℤ) (w : ℤ) (q : ℕ) : ℤ :=
   if q ≤ 1 ∨ w = 0 then 0
-  else if 0 ≤ w then w * (logFactorial q).2
-  else w * (logFactorial q).1
+  else if 0 ≤ w then w * (encloseFactorial q).2
+  else w * (encloseFactorial q).1
 
-private theorem le_weightedUpper (w : ℤ) (q : ℕ) :
-    (w : ℝ) * ((scale : ℝ) * Real.log (q.factorial : ℝ)) ≤ (weightedUpper w q : ℝ) := by
+private theorem le_weightedUpperWith (encloseFactorial : ℕ → ℤ × ℤ)
+    (hBounds : ∀ q > 0, ((encloseFactorial q).1 : ℝ) ≤ (scale : ℝ) * Real.log (q.factorial : ℝ) ∧
+      (scale : ℝ) * Real.log (q.factorial : ℝ) ≤ ((encloseFactorial q).2 : ℝ))
+    (w : ℤ) (q : ℕ) :
+    (w : ℝ) * ((scale : ℝ) * Real.log (q.factorial : ℝ)) ≤ (weightedUpperWith encloseFactorial w q : ℝ) := by
   by_cases hq : q ≤ 1
   · have h : q = 0 ∨ q = 1 := by omega
-    rcases h with rfl | rfl <;> norm_num [weightedUpper]
+    rcases h with rfl | rfl <;> norm_num [weightedUpperWith]
   · by_cases hw0 : w = 0
     · subst w
-      simp [weightedUpper]
-    · have h := logFactorial_encloses (show 0 < q by omega)
+      simp [weightedUpperWith]
+    · have h := hBounds q (by omega)
       have hSkip : ¬(q ≤ 1 ∨ w = 0) := fun h => h.elim hq hw0
       by_cases hw : 0 ≤ w
-      · simp only [weightedUpper, ite_eq_right hSkip, ite_eq_left hw, Int.cast_mul]
+      · simp only [weightedUpperWith, ite_eq_right hSkip, ite_eq_left hw, Int.cast_mul]
         exact mul_le_mul_of_nonneg_left h.2 (by exact_mod_cast hw)
-      · simp only [weightedUpper, ite_eq_right hSkip, ite_eq_right hw, Int.cast_mul]
+      · simp only [weightedUpperWith, ite_eq_right hSkip, ite_eq_right hw, Int.cast_mul]
         exact mul_le_mul_of_nonpos_left h.1 (by exact_mod_cast (le_of_not_ge hw))
+
+private abbrev weightedUpper := weightedUpperWith logFactorial
+
+private theorem le_weightedUpper (w : ℤ) (q : ℕ) :
+    (w : ℝ) * ((scale : ℝ) * Real.log (q.factorial : ℝ)) ≤ (weightedUpper w q : ℝ) :=
+  le_weightedUpperWith logFactorial (fun _ => logFactorial_encloses) w q
 
 private def anchorTerm (N : ℕ) (m : ℕ → ℤ) (q : ℕ) : ℤ :=
   weightedUpper (m (N / q) - m (N / (q + 1))) q
@@ -45,6 +55,26 @@ theorem largeBlock_scaled_le (N lo hi : ℕ) :
   refine sum_le_sum fun d _ => ?_
   rw [mul_left_comm]
   exact le_weightedUpper _ _
+
+def anchorUpperLargeBlockBucketed (table : ℕ → Interval) (N lo hi : ℕ) : ℤ :=
+  ∑ d ∈ Ioc lo hi, weightedUpperWith (logFactorialBucketed table) (moebiusReplay d) (N / d)
+
+theorem anchorUpperLargeBlockBucketed_join (table : ℕ → Interval) (N : ℕ) {a b c : ℕ}
+    (hab : a ≤ b) (hbc : b ≤ c) :
+    anchorUpperLargeBlockBucketed table N a b + anchorUpperLargeBlockBucketed table N b c =
+      anchorUpperLargeBlockBucketed table N a c :=
+  sum_Ioc_consecutive
+    (fun d => weightedUpperWith (logFactorialBucketed table) (moebiusReplay d) (N / d)) hab hbc
+
+theorem largeBlock_scaled_le_bucketed (table : ℕ → Interval) (hCheck : checkLogBuckets table = true)
+    (N lo hi : ℕ) :
+    (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * Real.log ((N / d).factorial : ℝ)) ≤
+      (anchorUpperLargeBlockBucketed table N lo hi : ℝ) := by
+  rw [anchorUpperLargeBlockBucketed, Int.cast_sum, mul_sum]
+  refine sum_le_sum fun d _ => ?_
+  rw [mul_left_comm, moebiusReplay_eq]
+  exact le_weightedUpperWith (logFactorialBucketed table)
+    (fun _ => logFactorialBucketed_encloses table hCheck) _ _
 
 private theorem large_anchorWeight {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
     mertensSum (N / (N / d)) - mertensSum (N / (N / d + 1)) = μ d := by
