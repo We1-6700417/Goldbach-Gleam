@@ -28,6 +28,14 @@ g++ -std=c++17 -O3 -Wall -Wextra -static scripts/compute/psi_left_interval_probe
 
 Lean 4.36.0 核验了 Möbius 商分组、Mertens 函数递推、Stirling 有效上界、实数网格覆盖，以及素数计数表的全部累积权重不等式。计数表中的 2,500 个值来自上面的分段筛。完整的 Lean 数值重放仍需核验每块的实际素数计数，并在 Lean 中得到 $\psi(10^{12})-10^{12}\le53{,}000$。[Möbius 恒等式](../../lean/proofs/mertens-upper/PsiFactorialIdentity.lean) · [Stirling 上界](../../lean/proofs/mertens-upper/PsiFactorialBounds.lean) · [网格算术](../../lean/proofs/mertens-upper/PsiLeftGridData.lean)
 
+本地 Lean 已核验奇数筛与区间素数个数的对应关系，并用内核计算复核了 $(10^6,10^6+4{,}000]$ 恰有 305 个素数。首个高位块的筛基可压成 62,500 字节的位集，Lean 已复核该位集包含截至 1,000,001 的奇素数。用逐因子大位集重放首个完整高位网格块 $(10^{12},10^{12}+4{,}000{,}000]$ 时，Lean 进程因 GNU MP 无法继续分配 256,784 字节而退出。独立的 C++ 与 Python 筛均得到该块有 144,529 个素数。
+
+本地 Lean 还把网格证明接到了已有的 Schoenfeld 素数幂修正。接合定理仍以完整筛表和起点界为前提。用于直接重放定点对数的草稿最近一次运行出现栈溢出，尚未通过核验。
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)
+
+## 旧零点数据在右端的复用试验
+
+取平滑参数 $798001$，用公开的 10,142 个零点区间，在 $\log x$ 的 17 个网格点做有向整数运算。计入相位包围和网格间的曲率损失后，复算得到归一化增益下界 $8.458286789491$，高于候选右端区间 $9.998\times10^{12}\le x\le10^{13}$ 所需的 $8.427692301754$。Lean 已核验相位误差的估计和从统一增益界推出 $\psi$ 目标的代数步骤。有限网格的 Lean 重放以及与公开零点证书的接合仍待完成。[整数复算](../../scripts/compute/mertens_old_zero_box_tail.py) · [公开零点证书](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/e55f64b25c0c67ffaa128397db985d1e37bb21a8/lean/Conjectures/Cuts/Task7beeddf299b6c1a134d9ee3f.lean)
