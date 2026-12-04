@@ -40,9 +40,9 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 起点重放现在用两个长度不超过 $\sqrt N$ 的不交区间枚举不同的商，避免构造含 $N$ 项的集合。小值表用相邻前缀差核验，大值表用分组递推核验。随后按 Möbius 系数的正负选择阶乘对数的上下端点。Lean 内核在 $N=10^4$ 上实际核验了整个流程，得出 $\psi(10^4)-10^4\le15$。其中整数上界与独立 C++ 程序完全一致，本机复算约用 18 秒。目标起点 $10^{12}$ 的相同重放仍待完成。[商的枚举](../../lean/proofs/mertens-upper/PsiAnchorQuotients.lean) · [Mertens 表核验](../../lean/proofs/mertens-upper/PsiAnchorMertens.lean) · [完整内核实例](../../lean/proofs/mertens-upper/PsiAnchorReplayExample.lean)
 
-当 $q=\lfloor N/d\rfloor>\lfloor\sqrt N\rfloor$ 时，该商只由一个除数下标 $d$ 产生，加权系数就是 $\mu(d)$。Lean 已核验这一替换，因此在 $N=10^{12}$ 处有 999,999 个大商项可以直接计算。起点的前 16,384 个除数下标已由 Lean 内核复算，$D$ 倍贡献的上界为 `1090819189513568684070325464`，约用 91 秒。C++ 的 `--large-block 1000000000000 0 16384` 给出相同整数。整个大商部分和余下的小商部分仍需内核核验。[目标起点的实测定理](../../lean/proofs/mertens-upper/PsiAnchorTrillionBlock.lean)
+当 $q=\lfloor N/d\rfloor>\lfloor\sqrt N\rfloor$ 时，该商只由一个除数下标 $d$ 产生，加权系数就是 $\mu(d)$。Lean 已核验这一替换，因此在 $N=10^{12}$ 处有 999,999 个大商项可以直接计算。起点的前 16,384 个除数下标已由 Lean 内核复算，$D$ 倍贡献的上界为 `1090819189513568684070325464`，约用 91 秒。C++ 的 `--large-block 1000000000000 0 16384` 给出相同整数。整个大商部分的全量核验见下文，余下的小商部分仍需内核核验。[目标起点的实测定理](../../lean/proofs/mertens-upper/PsiAnchorTrillionBlock.lean)
 
-快版将 $[1,2)$ 分成 1,024 格，Lean 核验了全部格点对数包围，并证明格内余量的两项级数只需加一个定点单位。单独查表时，同一批 16,384 项约用 84 秒。再改用单次扫描有序素因子表的 Möbius 求值后，约用 56 秒。快版的加权上界为 `1090819189513582882434557740`，与独立 Python 复算逐位一致。对全体大商使用快版、保留原小商上界的整数试算给出总起点误差上界小于 $52{,}949$，低于 $53{,}000$ 的预算。该全量结果仍需内核复算。[查表及级数证明](../../lean/proofs/mertens-upper/PsiFixedLog.lean) · [内核实测](../../lean/proofs/mertens-upper/PsiAnchorTrillionBucketedBlock.lean) · [独立复算程序](../../scripts/compute/mertens_bucketed_large_probe.py)
+快版将 $[1,2)$ 分成 1,024 格，Lean 核验了全部格点对数包围，并证明格内余量的两项级数只需加一个定点单位。单独查表时，同一批 16,384 项约用 84 秒。再改用单次扫描有序素因子表的 Möbius 求值后，约用 56 秒。快版的加权上界为 `1090819189513582882434557740`，与独立 Python 复算逐位一致。对全体大商使用快版、保留原小商上界的整数试算给出总起点误差上界小于 $52{,}949$，低于 $53{,}000$ 的预算。大商部分现已全部由内核核验（见下文），小商部分在万亿点的数值仍待内核重放，因此这个总上界目前是外部整数计算。[查表及级数证明](../../lean/proofs/mertens-upper/PsiFixedLog.lean) · [内核实测](../../lean/proofs/mertens-upper/PsiAnchorTrillionBucketedBlock.lean) · [独立复算程序](../../scripts/compute/mertens_bucketed_large_probe.py)
 
 尾块 $983{,}615<d\le999{,}999$ 已由 Lean 内核核验。利用已验证的素数位表，在分解过程中识别素数商并提前结束，耗时约从 226 秒降到 146 秒，$D$ 倍贡献的上界保持为 `899675647869713489901297`。分块合并已进行内核测试。全体 999,999 个大商项可用同一生成器产生 62 个分块及合并定理。[尾块核验](../../lean/proofs/mertens-upper/PsiAnchorTrillionFlaggedTail.lean) · [分块复算生成器](../../scripts/compute/generate_mertens_large_replay.py)
 
@@ -64,7 +64,11 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 可以先执行 `python scripts/compute/generate_mertens_large_replay.py --output-dir lean/scratch/mertens-upper/large-replay` 生成逐项大商证书，再在配置好 `LEAN_PATH` 后执行 `scripts/compute/check_mertens_large_batches.ps1 -SourceDirectory lean/scratch/mertens-upper/large-replay`。脚本只在上一次 Lean 成功退出后保存正式 `.olean`，再次运行会跳过源文件与相应局部依赖均未变动的批次。若改了 `LEAN_PATH` 中的依赖，用 `-Rebuild` 重验。八项的生成、编译、断点续跑已复核。[续跑脚本](../../scripts/compute/check_mertens_large_batches.ps1)
 
-截至 2026 年 12 月 4 日北京时间 09:25，逐项核验已完成前 8 个批次，覆盖除数 $1\le d\le262{,}144$，相应 Lean 编译产物已保存在本地，第 9 批已启动。全域合并定理等待剩余批次。
+截至 2026 年 12 月 4 日北京时间 11:13，62 个分块、共 31 个批次的逐项核验已全部完成，覆盖全体 999,999 个大商项。合并定理 `trillion_large_replay_bound` 证明
+
+$$2^{50}\sum_{1\le d\le999{,}999}\mu(d)\log\bigl((10^{12}/d)!\bigr)\le\texttt{1128778831894789770093344242},$$
+
+与独立整数复算逐位一致，`#print axioms` 只列出 `propext`、`Classical.choice` 和 `Quot.sound`。核验使用单线程，每批约 3.5 到 6 分钟，09:38 至 11:13 的续跑保留了此前已通过的 10 个批次，只重验了缺失的 21 个批次和合并模块。续跑脚本 `lean/scratch/mertens-upper/ResumeLargeReplay2.ps1` 由 `scripts/compute/check_mertens_large_batches.ps1` 的同一逻辑生成批次，并额外保留现有权重模块的编译产物，避免让已通过批次失效。起点现在只差小商部分的万亿点 Mertens 表重放及其与大商部分的接合。
 
 ## 文献对全段的覆盖
 
