@@ -42,3 +42,18 @@
 ## 结论
 
 没有便宜的完整路线。最便宜的是 R1，代价集中在一个尚不存在的形式化定理上。进入之前建议先用一到两天确认文献里最合适的显式陈述，并盘点可复用的公开引理，再决定是否投入。
+## 文献核实后的修正
+
+上一节的 R1 假设截断显式公式在 RH 下的余项是 $\sqrt x\log^2(xT)/T$，这个假设是错的。文献里的精确陈述是：
+
+- Cully-Hugill 与 Johnston 给出无条件、带显式常数的截断公式：$\psi(x)=x-\sum_{|\gamma|\le T}x^\rho/\rho+E(x,T)$，$|E(x,T)|\le M x\log x/T$，例如 $x\ge40$、$T<(x^{1/2}-2)/2$ 时 $M=5.03$。[IJNT 2023](https://arxiv.org/abs/2111.10001) · [arXiv 2402.04272](https://arxiv.org/abs/2402.04272)
+- Goldston 在 RH 下证明 $f(x,T)=|\psi(x)-x+\sum_{|\gamma|\le T}x^\rho/\rho|\ll x/T+\sqrt x\log T$，$T=O(\sqrt x)$。Littlewood 的古典结果要求 $T\ge x^{1/2}$。[Goldston 1982](https://matwbn.icm.edu.pl/ksiazki/aa/aa40/aa4034.pdf) · [MathOverflow 综述](https://mathoverflow.net/questions/451823/on-the-error-term-of-the-riemann-explicit-formula)
+- Schoenfeld 定理 10 和 2026 年的显式版本用的都是全部零点，$|\psi(x)-x|\le\sqrt x\log x(\log x-\log\log x)/(8\pi)$。[Schoenfeld 1976](https://electronicsandbooks.com/edt/manual/Magazine/M/Mathematics%20of%20Computation/1960-2002/pdf/1976_v030_n134/2005976.pdf) · [Sharper bounds assuming RH](https://www.sciencedirect.com/science/article/abs/pii/S0022314X26000090)
+
+两个版本都有 $x/T$ 项。在 $x=10^{12}$、$T=10^4$ 时这一项就是 $100\sqrt x$。即使把 $T$ 取到 $\sqrt x=10^6$，Goldston 的界给出约 $14.8\sqrt x$，仍超过 $5.716$。所以不带平滑的截断公式在 $10^{12}$ 处用任何数量的已核验零点都达不到目标，R1 不成立。
+
+平滑框架的结论不变：需要相位头部延伸到约 $7\times10^4$ 高度，即约九万个零点。公开模块的文件已有 2,052,430 字节，占 2 MiB 上限的 98%，装不下更多零点数据；直接和间接导入合计最多 16 个模块，也拆不开。Mathlib 只有 Hardy $Z$ 函数和零点枚举等基础结果，没有 Perron 公式或截断显式公式。受信索引里唯一相关的是协作仓库自己的 Riesz 平滑版本。
+
+Büthe、Platt 与 Trudgian 等人的强界都依赖大规模计算出的零点（高度到 $10^{11}$ 或 RH 验证到 $3\times10^{12}$），不是可形式化的短证明。[Büthe 2016](https://arxiv.org/abs/1511.02032) · [Platt–Trudgian 2021](https://arxiv.org/abs/2004.09765) · [Broadbent 等 2021](https://link.springer.com/article/10.1007/s11139-022-00616-x)
+
+结论修正为：在平台给定的文件上限和复核时限下，没有任何已知路线能完成 $10^{12}<x\le10^{13}$ 这一段。
