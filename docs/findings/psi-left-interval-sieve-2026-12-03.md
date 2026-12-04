@@ -64,6 +64,8 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 可以先执行 `python scripts/compute/generate_mertens_large_replay.py --output-dir lean/scratch/mertens-upper/large-replay` 生成逐项大商证书，再在配置好 `LEAN_PATH` 后执行 `scripts/compute/check_mertens_large_batches.ps1 -SourceDirectory lean/scratch/mertens-upper/large-replay`。脚本只在上一次 Lean 成功退出后保存正式 `.olean`，再次运行会跳过源文件与相应局部依赖均未变动的批次。若改了 `LEAN_PATH` 中的依赖，用 `-Rebuild` 重验。八项的生成、编译、断点续跑已复核。[续跑脚本](../../scripts/compute/check_mertens_large_batches.ps1)
 
+截至 2026 年 12 月 4 日北京时间 09:25，逐项核验已完成前 8 个批次，覆盖除数 $1\le d\le262{,}144$，相应 Lean 编译产物已保存在本地，第 9 批已启动。全域合并定理等待剩余批次。
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)
