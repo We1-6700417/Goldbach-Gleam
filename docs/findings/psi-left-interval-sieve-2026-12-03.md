@@ -54,6 +54,10 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 大商的另一种做法是在每块最小的商 $Q$ 处将 $\log(q!)$ 线性化。近似为 $\log(Q!)+(q-Q)\log Q$，余量在 $[0,(q-Q)^2/Q]$ 中，只需给正 Möbius 权重留出余量。Lean 核验了误差证明和真实尾部 480 项的定点上界。`python scripts/compute/mertens_moment_large_probe.py 1000000000000 0 999999 2048` 将近百万个阶乘对数减少到 15,909 个基点。与小商整数试算合并后，起点误差上界小于 $352{,}152$。全量合并值仍需在 Lean 核验。[近似误差定理](../../lean/proofs/mertens-upper/PsiAnchorLogMoment.lean) · [内核核验实例](../../lean/proofs/mertens-upper/PsiAnchorLogMomentExample.lean) · [整数复算](../../scripts/compute/mertens_moment_large_probe.py)
 
+固定网格可以给起点留出更多误差。Lean 已按同一组 2,500 个整数数据重算全部权重，证明只需起点误差不超过 $1{,}500{,}000$。这为更快的起点算法预留了空间。整个左段的接合仍需要每块的真实素数计数上界及素数幂修正。[放宽起点后的接合定理](../../lean/proofs/mertens-upper/PsiLeftGridData.lean)
+
+完整首块 $(10^{12},10^{12}+4{,}000{,}000]$ 已有 Lean 证明，素数个数上界为 $144{,}529$。筛算只需证明每个划除项确实有一个真因子，因此允许生成器略过无效的划除步骤。把首块拆成 16 条宽 $250{,}000$ 的证书后，Lean 用约 62 秒通过，源文件约 545 kB。按首块尺寸逐块复制，2,500 块预计需要约 1.27 GiB 源码，超过协作仓库的 2 MiB 单文件上限。[首块证明及复算](../../lean/proofs/mertens-upper/prime-count/PsiLeftWitnessSieve.md) · [协作仓库参与指南](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/CONTRIBUTING.md)
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)

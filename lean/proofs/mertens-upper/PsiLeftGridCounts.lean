@@ -100,9 +100,11 @@ private theorem theta_sub_grid_le {start : ℕ} {cs : List ℕ} (h : countsCover
 
 /-- Integer checks and actual prime-count bounds give a complete analytic
 interpolation once the starting value and prime-power correction are certified. -/
-theorem left_slab_of_counts {cs : List ℕ} (hlen : cs.length = 2500)
-    (hCheck : checkCounts 0 0 cs = true) (hCounts : countsCover 0 cs)
-    (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤ 53000)
+theorem left_slab_of_counts_with_offset {cs : List ℕ} {past : ℕ} (hlen : cs.length = 2500)
+    (hStart : past ≤ 1616000000000)
+    (hCheck : checkCounts 0 past cs = true) (hCounts : countsCover 0 cs)
+    (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤
+      53000 + (past : ℝ) / 1000000)
     (hPowers : ∀ k : ℕ, k ≤ 2500 →
       (Chebyshev.psi (gridPoint k : ℝ) - Chebyshev.theta (gridPoint k : ℝ)) -
         (Chebyshev.psi (gridPoint 0 : ℝ) - Chebyshev.theta (gridPoint 0 : ℝ)) ≤ 43150)
@@ -111,14 +113,26 @@ theorem left_slab_of_counts {cs : List ℕ} (hlen : cs.length = 2500)
   apply left_slab_of_grid ?_ hlo hhi
   intro k hk
   have hk' : k ≤ cs.length := hlen.symm ▸ hk
-  have hMass := checkCounts_take (Nat.zero_le (budget 0)) hCheck hk'
+  have hStart' : past ≤ budget 0 := by simpa [budget] using hStart
+  have hMass := checkCounts_take hStart' hCheck hk'
   simp only [Nat.zero_add] at hMass
-  have hMassReal : (mass 0 (cs.take k) : ℝ) ≤ (budget k : ℝ) := by exact_mod_cast hMass
+  have hMassReal : (past : ℝ) + (mass 0 (cs.take k) : ℝ) ≤ (budget k : ℝ) := by exact_mod_cast hMass
   have hTheta := theta_sub_grid_le (countsCover_take (k := k) hCounts)
   simp only [List.length_take, min_eq_left hk', Nat.zero_add] at hTheta
   have hPow := hPowers k hk
   simp only [gridPoint, budget, Nat.cast_add, Nat.cast_mul, Nat.cast_ofNat,
     mul_zero, add_zero] at hAnchor hMassReal hTheta hPow
   linarith only [hAnchor, hMassReal, hTheta, hPow]
+
+theorem left_slab_of_counts {cs : List ℕ} (hlen : cs.length = 2500)
+    (hCheck : checkCounts 0 0 cs = true) (hCounts : countsCover 0 cs)
+    (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤ 53000)
+    (hPowers : ∀ k : ℕ, k ≤ 2500 →
+      (Chebyshev.psi (gridPoint k : ℝ) - Chebyshev.theta (gridPoint k : ℝ)) -
+        (Chebyshev.psi (gridPoint 0 : ℝ) - Chebyshev.theta (gridPoint 0 : ℝ)) ≤ 43150)
+    {x : ℝ} (hlo : 1000000000000 ≤ x) (hhi : x ≤ 1010000000000) :
+    Chebyshev.psi x - x ≤ 6836e-9 * x - 1.12 * Real.sqrt x :=
+  left_slab_of_counts_with_offset hlen (Nat.zero_le _) hCheck hCounts (by simpa using hAnchor)
+    hPowers hlo hhi
 
 end MertensPsiLeftGrid

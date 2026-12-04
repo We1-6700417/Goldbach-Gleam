@@ -223,6 +223,11 @@ theorem leftCounts_checked : checkCounts 0 0 leftCounts = true := by decide
 set_option maxRecDepth 20000 in
 theorem leftCounts_length : leftCounts.length = 2500 := by decide
 
+set_option maxRecDepth 30000 in
+set_option maxHeartbeats 0 in
+theorem leftCounts_checked_with_offset : checkCounts 0 1447000000000 leftCounts = true := by
+  decide +kernel
+
 theorem left_slab_of_certified_prime_counts (hCounts : countsCover 0 leftCounts)
     (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤ 53000)
     (hPowers : ∀ k : ℕ, k ≤ 2500 →
@@ -231,5 +236,17 @@ theorem left_slab_of_certified_prime_counts (hCounts : countsCover 0 leftCounts)
     {x : ℝ} (hlo : 1000000000000 ≤ x) (hhi : x ≤ 1010000000000) :
     Chebyshev.psi x - x ≤ 6836e-9 * x - 1.12 * Real.sqrt x :=
   left_slab_of_counts leftCounts_length leftCounts_checked hCounts hAnchor hPowers hlo hhi
+
+theorem left_slab_of_counts_with_relaxed_anchor (hCounts : countsCover 0 leftCounts)
+    (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤ 1500000)
+    (hPowers : ∀ k : ℕ, k ≤ 2500 →
+      (Chebyshev.psi (gridPoint k : ℝ) - Chebyshev.theta (gridPoint k : ℝ)) -
+        (Chebyshev.psi (gridPoint 0 : ℝ) - Chebyshev.theta (gridPoint 0 : ℝ)) ≤ 43150)
+    {x : ℝ} (hlo : 1000000000000 ≤ x) (hhi : x ≤ 1010000000000) :
+    Chebyshev.psi x - x ≤ 6836e-9 * x - 1.12 * Real.sqrt x := by
+  apply left_slab_of_counts_with_offset leftCounts_length (by decide)
+    leftCounts_checked_with_offset hCounts _ hPowers hlo hhi
+  convert hAnchor using 1
+  norm_num
 
 end MertensPsiLeftGrid
