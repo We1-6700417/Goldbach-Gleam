@@ -22,9 +22,9 @@ theorem sum_logFactorial_by_parts (a : ℕ → ℝ) (s : ℕ) :
     rw [hLog]
     ring
 
-private def signedUpper (weight lo hi : ℤ) : ℤ := if 0 ≤ weight then weight * hi else weight * lo
+def signedUpper (weight lo hi : ℤ) : ℤ := if 0 ≤ weight then weight * hi else weight * lo
 
-private theorem le_signedUpper {w lo hi : ℤ} {x : ℝ} (hLo : (lo : ℝ) ≤ x) (hHi : x ≤ (hi : ℝ)) :
+theorem le_signedUpper {w lo hi : ℤ} {x : ℝ} (hLo : (lo : ℝ) ≤ x) (hHi : x ≤ (hi : ℝ)) :
     (w : ℝ) * x ≤ (signedUpper w lo hi : ℝ) := by
   by_cases hw : 0 ≤ w
   · simpa only [signedUpper, ite_eq_left hw, Int.cast_mul] using

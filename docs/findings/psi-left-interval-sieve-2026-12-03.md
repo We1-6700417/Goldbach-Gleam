@@ -50,6 +50,10 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 用上面的 C++ 程序执行 `--small-parts 1000000000000 50000000`，得到小商贡献的 $2^{50}$ 倍上界 `-2878879858585000295142840`。叠加现有大商的独立整数上界 `1128778831894789770093344242`，得到起点误差上界小于 $40{,}140$。万亿点的两侧完整数值核验仍在进行。生成器的 `--output-dir` 可产生各自可编译的 Lean 模块。按序编译权重模块、批次模块和合并模块后可得到总上界，每个批次的 `.olean` 可单独保留。用 `--end 8 --block-size 2` 已在 Lean 验证这条合并流程。[独立整数程序](../../scripts/compute/psi_left_interval_probe.cpp) · [分块复算生成器](../../scripts/compute/generate_mertens_large_replay.py)
 
+小商边界系数 $M(999{,}999)=212$ 已由 Lean 内核核验。商分组的双曲线递推先直接枚举小除数，再将另一侧改写为小下标的 Möbius 值。这次单核运行约 273 秒，检查了 8,192 个基表增量和 122 条递推。用 `python scripts/compute/PsiAnchorSmallTableGenerate.py` 可重生同一个 Lean 源文件。该递推直接扩展到万亿点的全体商仍有明显的成本瓶颈，取基表上限 $10^6$ 时约有 39.9 亿个候选项。分块编码的正负位图已通过 $n\le129$ 的实例跨页核验，每百万项约需 562,500 个十六进制字符。[递推及校验器](../../lean/proofs/mertens-upper/PsiAnchorSmallTable.lean) · [边界系数核验](../../lean/proofs/mertens-upper/PsiAnchorSmallTableEdge.lean) · [压缩编码](../../lean/proofs/mertens-upper/PsiAnchorSmallTablePacked.lean)
+
+大商的另一种做法是在每块最小的商 $Q$ 处将 $\log(q!)$ 线性化。近似为 $\log(Q!)+(q-Q)\log Q$，余量在 $[0,(q-Q)^2/Q]$ 中，只需给正 Möbius 权重留出余量。Lean 核验了误差证明和真实尾部 480 项的定点上界。`python scripts/compute/mertens_moment_large_probe.py 1000000000000 0 999999 2048` 将近百万个阶乘对数减少到 15,909 个基点。与小商整数试算合并后，起点误差上界小于 $352{,}152$。全量合并值仍需在 Lean 核验。[近似误差定理](../../lean/proofs/mertens-upper/PsiAnchorLogMoment.lean) · [内核核验实例](../../lean/proofs/mertens-upper/PsiAnchorLogMomentExample.lean) · [整数复算](../../scripts/compute/mertens_moment_large_probe.py)
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)
