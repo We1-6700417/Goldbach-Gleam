@@ -1,4 +1,5 @@
-import PsiAnchorReplay
+import PsiAnchorSmallParts
+import PsiLogBucketTable
 
 namespace MertensPsiFactorial
 
@@ -40,5 +41,36 @@ theorem psi10000_error_le : Chebyshev.psi (10000 : ℝ) - 10000 ≤ 15 := by
   norm_num [MertensFixedLog.scale]
 
 #print axioms psi10000_error_le
+
+open MertensFixedLog
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 1000000 in
+private theorem checkedSmall : anchorUpperSmallParts cachedLogBucket table 10000 =
+    -1261741659415910786 := by decide +kernel
+
+set_option maxRecDepth 20000 in
+set_option maxHeartbeats 1000000 in
+private theorem checkedLarge : anchorUpperLargeBlockBucketed cachedLogBucket 10000 0 99 =
+    12535837671843030341 := by decide +kernel
+
+set_option maxRecDepth 20000 in
+theorem psi10000_error_le_by_parts : Chebyshev.psi (10000 : ℝ) - 10000 ≤ 14 := by
+  have hTable := table_correct_of_checkLarge 10000 100 table
+    (base_correct_of_check 100 table checkedBase) checkedRecurrence
+  have hLarge := largeBlock_scaled_le_bucketed cachedLogBucket cachedLogBuckets_checked 10000 0 99
+  rw [checkedLarge] at hLarge
+  have hQuot : (10000 : ℕ) / (Nat.sqrt 10000 + 1) = 99 := by
+    rw [show Nat.sqrt 10000 = 100 from Nat.sqrt_eq 100]
+  refine psi_sub_le_of_replay_parts cachedLogBucket cachedLogBuckets_checked table
+    (N := 10000) (allowance := 14) (large := 12535837671843030341) (by decide) ?_ ?_ ?_
+  · intro d hd _
+    exact hTable d (by omega)
+  · rw [hQuot]
+    exact hLarge
+  · rw [checkedSmall]
+    decide
+
+#print axioms psi10000_error_le_by_parts
 
 end MertensPsiFactorial

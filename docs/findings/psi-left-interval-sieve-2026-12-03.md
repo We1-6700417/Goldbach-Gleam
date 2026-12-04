@@ -46,6 +46,10 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 尾块 $983{,}615<d\le999{,}999$ 已由 Lean 内核核验。利用已验证的素数位表，在分解过程中识别素数商并提前结束，耗时约从 226 秒降到 146 秒，$D$ 倍贡献的上界保持为 `899675647869713489901297`。分块合并已进行内核测试。全体 999,999 个大商项可用同一生成器产生 62 个分块及合并定理。[尾块核验](../../lean/proofs/mertens-upper/PsiAnchorTrillionFlaggedTail.lean) · [分块复算生成器](../../scripts/compute/generate_mertens_large_replay.py)
 
+2026 年 12 月 4 日核验了小商的分部求和。令 $s=\lfloor\sqrt N\rfloor$、$M$ 为 Mertens 函数，小商贡献等于 $\sum_{q=2}^{s} M(\lfloor N/q\rfloor)\log q - M(\lfloor N/(s+1)\rfloor)\log(s!)$。因此只需计算普通对数和一个边界阶乘对数。Lean 已核验可分块相加的有向上界，并用同一 Mertens 表从头重放 $N=10^4$，将误差上界从 $15$ 收紧到 $14$。两个定理均只依赖 `propext`、`Classical.choice` 和 `Quot.sound`。[分部求和和接合](../../lean/proofs/mertens-upper/PsiAnchorSmallParts.lean) · [完整内核实例](../../lean/proofs/mertens-upper/PsiAnchorReplayExample.lean)
+
+用上面的 C++ 程序执行 `--small-parts 1000000000000 50000000`，得到小商贡献的 $2^{50}$ 倍上界 `-2878879858585000295142840`。叠加现有大商的独立整数上界 `1128778831894789770093344242`，得到起点误差上界小于 $40{,}140$。万亿点的两侧完整数值核验仍在进行。生成器的 `--output-dir` 可产生各自可编译的 Lean 模块。按序编译权重模块、批次模块和合并模块后可得到总上界，每个批次的 `.olean` 可单独保留。用 `--end 8 --block-size 2` 已在 Lean 验证这条合并流程。[独立整数程序](../../scripts/compute/psi_left_interval_probe.cpp) · [分块复算生成器](../../scripts/compute/generate_mertens_large_replay.py)
+
 ## 文献对全段的覆盖
 
 Büthe 定理 2 给出 $|x-\psi(x)|\le0.94\sqrt{x}$，适用于 $11<x\le10^{19}$。在整个目标区间上，$6.836\times10^{-6}\sqrt n-1.12\ge5.716>0.94$。因此文献定理直接推出本题的全段 $\psi$ 估计，也覆盖左端小段。Lean 核验了这一推论，固定的上游快照仍缺覆盖 $10^{12}$ 的 Büthe 定理形式化证明。[Büthe 定理 2](https://arxiv.org/html/1511.02032v2#S1.Thmtheorem2) · [Lean 推论](../../lean/proofs/mertens-upper/PsiLeftGrid.lean) · [参考文献](../../papers/psi-left-interval-2026-12-03.bib)

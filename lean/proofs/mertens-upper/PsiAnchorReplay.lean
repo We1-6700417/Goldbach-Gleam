@@ -91,7 +91,7 @@ theorem largeBlock_scaled_le_bucketed (table : ℕ → Interval) (hCheck : check
       (anchorUpperLargeBlockBucketed table N lo hi : ℝ) :=
   largeBlock_scaled_le_withWeights table hCheck moebiusReplay N lo hi (fun d _ => moebiusReplay_eq d)
 
-private theorem large_anchorWeight {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
+theorem large_anchorWeight {N d : ℕ} (hd : 0 < d) (hk : d ≤ N / (N.sqrt + 1)) :
     mertensSum (N / (N / d)) - mertensSum (N / (N / d + 1)) = μ d := by
   obtain ⟨hHi, hLo⟩ := large_quotient_endpoints hd hk
   have hStep := mertensSum_succ (d - 1)

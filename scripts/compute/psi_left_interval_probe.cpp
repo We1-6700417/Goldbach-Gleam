@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <array>
 #include <chrono>
 #include <cstdint>
 #include <cstdlib>
@@ -20,9 +21,9 @@ Wide ceil_div(Wide n, Wide d) {
     return (n + d - 1) / d;
 }
 
-// Enclose D log(u/v) for v <= u <= 2v by the positive atanh series.
-// The omitted tail after y^39 is at most 3^-41, strictly less than 1/D.
-Bounds log_unit(I u, I v) {
+// Enclose D log(u/v) by the positive atanh series where the omitted tail is < 1/D.
+// For v <= u <= 2v, the default 20 terms give a tail of at most 3^-41.
+Bounds log_unit(I u, I v, I terms = 20) {
     const I numerator = u - v;
     const I denominator = u + v;
     const Wide ylo = Wide{scale} * numerator / denominator;
@@ -31,7 +32,7 @@ Bounds log_unit(I u, I v) {
     const Wide y2hi = ceil_div(yhi * yhi, scale);
     Wide plo = ylo, phi = yhi;
     Bounds result{0, 1};
-    for (I k = 1; k <= 39; k += 2) {
+    for (I k = 1; k < 2 * terms; k += 2) {
         result.lo += 2 * plo / k;
         result.hi += ceil_div(2 * phi, k);
         plo = plo * y2lo / scale;
@@ -51,17 +52,41 @@ Bounds log_scaled(I u, I v = 1) {
     return {exponent * log2.lo + residual.lo, exponent * log2.hi + residual.hi};
 }
 
-Bounds log_factorial_scaled(I n) {
+Bounds log_factorial_from_scaled_log(I n, Bounds log_n) {
     // Robbins gives a positive Stirling remainder bounded by 1/(12n).
     // These rational fences for pi follow from the bounds in Mathlib.
     static const Wide half_log_2pi_lo = log_scaled(62831852, 10000000).lo / 2;
     static const Wide half_log_2pi_hi = ceil_div(log_scaled(62831854, 10000000).hi, 2);
-    const Bounds log_n = log_scaled(n);
     const Wide shift = Wide{scale} * n;
     const Wide twice_n_plus_one = 2 * Wide{n} + 1;
     return {twice_n_plus_one * log_n.lo / 2 - shift + half_log_2pi_lo,
             ceil_div(twice_n_plus_one * log_n.hi, 2) - shift + half_log_2pi_hi
               + ceil_div(scale, 12 * Wide{n})};
+}
+
+Bounds log_factorial_scaled(I n) {
+    return log_factorial_from_scaled_log(n, log_scaled(n));
+}
+
+Bounds bucketed_log_scaled(I n) {
+    constexpr I width = 1024;
+    static const auto buckets = [] {
+        std::array<Bounds, width> result{};
+        for (I i = 0; i < width; ++i) result[i] = log_unit(width + i, width);
+        return result;
+    }();
+    static const Bounds log2 = log_unit(2, 1);
+    I exponent = 0, denominator = 1;
+    while (denominator <= n / 2) {
+        denominator *= 2;
+        ++exponent;
+    }
+    const I bucket = width * n / denominator;
+    const Bounds base = buckets[bucket - width];
+    // The residual ratio is below 1 + 1/1024, so two terms suffice.
+    const Bounds residual = log_unit(width * n, bucket * denominator, 2);
+    return {exponent * log2.lo + base.lo + residual.lo,
+            exponent * log2.hi + base.hi + residual.hi};
 }
 
 std::string integer_to_string(Wide n) {
@@ -161,6 +186,21 @@ int32_t floor_sqrt(I n) {
     int32_t root = 1;
     while (root + 1 <= n / (root + 1)) ++root;
     return root;
+}
+
+Wide small_quotient_upper_by_parts(I n, I cutoff) {
+    MertensTable table(n, cutoff);
+    const I root = floor_sqrt(n);
+    Wide total = 0;
+    for (I q = 2; q <= root; ++q) {
+        const I weight = table.sum(n / q);
+        if (weight == 0) continue;
+        const Bounds term = bucketed_log_scaled(q);
+        total += weight * (weight > 0 ? term.hi : term.lo);
+    }
+    const I weight = -table.sum(n / (root + 1));
+    const Bounds edge = log_factorial_from_scaled_log(root, bucketed_log_scaled(root));
+    return total + weight * (weight > 0 ? edge.hi : edge.lo);
 }
 
 I count_segment(I left, I right, const std::vector<int32_t>& base_primes) {
@@ -295,6 +335,14 @@ int main(int argc, char** argv) {
         if (n < 2 || n > 10000000000000 || lo < 0 || hi < 1 || lo > hi ||
             hi > n / (I{1} + floor_sqrt(n))) return EXIT_FAILURE;
         std::cout << integer_to_string(large_quotient_upper(n, lo, hi)) << '\n';
+        return EXIT_SUCCESS;
+    }
+    if (argc == 4 && std::string(argv[1]) == "--small-parts") {
+        const I n = std::stoll(argv[2]);
+        const I cutoff = std::stoll(argv[3]);
+        if (n < 2 || n > 10000000000000 || cutoff < 2 || cutoff > 100000000 ||
+            cutoff < floor_sqrt(n)) return EXIT_FAILURE;
+        std::cout << integer_to_string(small_quotient_upper_by_parts(n, cutoff)) << '\n';
         return EXIT_SUCCESS;
     }
     if (argc != 5) return EXIT_FAILURE;
