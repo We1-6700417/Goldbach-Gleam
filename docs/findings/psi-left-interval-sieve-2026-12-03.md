@@ -68,7 +68,7 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 $$2^{50}\sum_{1\le d\le999{,}999}\mu(d)\log\bigl((10^{12}/d)!\bigr)\le\texttt{1128778831894789770093344242},$$
 
-与独立整数复算逐位一致，`#print axioms` 只列出 `propext`、`Classical.choice` 和 `Quot.sound`。核验使用单线程，每批约 3.5 到 6 分钟，09:38 至 11:13 的续跑保留了此前已通过的 10 个批次，只重验了缺失的 21 个批次和合并模块。续跑脚本 `lean/scratch/mertens-upper/ResumeLargeReplay2.ps1` 由 `scripts/compute/check_mertens_large_batches.ps1` 的同一逻辑生成批次，并额外保留现有权重模块的编译产物，避免让已通过批次失效。起点现在只差小商部分的万亿点 Mertens 表重放及其与大商部分的接合。
+与独立整数复算逐位一致，`#print axioms` 只列出 `propext`、`Classical.choice` 和 `Quot.sound`。核验使用单线程，每批约 3.5 到 6 分钟，09:38 至 11:13 的续跑保留了此前已通过的 10 个批次，只重验了缺失的 21 个批次和合并模块。续跑脚本 `lean/scratch/mertens-upper/ResumeLargeReplay2.ps1` 由 `scripts/compute/check_mertens_large_batches.ps1` 的同一逻辑生成批次，并额外保留现有权重模块的编译产物，避免让已通过批次失效。起点现在只差小商部分的万亿点 Mertens 表重放及其与大商部分的接合。但内核吞吐基准表明这条路不可行：内核每秒只能做约 $10^5$ 个最简步骤，超过 $10^6$ 步后再慢一个数量级，而重放至少需要 $5\times10^8$ 项。详见[内核吞吐基准](./kernel-throughput-benchmark-2026-12-04.md)。
 
 ## 文献对全段的覆盖
 
