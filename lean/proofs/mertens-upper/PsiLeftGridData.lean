@@ -1,4 +1,5 @@
 import PsiLeftGridCounts
+import PsiLeftPrimePowers
 
 namespace MertensPsiLeftGrid
 
@@ -248,5 +249,13 @@ theorem left_slab_of_counts_with_relaxed_anchor (hCounts : countsCover 0 leftCou
     leftCounts_checked_with_offset hCounts _ hPowers hlo hhi
   convert hAnchor using 1
   norm_num
+
+theorem left_slab_of_anchor_and_prime_counts (hCounts : countsCover 0 leftCounts)
+    (hAnchor : Chebyshev.psi (gridPoint 0 : ℝ) - (gridPoint 0 : ℝ) ≤ 1500000)
+    {x : ℝ} (hlo : 1000000000000 ≤ x) (hhi : x ≤ 1010000000000) :
+    Chebyshev.psi x - x ≤ 6836e-9 * x - 1.12 * Real.sqrt x :=
+  left_slab_of_counts_with_relaxed_anchor hCounts hAnchor grid_prime_power_correction_le hlo hhi
+
+#print axioms MertensPsiLeftGrid.left_slab_of_anchor_and_prime_counts
 
 end MertensPsiLeftGrid

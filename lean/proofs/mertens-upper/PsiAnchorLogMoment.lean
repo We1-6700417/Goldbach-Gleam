@@ -115,4 +115,58 @@ theorem scaled_logFactorial_weighted_moment {ι : Type*} (s : Finset ι)
   convert add_le_add (add_le_add hWeight hMoment) hRemainder using 1
   ring
 
+open scoped ArithmeticFunction.Moebius
+
+def momentLargeBlockUpper (buckets : ℕ → Interval) (w : ℕ → ℤ) (N lo hi : ℕ) : ℤ :=
+  let q := N / hi
+  logFactorialMomentUpper buckets (∑ d ∈ Ioc lo hi, w d)
+    (∑ d ∈ Ioc lo hi, w d * (((N / d : ℕ) : ℤ) - q))
+    (∑ d ∈ Ioc lo hi, (w d).toNat) q (N / (lo + 1))
+
+theorem momentLargeBlock_scaled_le (buckets : ℕ → Interval) (hBuckets : checkLogBuckets buckets = true)
+    (w : ℕ → ℤ) (N : ℕ) {lo hi : ℕ} (hlo : lo < hi) (hhi : hi ≤ N)
+    (hw : ∀ d ∈ Ioc lo hi, w d = μ d) :
+    (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * log (((N / d).factorial) : ℝ)) ≤
+      (momentLargeBlockUpper buckets w N lo hi : ℝ) := by
+  have hsum : (∑ d ∈ Ioc lo hi, (μ d : ℝ) * log (((N / d).factorial) : ℝ)) =
+      ∑ d ∈ Ioc lo hi, (w d : ℝ) * log (((N / d).factorial) : ℝ) := by
+    exact sum_congr rfl (fun d hd => by rw [hw d hd])
+  rw [hsum]
+  refine scaled_logFactorial_weighted_moment (Ioc lo hi) buckets hBuckets w (fun d => N / d)
+    (Nat.div_pos hhi (by omega)) (Nat.div_le_div_left (by omega) (by omega)) ?_
+  intro d hd
+  obtain ⟨hdlo, hdhi⟩ := mem_Ioc.mp hd
+  exact ⟨Nat.div_le_div_left hdhi (by omega), Nat.div_le_div_left (by omega) (by omega)⟩
+
+/-- A replayable geometric grid for the divisor index. With zero fuel, compute
+the remaining contribution by the termwise checker. -/
+def momentLargeReplay (buckets : ℕ → Interval) (w : ℕ → ℤ) (N divisor hi : ℕ) : ℕ → ℕ → ℤ
+  | 0, lo => anchorUpperLargeBlockWithWeights buckets w N lo hi
+  | fuel + 1, lo =>
+    if lo < hi then
+      let middle := min hi (lo + max 1 ((lo + 1) / divisor))
+      momentLargeBlockUpper buckets w N lo middle + momentLargeReplay buckets w N divisor hi fuel middle
+    else 0
+
+theorem momentLargeReplay_scaled_le (buckets : ℕ → Interval) (hBuckets : checkLogBuckets buckets = true)
+    (w : ℕ → ℤ) (N divisor : ℕ) {hi : ℕ} (hhi : hi ≤ N) (fuel lo : ℕ)
+    (hw : ∀ d ∈ Ioc lo hi, w d = μ d) :
+    (scale : ℝ) * (∑ d ∈ Ioc lo hi, (μ d : ℝ) * log (((N / d).factorial) : ℝ)) ≤
+      (momentLargeReplay buckets w N divisor hi fuel lo : ℝ) := by
+  induction fuel generalizing lo with
+  | zero => exact largeBlock_scaled_le_withWeights buckets hBuckets w N lo hi hw
+  | succ fuel ih =>
+    rw [momentLargeReplay]
+    by_cases hlo : lo < hi
+    · rw [ite_eq_left hlo, Int.cast_add]
+      let m := min hi (lo + max 1 ((lo + 1) / divisor))
+      have hlm : lo < m := by dsimp only [m]; omega
+      have hmh : m ≤ hi := min_le_left _ _
+      rw [← sum_Ioc_consecutive (f := fun d : ℕ => (μ d : ℝ) * log (((N / d).factorial) : ℝ))
+        hlm.le hmh, mul_add]
+      exact add_le_add (momentLargeBlock_scaled_le buckets hBuckets w N hlm (hmh.trans hhi)
+        (fun d hd => hw d (mem_Ioc.mpr ⟨(mem_Ioc.mp hd).1, (mem_Ioc.mp hd).2.trans hmh⟩)))
+        (ih m (fun d hd => hw d (mem_Ioc.mpr ⟨hlm.trans (mem_Ioc.mp hd).1, (mem_Ioc.mp hd).2⟩)))
+    · simp [hlo, Finset.Ioc_eq_empty hlo]
+
 end MertensPsiFactorial

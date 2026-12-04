@@ -74,7 +74,7 @@ theorem trillion_large_replay_bound :
     def write_module(name: str, source: str) -> None:
         path = output_dir / (name + ".lean")
         if not path.exists() or path.read_text(encoding="utf-8") != source:
-            path.write_text(source, encoding="utf-8")
+            path.write_text(source, encoding="utf-8", newline="\n")
 
     output_dir.mkdir(parents=True, exist_ok=True)
     write_module("PsiAnchorTrillionWeight", imports + namespace + weight + footer)
