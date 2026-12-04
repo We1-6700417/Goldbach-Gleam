@@ -52,7 +52,7 @@ private theorem countsCover_take {cs : List ℕ} {start k : ℕ} (h : countsCove
     | zero => trivial
     | succ k => exact ⟨h.1, ih h.2⟩
 
-private theorem log_gridPoint_le (k : ℕ) :
+theorem log_gridPoint_le (k : ℕ) :
     Real.log (gridPoint k : ℝ) ≤ (27631032 + 4 * (k : ℝ)) / 1000000 := by
   have hPos : 0 < (gridPoint k : ℝ) := by unfold gridPoint; positivity
   have h := Real.log_le_sub_one_of_pos (div_pos hPos (by norm_num : (0 : ℝ) < 1000000000000))
@@ -63,7 +63,7 @@ private theorem log_gridPoint_le (k : ℕ) :
   simp only [gridPoint, Nat.cast_add, Nat.cast_mul, Nat.cast_ofNat] at h ⊢
   linarith only [h, hA]
 
-private theorem theta_sub_le {a b : ℕ} (hab : a ≤ b) :
+theorem theta_sub_le_primeCount_mul_log {a b : ℕ} (hab : a ≤ b) :
     Chebyshev.theta (b : ℝ) - Chebyshev.theta (a : ℝ) ≤ primeCount a b * Real.log b := by
   simp only [Chebyshev.theta, Nat.floor_natCast, sum_filter, sub_le_iff_le_add]
   rw [← sum_Ioc_consecutive (f := fun p : ℕ => if p.Prime then Real.log p else 0)
@@ -90,7 +90,7 @@ private theorem theta_sub_grid_le {start : ℕ} {cs : List ℕ} (h : countsCover
       by exact_mod_cast h.1
     have hLogNonneg : 0 ≤ Real.log (gridPoint (start + 1) : ℝ) :=
       Real.log_nonneg (by exact_mod_cast hb)
-    have hStep := (theta_sub_le hab).trans
+    have hStep := (theta_sub_le_primeCount_mul_log hab).trans
       (mul_le_mul hc hLog hLogNonneg (Nat.cast_nonneg c))
     have hRest := ih h.2
     simp only [List.length_cons, mass, rowWeight, Nat.cast_add, Nat.cast_mul, Nat.cast_ofNat]

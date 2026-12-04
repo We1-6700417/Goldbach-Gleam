@@ -58,6 +58,8 @@ Lean 已核验用这套运算和 Stirling 余项包围 $D\log(n!)$。在 $n=2,10
 
 完整首块 $(10^{12},10^{12}+4{,}000{,}000]$ 已有 Lean 证明，素数个数上界为 $144{,}529$。筛算只需证明每个划除项确实有一个真因子，因此允许生成器略过无效的划除步骤。把首块拆成 16 条宽 $250{,}000$ 的证书后，Lean 用约 62 秒通过，源文件约 545 kB。按首块尺寸逐块复制，2,500 块预计需要约 1.27 GiB 源码，超过协作仓库的 2 MiB 单文件上限。[首块证明及复算](../../lean/proofs/mertens-upper/prime-count/PsiLeftWitnessSieve.md) · [协作仓库参与指南](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/CONTRIBUTING.md)
 
+将已核验的首块计数、素数幂修正和单调插值接合后，首个闭网格块 $[10^{12},10^{12}+4{,}000{,}000]$ 上的目标不等式只剩起点条件 $\psi(10^{12})-10^{12}\le1{,}500{,}000$。接合定理本身已通过 Lean 公理审计。[首闭块接合定理](../../lean/proofs/mertens-upper/PsiLeftCertifiedFirstCell.lean)
+
 大商的线性化方案已经用 Lean 内核完整核验尾部 16,384 项，分 17 个基点，结果与 Python 有向整数计算逐位一致。将同样的分块比例应用到全大商部分，独立整数计算给出起点误差小于 $1{,}489{,}350$，在网格的新预算内。并发运行期间，这个尾块的单 Lean 线程重放用时约 276 秒。现有计算把 Möbius 权重用于三个分别求和的量，减少对数计算次数后尚未测到 Lean 的耗时改善。全量结果仍待 Lean 核验。[尾部线性化核验](../../lean/proofs/mertens-upper/PsiAnchorLogMomentTail.lean)
 
 可以先执行 `python scripts/compute/generate_mertens_large_replay.py --output-dir lean/scratch/mertens-upper/large-replay` 生成逐项大商证书，再在配置好 `LEAN_PATH` 后执行 `scripts/compute/check_mertens_large_batches.ps1 -SourceDirectory lean/scratch/mertens-upper/large-replay`。脚本只在上一次 Lean 成功退出后保存正式 `.olean`，再次运行会跳过源文件与相应局部依赖均未变动的批次。若改了 `LEAN_PATH` 中的依赖，用 `-Rebuild` 重验。八项的生成、编译、断点续跑已复核。[续跑脚本](../../scripts/compute/check_mertens_large_batches.ps1)
