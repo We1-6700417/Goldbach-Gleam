@@ -4,12 +4,11 @@
 
 `38c1ac69d41ad8b9525fa6a5efa05a4e2a5a1a0e00ecdc8fe7174eed570058a7`。
 
-本地文件 `lean/scratch/mixed-circle/PointwiseBridge.lean` 在 Lean 4.36.0 和当前 Mathlib 搜索路径下通过编译。它导出两个桥接定理。
+本地文件 `lean/scratch/mixed-circle/MixedOrthogonality.lean` 在 Lean 4.36.0 和当前 Mathlib 搜索路径下通过编译。它导出 `signed_identity`、`signed_iff` 和 `count_thresholds`。其中 `signed_iff` 已把待证符号下界精确改写为
 
-* `mass_pos_of_major_and_signed` 将已知主弧下界 `H/4 ≤ coeff(M(105),n)` 与待证的严格符号补偿下界合并为 `0 < mass n`。
-* `constrained_prime_pair_of_major_and_signed` 再由有限和正性提取 `p ∈ I`，其中 `p` 与 `n-p` 都是素数且 `n-p ∈ J`。
+`coeff(M(105),n) - H/4 < mass(n)`。
 
-证明只使用 `MixedOrthogonality.signed_identity`、有限和的非负性和筛选集成员关系。它没有引入新公理，也没有把平均化结果误作逐点结果。
+再与主弧地板 `H/4 ≤ coeff(M(105),n)` 做实数线性推理，就得到 `0 < mass(n)`。有限和中每项是两个素数的正对数权，因此这会提取出精确窗口内的一对素数。这个桥接在数学上是完全形式化的，缺少的是前提中的逐点符号下界。
 
 ## 当前缺口
 
