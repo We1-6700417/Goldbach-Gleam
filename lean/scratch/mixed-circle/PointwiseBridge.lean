@@ -41,6 +41,3 @@ theorem constrained_prime_pair_of_major_and_signed {n : ℕ}
 
 end
 end MixedCircle
-
-#print axioms MixedCircle.mass_pos_of_major_and_signed
-#print axioms MixedCircle.constrained_prime_pair_of_major_and_signed
