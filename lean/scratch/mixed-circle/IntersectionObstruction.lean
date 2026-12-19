@@ -90,9 +90,22 @@ theorem disjoint_marginals {N a b : ℕ} (hab : a + b ≤ N) :
 theorem marginal_parity_obstruction :
     9237000000000000 + 200000000000000 ≤ 500000000000000000 := by decide
 
+theorem concrete_disjoint_marginals :
+    ∃ A B : Finset ℕ,
+      A ⊆ Finset.range 500000000000000000 ∧
+      B ⊆ Finset.range 500000000000000000 ∧
+      9237000000000000 ≤ A.card ∧
+      200000000000000 ≤ B.card ∧
+      Disjoint A B := by
+  obtain ⟨A, B, hA, hB, ha, hb, hd⟩ :=
+    disjoint_marginals (N := 500000000000000000)
+      (a := 9237000000000000) (b := 200000000000000) (by decide)
+  exact ⟨A, B, hA, hB, ha, hb, hd⟩
+
 #print axioms card_inter_lower
 #print axioms marginal_bridge
 #print axioms disjoint_marginals
 #print axioms marginal_parity_obstruction
+#print axioms concrete_disjoint_marginals
 end
 end MixedCircle.Thirty
