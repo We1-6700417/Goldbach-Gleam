@@ -9,7 +9,6 @@ pointwise bound before attempting a theorem.
 from __future__ import annotations
 
 import argparse
-import math
 import random
 import time
 
@@ -53,37 +52,52 @@ def pair_range(n: int) -> tuple[int, int]:
     return max(H // 2 + 1, n - j_hi), min(H, n - j_lo)
 
 
-def probe(n: int, samples: int, rng: random.Random) -> tuple[int, int, int]:
+def odd_candidates(n: int) -> range:
+    """All potential first primes in the interval, since 2 is below I."""
     lo, hi = pair_range(n)
-    if lo > hi:
+    return range(lo | 1, hi + 1, 2)
+
+
+def probe(n: int, samples: int, rng: random.Random) -> tuple[int, int, int]:
+    if samples <= 0:
+        raise ValueError("samples must be positive")
+    candidates = odd_candidates(n)
+    if not candidates:
         return 0, 0, 0
     p_hits = pair_hits = 0
     for _ in range(samples):
-        p = rng.randrange(lo, hi + 1)
-        if p % 2 == 0:
-            p += 1
-            if p > hi:
-                p -= 2
+        p = rng.choice(candidates)
         if is_prime_64(p):
             p_hits += 1
             if is_prime_64(n - p):
                 pair_hits += 1
-    return hi - lo + 1, p_hits, pair_hits
+    return len(candidates), p_hits, pair_hits
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--samples", type=int, default=200_000)
     parser.add_argument("--seed", type=int, default=20261219)
+    parser.add_argument("--compare-major", action="store_true",
+                        help="also print the continuous major-arc model and estimated signed margin")
     args = parser.parse_args()
-    targets = (L, L + 2, (L + C) // 2 // 2 * 2, C - 2)
+    if args.samples <= 0:
+        parser.error("--samples must be positive")
+    if args.compare_major:
+        from major_model_probe import calc
+    targets = (L, L + 2, (L + C) // 2 // 2 * 2, C - 2, C)
     rng = random.Random(args.seed)
-    print("n,range_length,samples,prime_p,pair_hits,estimated_pairs")
+    header = "n,odd_candidates,samples,prime_p,pair_hits,estimated_pairs"
+    print(header + (",model_over_H,estimated_margin" if args.compare_major else ""))
     for n in targets:
         started = time.time()
-        length, p_hits, pair_hits = probe(n, args.samples, rng)
-        estimate = pair_hits * length / args.samples
-        print(f"{n},{length},{args.samples},{p_hits},{pair_hits},{estimate:.3f}")
+        population, p_hits, pair_hits = probe(n, args.samples, rng)
+        estimate = pair_hits * population / args.samples
+        row = f"{n},{population},{args.samples},{p_hits},{pair_hits},{estimate:.3f}"
+        if args.compare_major:
+            model, _ = calc(n)
+            row += f",{model:.10f},{1737.08 * estimate / H - model:.6f}"
+        print(row)
         print(f"# elapsed={time.time()-started:.3f}s", flush=True)
 
 

@@ -28,20 +28,27 @@ theorem no_central_witness_in_I
 
 The proof is the exact numerical inequality `3H<L`, with `p≤H` and `L≤n`. Thus all central-third inputs are geometrically disjoint from `I`.
 
-## Heuristic scale only
+## Corrected numerical scale and certified witnesses
 
-`scripts/compute/window_pair_probe.py` sampled 100,000 points per target using deterministic 64-bit Miller-Rabin. It estimated pair counts around `7.2e14`–`1.8e15` for representative targets `L`, `L+2`, midpoint, and `C-2`. This does not provide a proof or a uniform lower bound.
+The script `scripts/compute/window_pair_probe.py` now samples the
+`250,000,000,000,000,000` odd positions of `I` uniformly with replacement.
+The old estimates used the full integer population and were about twice
+too high. With seed 20261219 and 200,000 draws per target, the rerun gave
 
-The 200,000-sample rerun (2026-12-19) produced estimates:
+| n | pair hits | estimated pairs |
+|---|---:|---:|
+| L | 337 | 421,250,000,000,000 |
+| L+2 | 715 | 893,750,000,000,000 |
+| (L+C)/2 | 286 | 357,500,000,000,000 |
+| C-2 | 286 | 357,500,000,000,000 |
+| C | 433 | 541,250,000,000,000 |
 
-| n | estimated pairs |
-|---:|---:|
-| L | 797,500,000,000,000 |
-| L+2 | 1,672,500,000,000,000 |
-| (L+C)/2 rounded even | 720,000,000,000,000 |
-| C-2 | 767,500,000,000,000 |
+These estimates do not give lower bounds. See the
+[million-sample rerun and the separate Lean certificate](window-pair-route-2026-12-19.md).
+The Lean certificate proves four distinct pairs at each of these five targets.
 
-The bridge threshold `143,920,000,000,000` is below these sampled values, but this remains heuristic.
+## Geometry beyond the central third
+
 `lean/scratch/mixed-circle/WindowSquareExclusion.lean` also compiles and proves
 
 ```lean
