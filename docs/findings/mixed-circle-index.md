@@ -52,6 +52,15 @@ foreach ($script in 'mixed_model','major105','four_factors','prime_plus_four','s
 
 这些程序没有逐一枚举 \(10^{18}\) 规模的素数，依赖的解析引理见各文档和 [papers](../../papers) 中的 BibTeX。Lean 部分位于 [lean/scratch/mixed-circle](../../lean/scratch/mixed-circle)，使用 4.36.0 与相应 Mathlib。各证明依赖顺序见分项文档。官方文件和官方提交需由研究台 CLI 独立处理。
 
+## 2026-12-19 的新增逐点资产
+
+补弧方向的最新证书见
+[energy-window-tight-2026-12-19.md](energy-window-tight-2026-12-19.md) 和
+[minor-phase-tight-energy-2026-12-19.md](minor-phase-tight-energy-2026-12-19.md)。
+它们把全局绝对值界降到 `40H`，把统一平移预算降到 `80H`，仍不足以达到
+题目的 `H/4` 余量。主弧预算的逐类接口见
+[major105-residue-bridge-2026-12-19.md](major105-residue-bridge-2026-12-19.md)。
+
 
 
 
