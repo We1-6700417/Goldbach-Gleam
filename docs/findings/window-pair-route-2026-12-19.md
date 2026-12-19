@@ -36,10 +36,12 @@ before the local singular factor.  The bridge threshold is
 correction is expected to increase the count for even `n`.
 
 The script `scripts/compute/window_pair_probe.py` samples p and applies
-deterministic 64-bit Miller--Rabin.  With 200000 samples and seed
-20261219 it produced pair-count estimates between roughly
-`7.2e14` and `1.67e15` for four endpoint/midpoint targets.  These are
-heuristic diagnostics only and are not used as a proof certificate.
+deterministic 64-bit Miller--Rabin.  With one million samples and seed
+20261219 it produced estimates from about `7.28e14` to `1.80e15` for four
+endpoint/midpoint targets.  The corrected continuous major-arc model probe
+gives normalized model coefficients about `0.66H`--`0.72H` at the same
+representative points.  These are heuristic diagnostics only and are not
+used as a proof certificate.
 
 ## Why GRH/AP information is insufficient
 
@@ -63,5 +65,5 @@ provides that input.
 
 ```powershell
 & 'C:\Users\w1857\miniconda3\envs\goldbach\python.exe' `
-  scripts/compute/window_pair_probe.py --samples 200000 --seed 20261219
+ scripts/compute/window_pair_probe.py --samples 1000000 --seed 20261219
 ```
