@@ -48,3 +48,18 @@ Parity-preserving versions are verified in
 `NearbyGoodAllRangeEven.lean`.  For even input `n`, the neighboring witness
 `m` is even as well, and the signed coefficient identity is rewritten back to
 `smooth 0 m`.
+
+The local-transfer attempt is recorded in
+`MinorLocalVariation.lean`.  The universal triangle-inequality estimate is
+
+```text
+|smooth 0 (n+2*q) - smooth 0 n| ≤ 234*H.
+```
+
+There is a verified parameterized transfer lemma: a neighboring value above
+`-H/4 + δ`, together with variation at most `δ`, forces the original value
+above `-H/4`.  Taking the only available universal value `δ=234H` would
+require a neighboring value above `233.75H`, while the Parseval bound gives
+`smooth 0 m ≤117H`.  The file proves this incompatibility, so a useful
+pointwise transfer requires an arithmetic or phase-sensitive estimate much
+stronger than the current energy bound.
