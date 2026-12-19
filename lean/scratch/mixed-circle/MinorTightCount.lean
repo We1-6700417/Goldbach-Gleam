@@ -27,7 +27,7 @@ theorem smooth_bound_tight (k n : ℕ) :
     (show IntegrableOn f unit from (continuous_wave n k).integrableOn_Icc).mono_set
       outside_sub
   have hi : IntegrableOn (fun t : ℝ => ‖integrand n t‖) outside :=
-    ((continuous_wave n 0).norm.integrableOn_Icc).mono_set outside_sub
+    (integrable_outside n).norm
   calc
     |smooth k n| ≤ ‖∫ t in outside, f t‖ := Complex.abs_re_le_norm _
     _ ≤ ∫ t in outside, ‖f t‖ := norm_integral_le_integral_norm _
