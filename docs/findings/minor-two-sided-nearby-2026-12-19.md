@@ -30,3 +30,10 @@ The lower-side statement is also isolated in
 `NearbyGoodAboveTargetFixed.lean`.  It gives, for
 `n ∈ [L,C-16*(width-1)]`, an `m ∈ [L,C]` with `n ≤ m` and the same strict
 lower bound.  Both files compile with the pinned toolchain.
+
+The finite logical obstruction is formalized in
+`NearbyPointwiseObstruction.lean`.  On three indices, the values
+`(H,-H,H)` have a good point within distance one of every index, while the
+middle value is below `-H/4`.  Thus even a two-sided nearby-good theorem
+cannot yield the desired pointwise claim without a separate local regularity
+or arithmetic correlation estimate for the actual Fourier coefficients.
