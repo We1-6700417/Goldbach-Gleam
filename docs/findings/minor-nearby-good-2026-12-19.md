@@ -21,3 +21,15 @@ original `n`, and it leaves the upper strip of width
 `16*(width-1) = 240000000000000000` untreated. Thus it strengthens the
 average route while making the remaining translation and endpoint gaps
 explicit.
+
+The same file also proves the exact set-integral identity
+
+```
+coeff (M(1050) \ M(105), n) + coeff ([0,1] \ M(1050), n)
+  = smooth 0 n
+```
+
+and combines it with parity preservation under an even shift. Consequently,
+every even `n` in the lower subrange has some even `m ∈ [L,C]` satisfying the
+target inequality. The witness is shifted from `n`, so this remains an
+existence result rather than the required pointwise theorem.
