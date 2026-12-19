@@ -59,7 +59,7 @@ def cell(d):
     return (d**K-1).bit_length()
 
 
-def defects():
+def defects(z=Z):
     l, u = [], []
     for j in range(MAX_J+1):
         if 1 << j <= 400000**K:
@@ -78,7 +78,7 @@ def defects():
         else:
             u.append(11*SCALE//4 if j <= 24*K else 4*SCALE)
             l.append(SCALE)
-    for p in primes(Z):
+    for p in primes(z):
         k = cell(p)
         l, u = (
             [min(SCALE, ceildiv((p-1)*v+u[j+k], p-2))
