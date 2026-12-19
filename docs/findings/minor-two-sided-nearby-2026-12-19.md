@@ -63,3 +63,23 @@ require a neighboring value above `233.75H`, while the Parseval bound gives
 `smooth 0 m ≤117H`.  The file proves this incompatibility, so a useful
 pointwise transfer requires an arithmetic or phase-sensitive estimate much
 stronger than the current energy bound.
+
+`MinorPhaseVariation.lean` now records the exact phase-sensitive identity
+
+```text
+|smooth 0 (n+2*q) - smooth 0 n|
+  ≤ ∫_outside ‖integrand n t‖ ‖step t^q - 1‖ dt.
+```
+
+It also proves the corresponding conditional transfer theorem.  A separate
+finite real lemma shows that for every positive `δ`, a value just above
+`-H/4` can differ by at most `δ` from a value at or below `-H/4`.  Hence the
+strict nearby-good conclusion has no transferable margin by itself.  The
+remaining task is a quantitative lower margin for the successful point or a
+direct bound for the phase-weighted integral.
+
+The same file verifies the universal phase estimate
+`‖step t ^ q - 1‖ ≤ 2`.  Thus the phase budget specializes to the previous
+`234H`-scale energy bound unless one proves cancellation in the weighted
+integral itself.  The geometric fact that `t` lies outside the major arcs
+does not by itself provide such cancellation.
