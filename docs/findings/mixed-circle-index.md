@@ -27,6 +27,7 @@
 | [双素数总量](window-pair-aggregate-2026-12-19.md) | 窗内真配对总数至少 \(7.2468\cdot10^{28}\)，至少 \(2.2\cdot10^{12}\) 个目标各有 \(10^{11}\) 对 |
 | [短区间取样](sample-sieve.md) | 每 30 030 个大于 103 的连续整数中，素数至多 4 315 个 |
 | [五因子计数](five-factors-lean.md) | 每个目标至少 \(1.116\cdot10^{15}\) 对，两数各至多五个素因子，质量超过 \(1.938H\) |
+| [四因子筛](four-window.md) | Lean 核验每个目标至少 \(1.221\cdot10^{15}\) 个位置两边各至多四个素因子 |
 | [五点证书](window-pair-route-2026-12-19.md) | \(L,L+2,(L+C)/2,C-2,C\) 各有四对真素数，Lucas 证书由内核验证。抽样仅用于探测量级 |
 
 ## 其他筛法结果与限制
@@ -50,3 +51,7 @@ foreach ($script in 'mixed_model','major105','four_factors','prime_plus_four','s
 ```
 
 这些程序没有逐一枚举 \(10^{18}\) 规模的素数，依赖的解析引理见各文档和 [papers](../../papers) 中的 BibTeX。Lean 部分位于 [lean/scratch/mixed-circle](../../lean/scratch/mixed-circle)，使用 4.36.0 与相应 Mathlib。各证明依赖顺序见分项文档。官方文件和官方提交需由研究台 CLI 独立处理。
+
+
+
+
