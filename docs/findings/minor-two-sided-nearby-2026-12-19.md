@@ -1,26 +1,32 @@
-# Two-sided nearby-point certificate for the minor-arc route
+# Two-sided nearby-good certificate
 
-`lean/scratch/mixed-circle/NearbyGoodTwoSided.lean` compiles with the pinned
-Lean 4.36.0 toolchain and the full local `LEAN_PATH`.
-
-The existing box-average argument gives a good shifted point above every
-target in the lower boundary-safe range.  The new theorem supplies the
-complementary statement below every target in the upper boundary-safe range.
-Writing
+The verified file `lean/scratch/mixed-circle/NearbyGoodTwoSided.lean` adds a
+boundary result to the box-descent route.  For every
 
 ```text
-D = 16 * (width - 1),
+n ∈ [L + 16*(width - 1), C]
 ```
 
-the theorem says that if `n ∈ [L + D, C]`, then there is an `m ∈ [L,C]`
-with `m ≤ n` and
+there is an `m ∈ [L,C]` with
 
 ```text
--(H : ℝ) / 4 < smooth 0 m.
+m ≤ n
+-H/4 < smooth 0 m.
 ```
 
-The previously checked `nearby_good_in_range` gives a good `m ≥ n` whenever
-`n ∈ [L, C-D]`.  Both results preserve parity because the shift is even.
-They still do not establish the inequality at the original `n`, so they do
-not close the pointwise complement route.  This is a stronger localization
-of the average certificate and makes the remaining issue explicit.
+The proof starts the existing seven-step descent at
+`n - 16*(width-1)`, then uses the even translate supplied by `nearby_good`.
+The range check is kernel-verified with the pinned Lean 4.36.0 toolchain.
+
+Together with `nearby_good_in_range` and `nearby_good_even_in_range`, this
+shows that the box argument supplies in-range good points on both sides of
+the target interval.  It remains an existence statement for a nearby point.
+The descent does not control `smooth 0 n - smooth 0 m`, so it cannot be
+converted into the required pointwise inequality at the original `n`.
+The abstract two-point countermodel in `MinorDirectCoarse.lean` still applies
+to this logical gap.
+
+The lower-side statement is also isolated in
+`NearbyGoodAboveTargetFixed.lean`.  It gives, for
+`n ∈ [L,C-16*(width-1)]`, an `m ∈ [L,C]` with `n ≤ m` and the same strict
+lower bound.  Both files compile with the pinned toolchain.
