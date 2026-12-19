@@ -13,7 +13,7 @@
 | 方向 | 已经得到 | 仍缺少 |
 |---|---|---|
 | [主弧逐点估计](major105.md) | 真实主弧与连续双窗模型的差小于 \(0.003H\)。所有 \(n\) 均有 \(0.650764H<M(n)<2.956791H\) | 解析估计完全形式化。即便采用此上界，仍需同一 \(n\) 的真配对质量 |
-| [原不等式的局部密度](signed-density.md) | 全部目标中超过 2% 达标，任意 \(10^{10}\) 个连续目标中超过四千万个达标 | 排除每一个例外 |
+| [原不等式的局部密度](signed-density.md) | 全部目标中超过 2% 达标，任意 \(10^{10}\) 个连续目标中超过四千万个达标。[更短区间](short-signed.md)中每 1 982 001 个连续目标至少 981 个达标 | 排除每一个例外 |
 | [逐点素数加三因子](three-factor-margin.md) | 第二项放宽至无平方因子且至多三个素因子，质量 \(R_3(n)\) 对每点有 \((R_3(n)-M(n))/H+1/4>0.10695\) | 分离第二项为合数时的贡献 |
 
 表内三项都是纸面推导和有理数证书，部分步骤有 Lean 引理。尚无原题的官方核验结果。主弧估计已经排除了旧的 \(0.73H\) 统一预算，例如 \(M(L+2)>1.58H\)。[计数桥接](pointwise-bridge-2026-12-18.md) 中的固定数字带有主弧前提。它不能用作所有目标的充分门槛。
@@ -41,7 +41,7 @@
 
 ```powershell
 $python = 'C:\Users\w1857\miniconda3\envs\goldbach\python.exe'
-foreach ($script in 'mixed_model','major105','four_factors','prime_plus_four','signed_density','prime_plus_three','prime_sieve_limits','three_factor_margin') {
+foreach ($script in 'mixed_model','major105','four_factors','prime_plus_four','signed_density','prime_plus_three','prime_sieve_limits','three_factor_margin','short_signed') {
     & $python "scripts/compute/$script.py"
     if ($LASTEXITCODE -ne 0) { throw "$script returned $LASTEXITCODE" }
 }
