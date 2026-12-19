@@ -16,5 +16,7 @@ pairs(n).card >= 277000000000000,
 
 第二项严格超过 `0.48H`，因此预算有正裕量。`pair_threshold_of_major_fraction` 同时把一般的 `alpha H` 主弧上界转化为所需的质量下界不等式。
 
-这些是条件性结论。[真实主弧的逐点估计](major105.md) 给出在 `n=L+2` 时主弧系数超过 `1.58H`，所以不能统一使用这一预算。新表格按小素因子给出随目标变化的配对门槛。
+这些是条件性结论。[真实主弧的逐点估计](major105.md) 给出在 `n=L+2` 时主弧系数超过 `1.58H`，所以不能统一使用这一预算。新文件
+[`Major105ResidueBridge.lean`](../../lean/scratch/mixed-circle/Major105ResidueBridge.lean)
+按小素因子给出随目标变化的主弧上界和配对门槛接口。
 
