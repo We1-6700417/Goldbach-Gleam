@@ -50,3 +50,12 @@ theorem first_window_square_exceeds_target
 ```
 
 The numerical proof uses `p>5·10^17` and `n≤4·10^18`, so it formally excludes the `p^2≤n` witness condition from `DigitalUnbalancedPrime`.
+`lean/scratch/mixed-circle/AsymmetricWindowGeometry.lean` compiles and proves every prescribed pair is genuinely asymmetric:
+
+```lean
+theorem prescribed_pair_asymmetric
+    {n p : ℕ} (hn : n ∈ Finset.Icc L C) (hp : p ∈ I) :
+    3 * p < n ∧ 2 * n < 3 * (n - p)
+```
+
+Thus the first summand lies below `n/3` and the complementary prime above `2n/3`.
