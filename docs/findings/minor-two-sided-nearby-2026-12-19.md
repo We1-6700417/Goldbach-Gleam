@@ -19,8 +19,10 @@ The proof starts the existing seven-step descent at
 The range check is kernel-verified with the pinned Lean 4.36.0 toolchain.
 
 Together with `nearby_good_in_range` and `nearby_good_even_in_range`, this
-shows that the box argument supplies in-range good points on both sides of
-the target interval.  It remains an existence statement for a nearby point.
+shows that the box argument supplies in-range good points in the two
+boundary-safe strips.  There is still a central gap because
+`16*(width-1)` is close to `C-L`.  Even where an in-range neighbor exists, it
+remains an existence statement for a nearby point.
 The descent does not control `smooth 0 n - smooth 0 m`, so it cannot be
 converted into the required pointwise inequality at the original `n`.
 The abstract two-point countermodel in `MinorDirectCoarse.lean` still applies
