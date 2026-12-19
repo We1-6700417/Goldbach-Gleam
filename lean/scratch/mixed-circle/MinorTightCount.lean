@@ -61,14 +61,30 @@ theorem count_from_average_tight (n : ℕ)
   linarith
 
 open scoped Classical in
+theorem count_from_average_tight_strong (n : ℕ)
+    (h : -(H : ℝ)/160 ≤ smooth 1 n) :
+    90838509316770 ≤ ((range width).filter fun j =>
+      -(H : ℝ)/4 < smooth 0 (n+2*j)).card := by
+  have hu (j : ℕ) : smooth 0 (n+2*j) ≤ 40*(H : ℝ) :=
+    smooth_zero_upper_tight (n+2*j)
+  have hw : (0:ℝ) < width := by norm_num [width]
+  rw [show (1 : ℕ) = 0+1 by rfl, smooth_succ, le_div_iff₀ hw] at h
+  have hc := h.trans (count_above width (fun j => smooth 0 (n+2*j))
+    (-(H : ℝ)/4) _ hu)
+  generalize (((range width).filter fun j => -(H : ℝ)/4 < smooth 0 (n+2*j)).card) = r at hc ⊢
+  suffices (90838509316770 : ℝ) ≤ r by exact_mod_cast this
+  norm_num [H, width] at hc
+  linarith
+
+open scoped Classical in
 theorem many_smooth_tight (n : ℕ) :
-    ∃ s ≤ 7*(width-1), 86459627329192 ≤ ((range width).filter fun j =>
+    ∃ s ≤ 7*(width-1), 90838509316770 ≤ ((range width).filter fun j =>
       -(H : ℝ)/4 < smooth 0 (n+2*s+2*j)).card := by
-  have h : -(18/1000)*(H : ℝ) ≤ smooth 8 n := by
+  have h : -(H : ℝ)/160 ≤ smooth 8 n := by
     apply le_trans _ (abs_le.mp (smooth_bound_tight 8 n)).1
     norm_num [H]
   obtain ⟨s,hs,hval⟩ := box_descent 7 n _ h
-  exact ⟨s, hs, count_from_average_tight _ hval⟩
+  exact ⟨s, hs, count_from_average_tight_strong _ hval⟩
 
 #print axioms smooth_zero_abs_le_tight
 #print axioms count_from_average_tight
