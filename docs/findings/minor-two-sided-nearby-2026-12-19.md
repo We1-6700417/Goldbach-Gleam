@@ -39,3 +39,9 @@ The finite logical obstruction is formalized in
 middle value is below `-H/4`.  Thus even a two-sided nearby-good theorem
 cannot yield the desired pointwise claim without a separate local regularity
 or arithmetic correlation estimate for the actual Fourier coefficients.
+
+Parity-preserving versions are verified in
+`NearbyGoodAboveTargetEven.lean` and the even theorem inside
+`NearbyGoodBelowTargetFixed.lean`.  For
+even input `n`, the neighboring witness `m` is even as well, and the signed
+coefficient identity is rewritten back to `smooth 0 m`.
