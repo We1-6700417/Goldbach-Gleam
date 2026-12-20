@@ -82,3 +82,19 @@ for every `T` of prime first coordinates in `I`.  This is a kernel-checked
 bridge from the weighted sieve output to the candidate-cardinality budget.
 It does not provide the needed lower bound `D` itself.
 
+The numerical specialization `prime_plus_four_good_card_threshold` records
+the exact threshold
+
+\[
+ D\ge 644252473989810\cdot1763.35/42
+\]
+
+that is sufficient for the paper-level cardinality.  Its hypothesis remains
+an unproved weighted-sieve input.
+
+For reproducibility, the current Python certificate prints the four-factor
+parameters `rho=0.346874042` and `c=1.718662927`.  Reusing the same estimate
+with a three-factor target gives `rho=-0.448042883`, so that attempted route
+does not yield a positive lower bound.  These decimal outputs are diagnostic
+only and are not imported as Lean hypotheses.
+
