@@ -42,3 +42,43 @@ For example, the trial values (L=5\cdot10^{13}) and
 only a target budget.  No theorem currently proves the required Liouville
 sum or three-factor count uniformly for every target (n).
 
+The closest allowed modules were audited explicitly.  `FiniteWeightedLiouvilleSelector`
+gives an exact identity only when every reflected value has at most two prime
+factors.  `FiniteWeightedSieveFactorCap` proves a factor-count cap for one
+integer from local divisibility hypotheses, and the `FiniteChenDistinctFactor*`
+modules provide Chen-type decompositions or upper bounds.  None supplies a
+uniform estimate for the `PrimePlusFour.good` set in this problem.
+
+The source now also contains `prime_plus_four_budget_instantiated`.  Under
+exactly these three numerical hypotheses it derives the explicit
+kernel-checked conclusion
+\[
+  277000000000000\le
+  \#\{p\in I:p,n-p\text{ prime}\}.
+\]
+Consequently the remaining gap is isolated in the Liouville cancellation and
+the `Omega=3` count.  A scan of the allowed Goldbach modules found no theorem
+providing either estimate.
+
+The source also contains `prime_plus_four_good_spec`, which verifies the
+window and positivity hypotheses for the canonical candidate set
+`PrimePlusFour.good n (I.filter Nat.Prime)`, and
+`prime_plus_four_good_budget_instantiated`, which applies the numerical
+certificate directly to that set.  Both were checked with Lean 4.36.0 using
+the repository `LEAN_PATH`; the theorem only uses the standard classical
+axioms reported by Lean.  The specialization still assumes the candidate
+cardinality, Liouville, and three-factor budgets above.
+
+Finally, `prime_plus_four_good_card_of_weighted_lower` proves the conversion
+
+\[
+  D\le\sum_{x\in T}\log x\,\mathrm{pay}(n-x)
+  \quad\Longrightarrow\quad
+  \frac{42D}{1763.35}\le
+  \#\mathrm{good}(n,T),
+\]
+
+for every `T` of prime first coordinates in `I`.  This is a kernel-checked
+bridge from the weighted sieve output to the candidate-cardinality budget.
+It does not provide the needed lower bound `D` itself.
+
