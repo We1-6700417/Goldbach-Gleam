@@ -25,3 +25,13 @@ It also proves that `1/1051 ∈ adaptiveArcs n` whenever `L ≤ n`, because
 the corresponding set definitions.  The result concerns arc geometry only.
 It does not convert prefix von Mangoldt estimates into the finite-window
 coefficient in the target.
+
+The same file proves the reverse inclusion fails at the endpoint.  The point
+`t = 1/10^15` lies in `arcs 1050`, while it is outside `adaptiveArcs C`.
+For every denominator `q ≤ Q(C)=3721`, the determinant lower bound gives
+
+a distance at least `1/(10^15 q)`, whereas the adaptive radius is
+`3721/(q C)`.  Since `3721·10^15 < C=4·10^18`, the latter is strictly
+smaller.  Thus the two arc families are genuinely incomparable at the
+`1050` level, even though the fixed `105` arcs are contained in the adaptive
+family.

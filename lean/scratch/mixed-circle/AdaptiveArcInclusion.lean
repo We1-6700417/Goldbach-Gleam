@@ -62,7 +62,46 @@ theorem rational_1051_mem_adaptiveArcs {n : ℕ} (hnL : L ≤ n) :
   norm_num
   positivity
 
-#print axioms MixedCircle.fixed_arcs_subset_adaptiveArcs
+theorem arcs1050_not_subset_adaptive_at_C :
+    ¬ arcs 1050 ⊆ adaptiveArcs C := by
+  intro hsub
+  have hmem : (1 / (1000000000000000 : ℝ)) ∈ arcs 1050 := by
+    refine ⟨by norm_num [unit], 1, by norm_num, 0, by norm_num, by norm_num, ?_⟩
+    norm_num [H]
+  have had := hsub hmem
+  rcases had with ⟨q, a, hq1, hqQ, haq, hcop, hnear⟩
+  have hQC : adaptiveQ C = 3721 := by decide
+  have hqsmall : q ≤ 3721 := by simpa [hQC] using hqQ
+  let z : ℤ := (q : ℤ) - (1000000000000000 : ℤ) * (a : ℤ)
+  have hz : z ≠ 0 := by
+    intro hz0
+    dsimp [z] at hz0
+    omega
+  have hqpos : (0 : ℝ) < q := by exact_mod_cast hq1
+  have hden : (0 : ℝ) < (1000000000000000 : ℝ) * q := by positivity
+  have hform : (1 : ℝ) / 1000000000000000 - (a : ℝ) / q =
+      (z : ℝ) / ((1000000000000000 : ℝ) * q) := by
+    dsimp [z]
+    push_cast
+    field_simp
+  have hlow : (1 : ℝ) / ((1000000000000000 : ℝ) * q) ≤
+      |(1 : ℝ) / 1000000000000000 - (a : ℝ) / q| := by
+    rw [hform, abs_div, abs_of_pos hden]
+    have hz1 : (1 : ℝ) ≤ |(z : ℝ)| := by
+      have hi : (1 : ℤ) ≤ |z| := Int.one_le_abs hz
+      exact_mod_cast hi
+    exact (div_le_div_iff_of_pos_right hden).mpr hz1
+  have hsmall : |(1 : ℝ) / 1000000000000000 - (a : ℝ) / q| ≤
+      (adaptiveQ C : ℝ) / ((q : ℝ) * (C : ℝ)) := hnear
+  have hcontra : (adaptiveQ C : ℝ) / ((q : ℝ) * (C : ℝ)) <
+      (1 : ℝ) / ((1000000000000000 : ℝ) * q) := by
+    rw [hQC]
+    have hqpos : (0 : ℝ) < q := by exact_mod_cast hq1
+    have hCpos : (0 : ℝ) < (C : ℝ) := by norm_num [C]
+    field_simp
+    norm_num [C]
+  linarith
+
 
 
 
