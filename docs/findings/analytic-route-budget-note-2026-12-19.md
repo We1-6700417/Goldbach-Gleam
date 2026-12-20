@@ -23,3 +23,14 @@ windowed prime-pair lower bound for `I=(H/2,H]` and the corresponding `J`.
 The minor-arc route has the independent pointwise obstruction recorded by
 `MinorPhaseThreshold`: the available phase-transfer ratio is `rho=2`, while
 the energy budget requires `rho < 161/160`.
+
+The published finite Goldbach computation [OliveiraESilvaHerzogPardi2014]
+certifies an unrestricted representation through `4e18`; its published table
+of minimal representations has largest recorded least prime `9781`, so this
+finite result does not certify a representation with the prescribed left
+window `I`.
+
+The public research roadmap [GoldbachProofsRoadmap2026] gives the BMOR
+fixed-progression premise only for target `n >= 4e18`.  The research-desk page
+[GoldbachResearchArcMinorSaving2026] labels the pointwise signed minor-arc
+bound as open and explicitly warns that mean-square control is insufficient.
