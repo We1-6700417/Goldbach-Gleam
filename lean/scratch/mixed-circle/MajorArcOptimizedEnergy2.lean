@@ -71,6 +71,16 @@ theorem major_arc_coeff_lt_3748H {n : ℕ} :
       (3748 / 100 : ℝ) * (H : ℝ) := by norm_num [H]
   exact hle.trans_lt hgap
 
+theorem major_arc_coeff_lt_37471H {n : ℕ} :
+    coeff (arcs 105) n < (37471 / 1000 : ℝ) * (H : ℝ) := by
+  have h := coeff_abs_le_3747_energy (arcs 105) n
+    (arcs_sub 105) (arcs_measurable 105)
+  have hle : coeff (arcs 105) n ≤ (3747 / 100 : ℝ) * (H : ℝ) :=
+    (le_abs_self (coeff (arcs 105) n)).trans h
+  have hgap : (3747 / 100 : ℝ) * (H : ℝ) <
+      (37471 / 1000 : ℝ) * (H : ℝ) := by norm_num [H]
+  exact hle.trans_lt hgap
+
 theorem signed_of_energy3747_and_pairs {n : ℕ}
     (hn : n ∈ Finset.Icc L C)
     (hpair : (21432518939830060 : ℝ) ≤ ((pairs n).card : ℝ)) :
@@ -85,6 +95,22 @@ theorem signed_of_energy3747_and_pairs {n : ℕ}
 theorem energy3747_pair_threshold_check :
     ((3748 / 100 : ℝ) * (H : ℝ) - (H : ℝ) / 4) <
       (1737.08 : ℝ) * (21432518939830060 : ℝ) := by
+  norm_num [H]
+
+theorem signed_of_energy37471_and_pairs {n : ℕ}
+    (hn : n ∈ Finset.Icc L C)
+    (hpair : (21427337831303107 : ℝ) ≤ ((pairs n).card : ℝ)) :
+    -(H : ℝ) / 4 <
+      coeff (arcs 1050 \ arcs 105) n + coeff (unit \ arcs 1050) n := by
+  apply signed_of_joint_budget hn
+    (A := (37471 / 1000 : ℝ) * H)
+    (P := (21427337831303107 : ℝ))
+    (major_arc_coeff_lt_37471H (n := n)) hpair
+  norm_num [H]
+
+theorem energy37471_pair_threshold_check :
+    ((37471 / 1000 : ℝ) * (H : ℝ) - (H : ℝ) / 4) <
+      (1737.08 : ℝ) * (21427337831303107 : ℝ) := by
   norm_num [H]
 
 #print axioms coeff_abs_le_3747_energy
