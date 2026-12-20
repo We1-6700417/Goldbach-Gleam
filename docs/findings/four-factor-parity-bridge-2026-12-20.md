@@ -1,5 +1,35 @@
 # Two-sided four-factor parity bridge
 
+## 2026-12-20 budget refinement
+
+The exact two-sided Liouville identity can be expanded into a numerical budget.
+If `N` is the four-factor candidate count, `P` the prime-prime count, `LP`,
+`LQ`, and `LPQ` bound the absolute values of the two one-sided Liouville sums
+and their correlation, and `TP`, `TQ` bound the two `cardFactors = 3`
+counts, then the identity gives the sufficient inequality
+
+\[
+ P \geq \frac{N-L_P-L_Q-L_{PQ}-4T_P-4T_Q}{4}.
+\]
+
+This is kernel-checked in `FourFactorBudgetAlgebra.lean`.  With the symmetric
+trial budgets
+
+\[
+ L_P=L_Q=L_{PQ}=2\cdot 10^{14},\qquad
+ T_P=T_Q=10^{13},
+\]
+
+the `3 | n` candidate lower bound `N >= 2.5e15` would imply
+`P >= 4.55e14`, enough for the `0.73 H` major-arc closure, whose threshold is
+`2.77e14`.  The generic candidate lower bound `N >= 1.221e15` gives only
+`P >= 1.3525e14` under the same budgets, so it is insufficient.
+
+The result does not provide the Liouville or three-factor bounds.  It gives a
+precise target for the remaining parity input and shows that the divisible-by-3
+branch has a viable numerical margin while the generic branch needs stronger
+or asymmetric estimates.
+
 The four-window sieve proves a pointwise lower bound for positions in the
 prescribed windows where both integers have at most four prime factors counted
 with multiplicity. This candidate count does not identify prime-prime
